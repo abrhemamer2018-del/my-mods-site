@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-08
 addedAt: 2026-10-08T21:01:46+03:00
 gameRelease: 2021-02-05
-version: "1.1"
+version: "1.1.1"
 cover: ./cover-muzucj2w.webp
 screenshots:
   - ./shot-muzud3fnxm7.webp
@@ -27,6 +27,10 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.1"
+    date: 2026-11-28
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.1"
     date: 2026-10-23
     at: 2026-10-23T09:03:02+03:00
