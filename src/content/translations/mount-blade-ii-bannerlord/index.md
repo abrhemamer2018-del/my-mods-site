@@ -1,0 +1,63 @@
+---
+title: "Mount & Blade II: Bannerlord"
+titleAr: "ماونت آند بليد 2: بانرلورد"
+summary: لعبة تقمص أدوار إستراتيجية/أكشن. أنشئ شخصية وانخرط في الدبلوماسية والحرف والتجارة واحتل أراضٍ جديدة في بيئة رملية شاسعة من القرون الوسطى. اجمع الجيوش لقيادة المعركة والقيادة والقتال جنبًا إلى جنب مع قواتك في معارك ضخمة في الوقت الفعلي باستخدام نظام قتالي عميق ولكنه بديهي قائم على المهارات.
+category: modern
+platforms:
+  - PC
+status: complete
+releaseDate: 2026-11-29
+gameRelease: 2022-10-25
+version: "1.0"
+cover: ./cover-mx21yr90.webp
+screenshots:
+  - ./shot-mx236kvj48j.webp
+  - ./shot-mx236mr951s.webp
+  - ./shot-mx236okey3y.webp
+  - ./shot-mx236q5kcbs.webp
+  - ./shot-mx236rnkg7d.webp
+video: https://www.youtube.com/watch?v=6YZVZ1uzF3o
+downloads:
+  - label: تحميل مباشر
+    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Bannerlord_Installer.zip
+    size: 2.48 MB
+requirements: []
+team:
+  - name: IBRAHIM ALOBAIDI
+    role: معرب العاب
+changelog:
+  - version: "1.0"
+    date: 2026-11-29
+    notes:
+      - الإصدار الأول
+addedAt: 2026-11-29T17:03:50.104Z
+tags:
+  - Medieval
+  - Strategy
+  - Open World
+  - RPG
+  - War
+  - Multiplayer
+  - Sandbox
+  - Singleplayer
+  - Action
+  - Character Customization
+  - Simulation
+  - Moddable
+---
+
+## طريقة التثبيت
+
+1. حمّل الملف وفك ضغطه.
+2. أغلق اللعبة إن كانت مفتوحة.
+3. شغّل الأداة واضغط **تثبيت**.
+4. شغّل اللعبة، وستفتح بالعربية مباشرة.
+
+الأداة سوف تجد مجلد اللعبة تلقائياً في Steam أو GOG أو Epic. وإن لم تجده، اضغط **«اختيار يدوي»** وحدد مجلد اللعبة.
+
+## ملاحظة
+
+قد تظهر رسالة "Windows protected your PC" أو تحذير، وهذا طبيعي:
+
+- **في المتصفح:** اضغط على النقاط الثلاث بجانب الملف ← **Keep** ← **Keep anyway**.
+- **عند التشغيل:** اضغط **More info** ← **Run anyway**.
