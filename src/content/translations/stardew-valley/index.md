@@ -12,7 +12,7 @@ status: complete
 releaseDate: 2026-10-01
 addedAt: 2026-10-01T19:54:58+03:00
 gameRelease: 2016-02-26
-version: "1.2"
+version: "1.3"
 cover: ./cover-murh9d61.webp
 banner: ./banner-muprxmwx.webp
 screenshots:
@@ -30,6 +30,14 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.3"
+    date: 2026-11-29
+    at: 2026-11-29T06:45:00+03:00
+    notes:
+      - "رجع زر «قبول المهمة» تحت رسائل المهام في صندوق البريد"
+      - "رجعت الفلوس والوصفات المرفقة في رسائل الهدايا (مثل رسالة الأب)"
+      - "تصحيح خيارات إجابة بقيت بالإنجليزي في حوار بيني، وتصحيحات بسيطة في بعض الحوارات"
+      - "أداة تثبيت جديدة بلا تحذير الحماية"
   - version: "1.2"
     date: 2026-10-29
     at: 2026-10-29T22:58:00+03:00
