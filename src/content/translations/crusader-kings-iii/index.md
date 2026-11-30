@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-04
 gameRelease: 2020-09-01
-version: "1.0"
+version: "1.1"
 cover: ./cover-mw2946qs.webp
 screenshots:
   - ./shot-mw28f1b0oup.webp
@@ -19,12 +19,19 @@ video: https://www.youtube.com/watch?v=E9LVVX0Wa8Y
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_CK3_Installer.zip
-    size: 10.01 MB
+    size: 11.03 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1"
+    date: 2026-11-30
+    at: 2026-11-30T07:00:00.000Z
+    notes:
+      - تعريب تحديث اللعبة 1.21 «Florin»: التجارة والأسواق والطرق التجارية والسلع والأحياء والمباني والتجار والجمهوريات
+      - أسماء الألقاب والشخصيات بترتيب عربي صحيح، وإزالة كلمات إنجليزية صغيرة كانت تظهر داخل النصوص
+      - تحسين ترتيب الأرقام والتواريخ وتوزيع النصوص داخل مربعاتها
   - version: "1.0"
     date: 2026-11-04
     notes:
