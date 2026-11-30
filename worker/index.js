@@ -542,6 +542,16 @@ const REPORT_TYPES = {
 };
 const REPORT_STORES = ['Steam', 'Epic', 'GOG', 'Xbox / Game Pass', 'أخرى'];
 
+// وسوم منتدى 🚨・الإبلاغ-عن-مشكلة (أُنشئت 2026-11-30). الحالات: قيد الفحص / تم الحل / بانتظار رد اللاعب / ليس من التعريب
+const REPORT_TAGS = {
+  checking: '1577002843213398056',
+  Steam: '1577002843238309891',
+  Epic: '1577002843238309892',
+  GOG: '1577002843238309893',
+  'Xbox / Game Pass': '1577002843238309894',
+  أخرى: '1577002843238309895',
+};
+
 const REPORTS_PER_DAY = 5;
 
 /** يمنع أكثر من REPORTS_PER_DAY بلاغات يومياً من نفس الجهاز (العنوان يُخزَّن مشفّراً فقط) */
@@ -623,7 +633,11 @@ async function reportProblem(request, env, url) {
   let forum = false;
   if (res.status === 400 && /thread/i.test(await res.clone().text())) {
     forum = true;
-    res = await send({ ...body, thread_name: `بلاغ: ${title}`.slice(0, 100) });
+    const named = { ...body, thread_name: `بلاغ: ${title}`.slice(0, 100) };
+    // وسم الحالة «قيد الفحص» + وسم المتجر؛ إن رفض ديسكورد الوسوم (حُذف وسم مثلاً) يُرسل البلاغ بدونها
+    const applied_tags = [REPORT_TAGS.checking, REPORT_TAGS[store]].filter(Boolean);
+    res = await send({ ...named, applied_tags });
+    if (res.status === 400) res = await send(named);
   }
   if (!res.ok) {
     console.log('Report webhook error', res.status, await res.text());
