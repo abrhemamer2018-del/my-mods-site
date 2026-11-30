@@ -12,7 +12,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-16
 gameRelease: 2022-10-20
-version: "1.3"
+version: "1.4"
 cover: ./cover-mvb1o5up.webp
 screenshots:
   - ./shot-mvb1pfap4ir.webp
@@ -23,7 +23,7 @@ video: https://www.youtube.com/watch?v=SKpSpvFCZRw
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_P5R_Installer.zip
-    size: 50.41 MB
+    size: 50.38 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
@@ -56,6 +56,14 @@ changelog:
       - "في الفقاعة المائلة يظهر اسم المتكلم في سطر وحده فوق الكلام، وفُصلت جمل كانت تجتمع في فقاعة واحدة"
       - "إصلاح مشهدين كانت ترجمتهما مزاحة سطراً (يوشيدا وماروكي)، وإزالة علامات التنصيص المكررة"
       - "اسم اليوم تحت التاريخ يظهر بالإنجليزي مقروءاً بدل العربي المقطوع"
+  - version: "1.4"
+    date: 2026-11-30
+    at: 2026-11-30T19:45:00+03:00
+    notes:
+      - "محادثات الهاتف: تظهر صورة كل شخص بجانب رسائله بدل صورة القطة للجميع"
+      - "تعريب الخريطة: أسماء الأماكن في التنقل السريع، ووصف محطات المترو، وخرائط القصور"
+      - "تعريب تقرير «ماذا فعل أصدقاؤك» وعناوين المساعدة في الغرفة المخملية (أكثر من 1000 سطر جديد)"
+      - "أسماء أماكن الحفظ تبقى بالإنجليزي لأن شاشة الحفظ لا تدعم الحروف العربية"
 addedAt: 2026-10-16T15:17:45.532Z
 tags:
   - "JRPG"
