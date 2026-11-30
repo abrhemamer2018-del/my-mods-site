@@ -4,6 +4,7 @@ import { downloadCounts, topDownloaded, downloadsOf } from '../lib/downloads';
 import soonData from '../data/soon.json';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
+import ThemeV4 from '../components/ThemeV4.astro';
 import TranslationCard from '../components/TranslationCard.astro';
 import { getTranslations, getUpcoming, formatDate } from '../lib/utils';
 import Icon from '../components/Icon.astro';
@@ -84,6 +85,14 @@ const catsOf = (t: (typeof translations)[number]) =>
 // يظهر الزر فقط إن كان في النوع 5 ألعاب على الأقل
 const shownCats = CATS.map((c) => ({ ...c, n: byGame.filter((t) => catsOf(t).includes(c.id)).length })).filter((c) => c.n >= 5);
 const dlOf = new Map(await Promise.all(byGame.map(async (t) => [t.id, await downloadsOf(t)] as const)));
+// سطر معلومات تحت وصف كل لعبة في البانر (التحميلات + أول نوعين)
+const heroInfo = new Map(
+  await Promise.all(
+    heroItems
+      .filter((t) => t !== 'live')
+      .map(async (t) => [t.id, { dl: await downloadsOf(t), cats: CATS.filter((c) => c.tags.some((tag) => t.data.tags.includes(tag))).slice(0, 2).map((c) => c.label) }] as const),
+  ),
+);
 // جديد التعريبات بعرض الصفحة: تظهر أول 30 (6 صفوف من 5)، و"عرض المزيد" يُظهر 30 أخرى عند كل ضغطة
 const PAGE_SIZE = 30;
 
@@ -116,7 +125,8 @@ const jsonLd = [
 <BaseLayout jsonLd={jsonLd}>
   {/* العنوان الرئيسي للصفحة لمحركات البحث وقارئات الشاشة (مخفي بصرياً) */}
   <h1 class="sr-only">موقع {SITE.name} — {SITE.tagline}</h1>
-  {heroItems.length > 0 && <Hero items={heroItems} recent={!chosenHero.length} />}
+  <ThemeV4 />
+  {heroItems.length > 0 && <Hero items={heroItems} recent={!chosenHero.length} info={heroInfo} />}
 
   {/* شريط الإحصائيات مدمج على الحافة السفلية للبانر */}
   <div class="container stats-wrap">

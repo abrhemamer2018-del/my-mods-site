@@ -1,0 +1,475 @@
+---
+// مظهر الرئيسية (نُشر 2026-11-30): هيدر شفاف فوق البانر، شريط إحصائيات زجاجي، عناوين أقسام بخط ممتد،
+// بطاقات أعمق لوناً، وظهور ناعم للأقسام عند النزول. كل القواعد تحت html.t4 (الرئيسية فقط) فلا تمس الصفحات الأخرى.
+---
+
+<script is:inline>document.documentElement.classList.add('t4');</script>
+
+<style is:global>
+  html.t4 {
+    --bg: #070811;
+    --card: #11142a;
+    --card-hover: #171b38;
+    --border: rgb(255 255 255 / 0.07);
+    --muted: #a4abcf;
+    --violet: #8b7bff;
+    --grad: linear-gradient(100deg, #19c3d6 0%, #8b7bff 55%, #e0344f 100%);
+    --glass: rgb(17 20 42 / 0.55);
+    --glass-line: rgb(255 255 255 / 0.09);
+  }
+
+  /* ---------- خلفية الصفحة: شفق خافت ثابت + شبكة رفيعة تتلاشى ---------- */
+  html.t4 body {
+    background:
+      radial-gradient(1100px 700px at 100% 0%, rgb(25 195 214 / 0.08), transparent 60%),
+      radial-gradient(900px 800px at 0% 45%, rgb(139 123 255 / 0.07), transparent 60%),
+      radial-gradient(1000px 700px at 80% 100%, rgb(224 52 79 / 0.06), transparent 60%),
+      var(--bg);
+    background-attachment: fixed;
+  }
+  html.t4 body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgb(255 255 255 / 0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(255 255 255 / 0.025) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 30%, #000, transparent 75%);
+  }
+
+  /* ---------- الهيدر: شفاف فوق البانر، ويصير زجاجاً عند النزول ---------- */
+  html.t4 .site-header {
+    transition: background 0.35s, box-shadow 0.35s, backdrop-filter 0.35s;
+  }
+  html.t4 .site-header:not(.t4-scrolled) {
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-bottom-color: transparent;
+  }
+  html.t4 .site-header.t4-scrolled {
+    background: rgb(7 8 17 / 0.72);
+    backdrop-filter: blur(18px) saturate(1.5);
+    -webkit-backdrop-filter: blur(18px) saturate(1.5);
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.35);
+  }
+  html.t4 .site-header .nav a {
+    position: relative;
+    border-radius: 999px;
+    transition: color 0.2s, background 0.2s;
+  }
+  html.t4 .site-header .nav a:hover {
+    background: rgb(255 255 255 / 0.06);
+  }
+  html.t4 .site-header .nav a[aria-current='page'] {
+    background: rgb(25 195 214 / 0.12);
+    box-shadow: inset 0 0 0 1px rgb(25 195 214 / 0.3);
+  }
+  html.t4 .site-header .search {
+    background: rgb(255 255 255 / 0.05);
+    border-color: var(--glass-line);
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+  }
+  html.t4 .site-header .search:focus-within {
+    background: rgb(255 255 255 / 0.08);
+    border-color: rgb(25 195 214 / 0.6);
+    box-shadow: 0 0 0 4px rgb(25 195 214 / 0.14);
+  }
+
+  /* ---------- البانر: صورة اللعبة نفسها خلفيةً (أوضح بكثير)، وتظليل سينمائي خلف النص ---------- */
+  html.t4 .hx .hx-bg {
+    -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
+  }
+  /* طبقة التظليل تتلاشى هي أيضاً في الأسفل، فلا يظهر حد للبانر بجانب شريط الأرقام */
+  html.t4 .hx::before {
+    -webkit-mask-image: linear-gradient(to bottom, #000 40%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 40%, transparent 100%);
+  }
+  html.t4 .hx::after {
+    opacity: 0.5;
+  }
+  /* صورة اللعبة: ميلان ثلاثي الأبعاد خفيف يستقيم عند المرور + انعكاس تحتها */
+  html.t4 .hx-media .hx-img {
+    border-radius: 22px;
+    box-shadow:
+      0 40px 90px rgb(0 0 0 / 0.65),
+      0 0 0 1px rgb(255 255 255 / 0.14),
+      inset 0 1px 0 rgb(255 255 255 / 0.2);
+  }
+  html.t4 .hx-media::before,
+  html.t4 .hx-media::after {
+    border-radius: 22px;
+  }
+  html.t4 .hx-media .hx-glow {
+    opacity: 0.85;
+    filter: blur(60px) saturate(1.9);
+  }
+  /* النص */
+  html.t4 .hx-title {
+    letter-spacing: 0;
+    background: linear-gradient(180deg, #fff 30%, #d6defa 75%, #9fb0e8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    filter: drop-shadow(0 6px 30px rgb(0 0 0 / 0.65));
+  }
+  /* المقاسات الأكبر والميلان للشاشات الكبيرة فقط؛ اللابتوب والآيباد والجوال تبقى بمقاسات الموقع المضبوطة */
+  @media (min-width: 1400px) {
+    html.t4 .hx {
+      padding-bottom: 96px;
+    }
+    html.t4 .hx-title {
+      font-size: clamp(2.2rem, 3.8vw, 3.7rem);
+    }
+    html.t4 .hx-title.long {
+      font-size: clamp(2rem, 3.5vw, 3.2rem);
+    }
+    html.t4 .hx-title.xlong {
+      font-size: clamp(1.7rem, 2.8vw, 2.6rem);
+    }
+    html.t4 .hx-ar {
+      font-size: clamp(1.25rem, 1.9vw, 1.7rem);
+    }
+    html.t4 .stats-wrap {
+      margin-top: -56px;
+    }
+  }
+  html.t4 .hx-sum {
+    color: #c8cdea;
+    line-height: 1.95;
+  }
+  /* سطر المعلومات تحت الوصف: يملأ الفراغ بجانب الصورة (الشاشات الكبيرة فقط: على اللابتوب يصير النص أطول من الصورة) */
+  html.t4 .hx-info {
+    display: none;
+  }
+  @media (min-width: 1400px) {
+    html.t4 .hx-info {
+      list-style: none;
+      margin: 0 0 18px;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    html.t4 .hx-info li {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #d9def5;
+      background: rgb(255 255 255 / 0.07);
+      border: 1px solid rgb(255 255 255 / 0.12);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    html.t4 .hx-info .hx-info-dl {
+      color: #9aeef7;
+      background: rgb(25 195 214 / 0.12);
+      border-color: rgb(25 195 214 / 0.35);
+    }
+    html.t4 .hx-info .hx-info-dl b {
+      color: #fff;
+    }
+    html.t4 .hx .hx-sum {
+      margin-bottom: 12px;
+    }
+  }
+  @media (min-width: 1400px) {
+    html.t4 .hx .hx-sum {
+      font-size: 1.08rem;
+    }
+  }
+  html.t4 .hx-main-btn {
+    border-radius: 14px;
+    background: linear-gradient(135deg, #2fe0f0, #19c3d6 45%, #6f8cff);
+    box-shadow: 0 14px 34px rgb(25 195 214 / 0.38), inset 0 1px 0 rgb(255 255 255 / 0.45);
+    position: relative;
+    overflow: hidden;
+  }
+  /* لمعة تمر على الزر الرئيسي كل بضع ثوانٍ */
+  html.t4 .hx-main-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.55) 50%, transparent 65%);
+    transform: translateX(120%);
+    animation: t4-shine 4.5s ease-in-out infinite;
+  }
+  @keyframes t4-shine {
+    0%, 60% { transform: translateX(120%); }
+    100% { transform: translateX(-120%); }
+  }
+  html.t4 .hx-ghost {
+    border-radius: 14px;
+    background: rgb(255 255 255 / 0.06);
+    border: 1px solid rgb(255 255 255 / 0.14);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  html.t4 .hx-ghost:hover {
+    background: rgb(255 255 255 / 0.11);
+  }
+  /* شريط الصور المصغرة: أكبر قليلاً، والمختارة بإطار متدرج */
+  /* مساحة حول الصور حتى لا يُقص إطار الصورة المختارة حين ترتفع (الهامش السالب يبقي المقاسات كما هي) */
+  html.t4 .hx-thumbs {
+    padding: 18px 8px;
+    margin: -12px -6px;
+  }
+  html.t4 .hx-thumb {
+    border-radius: 12px;
+    filter: brightness(0.72) saturate(0.9);
+  }
+  html.t4 .hx-thumb:hover {
+    filter: brightness(0.9) saturate(1);
+  }
+  html.t4 .hx-thumb.on {
+    filter: none;
+    transform: translateY(-4px) scale(1.04);
+    box-shadow:
+      0 0 0 2px #070811,
+      0 0 0 4px var(--accent),
+      0 6px 10px rgb(25 195 214 / 0.3);
+  }
+  html.t4 .hx-arrow {
+    background: rgb(255 255 255 / 0.06);
+    border: 1px solid var(--glass-line);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  /* ---------- الإحصائيات: لوحة زجاجية بحد متدرج وفواصل ناعمة ---------- */
+  html.t4 .stats-wrap .stats-strip {
+    border-radius: 22px;
+    border: 1px solid transparent;
+    background:
+      linear-gradient(rgb(14 17 36 / 0.78), rgb(14 17 36 / 0.78)) padding-box,
+      linear-gradient(100deg, rgb(25 195 214 / 0.55), rgb(255 255 255 / 0.08) 35%, rgb(255 255 255 / 0.08) 65%, rgb(224 52 79 / 0.55)) border-box;
+    backdrop-filter: blur(20px) saturate(1.4);
+    -webkit-backdrop-filter: blur(20px) saturate(1.4);
+    box-shadow: 0 24px 60px rgb(0 0 0 / 0.5), inset 0 1px 0 rgb(255 255 255 / 0.06);
+  }
+  html.t4 .stats-strip .s-btn {
+    border-radius: 14px;
+    transition: background 0.25s, transform 0.25s;
+  }
+  html.t4 .stats-strip .s-btn:hover {
+    background: rgb(255 255 255 / 0.05);
+    transform: translateY(-2px);
+  }
+  html.t4 .s-ico {
+    border-radius: 14px;
+    color: #0b0d17;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    box-shadow: 0 8px 22px rgb(224 52 79 / 0.22), inset 0 1px 0 rgb(255 255 255 / 0.4);
+  }
+  html.t4 .stats-strip strong {
+    background: linear-gradient(180deg, #fff, #cfd6f5);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* ---------- عناوين الأقسام: عنوان أكبر وخط متدرج يمتد حتى طرف القسم ---------- */
+  html.t4 .section-head {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  html.t4 .section-head h2 {
+    font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+    white-space: nowrap;
+  }
+  html.t4 .section-head h2::after {
+    width: 30px;
+    height: 4px;
+    bottom: -9px;
+    background: var(--grad);
+  }
+  html.t4 .section-head::after {
+    content: '';
+    flex: 1;
+    order: 1;
+    height: 1px;
+    min-width: 40px;
+    background: linear-gradient(to left, rgb(255 255 255 / 0.16), transparent);
+  }
+  html.t4 .section-head .more-pill {
+    order: 2;
+    border-radius: 999px;
+    background: rgb(255 255 255 / 0.05);
+    border: 1px solid var(--glass-line);
+    transition: background 0.2s, border-color 0.2s;
+  }
+  html.t4 .section-head .more-pill:hover {
+    background: rgb(25 195 214 / 0.12);
+    border-color: rgb(25 195 214 / 0.4);
+  }
+
+  /* ---------- التعريبات المثبتة: لمعة تعبر البطاقة عند المرور، ولوحة الاسم زجاج حقيقي ---------- */
+  html.t4 .pin-frame {
+    border-radius: 22px;
+    background: linear-gradient(135deg, rgb(25 195 214 / 0.5), rgb(139 123 255 / 0.25) 45%, rgb(224 52 79 / 0.5));
+  }
+  html.t4 .pin-in {
+    border-radius: 20px;
+  }
+  html.t4 .pin-in::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(115deg, transparent 30%, rgb(255 255 255 / 0.22) 48%, transparent 62%);
+    transform: translateX(110%);
+    transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  html.t4 .pin-card:hover .pin-in::after {
+    transform: translateX(-110%);
+  }
+  html.t4 .pin-card:hover .pin-frame {
+    transform: translateY(-6px);
+  }
+  html.t4 .pin-card:hover .pin-glow {
+    opacity: 0.75;
+  }
+  html.t4 .pin-glass {
+    background: rgb(9 11 24 / 0.5);
+    backdrop-filter: blur(14px) saturate(1.5);
+    -webkit-backdrop-filter: blur(14px) saturate(1.5);
+    border-color: rgb(255 255 255 / 0.16);
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.4);
+  }
+
+  /* ---------- بطاقات الألعاب: زجاج داكن، والعنوان العربي بلون الشعار ---------- */
+  html.t4 .card .card-in {
+    background:
+      linear-gradient(180deg, rgb(25 30 60 / 0.9), rgb(15 18 38 / 0.95)) padding-box,
+      linear-gradient(180deg, rgb(255 255 255 / 0.12), rgb(255 255 255 / 0.03)) border-box;
+    box-shadow: 0 12px 30px rgb(0 0 0 / 0.3);
+  }
+  html.t4 .card:hover .card-in {
+    background:
+      linear-gradient(180deg, rgb(30 36 72 / 0.95), rgb(18 22 46 / 0.98)) padding-box,
+      conic-gradient(from 210deg, var(--accent), var(--violet), var(--accent-2), var(--accent)) border-box;
+  }
+  html.t4 .card .thumb::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(to top, rgb(7 8 17 / 0.45), transparent 45%);
+  }
+  html.t4 .card .title-ar {
+    color: #7fe6f2;
+  }
+
+  /* أزرار تصفية الأنواع */
+  html.t4 .cat {
+    border-radius: 999px;
+    background: rgb(255 255 255 / 0.04);
+    border: 1px solid var(--glass-line);
+    transition: background 0.2s, border-color 0.2s, color 0.2s;
+  }
+  html.t4 .cat.on {
+    color: #061015;
+    background: linear-gradient(135deg, #2fe0f0, #19c3d6 50%, #6f8cff);
+    border-color: transparent;
+    box-shadow: 0 8px 22px rgb(25 195 214 / 0.3);
+  }
+  html.t4 .cat.on span {
+    color: #061015;
+    opacity: 0.7;
+  }
+
+  /* الفواصل */
+  html.t4 .soft-divider {
+    background: linear-gradient(90deg, transparent, rgb(224 52 79 / 0.5) 20%, rgb(139 123 255 / 0.5) 50%, rgb(25 195 214 / 0.55) 80%, transparent);
+  }
+
+  /* بطاقتا "لايف" و"ديسكورد" وخطوات الاستخدام */
+  html.t4 .duo-card,
+  html.t4 .step {
+    border: 1px solid transparent;
+    background:
+      linear-gradient(180deg, rgb(25 30 60 / 0.85), rgb(15 18 38 / 0.9)) padding-box,
+      linear-gradient(160deg, rgb(255 255 255 / 0.14), rgb(255 255 255 / 0.03)) border-box;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  html.t4 .duo-card:hover,
+  html.t4 .step:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 44px rgb(0 0 0 / 0.4);
+  }
+  html.t4 .step .num {
+    background: var(--grad);
+    color: #fff;
+  }
+
+  /* زر "ادعمنا" العائم */
+  html.t4 .donate-fab,
+  html.t4 [class*='donate'] > a,
+  html.t4 [class*='donate'] > button {
+    box-shadow: 0 14px 34px rgb(25 195 214 / 0.35), inset 0 1px 0 rgb(255 255 255 / 0.4);
+  }
+
+  /* ---------- ظهور الأقسام بنعومة عند النزول ---------- */
+  @media (prefers-reduced-motion: no-preference) {
+    html.t4 .t4-rev {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+    html.t4 .t4-rev.t4-in {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html.t4 .hx-main-btn::after {
+      animation: none;
+    }
+    html.t4 .hx .hx-stage .hx-slide.on .hx-media {
+      transform: none;
+    }
+  }
+  /* الجوال: بلا ميلان ثلاثي الأبعاد */
+  @media (max-width: 760px) {
+    html.t4 .hx .hx-stage .hx-slide.on .hx-media {
+      transform: none;
+    }
+    html.t4 .hx-media .hx-img {
+      -webkit-box-reflect: unset;
+    }
+    html.t4 .section-head::after {
+      display: none;
+    }
+  }
+</style>
+
+<script is:inline>
+  (() => {
+    const header = document.querySelector('.site-header');
+    const onScroll = () => header?.classList.toggle('t4-scrolled', scrollY > 40);
+    addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    const run = () => {
+      const els = document.querySelectorAll('main section.container, main .duo, main .how');
+      if (!('IntersectionObserver' in window)) return;
+      const io = new IntersectionObserver(
+        (es) => es.forEach((e) => e.isIntersecting && (e.target.classList.add('t4-in'), io.unobserve(e.target))),
+        { rootMargin: '0px 0px -8% 0px' },
+      );
+      els.forEach((el) => {
+        if (el.getBoundingClientRect().top < innerHeight) return; // ما يظهر في أول شاشة لا يتحرك
+        el.classList.add('t4-rev');
+        io.observe(el);
+      });
+    };
+    document.readyState === 'loading' ? addEventListener('DOMContentLoaded', run) : run();
+  })();
+</script>

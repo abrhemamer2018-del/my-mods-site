@@ -12,8 +12,11 @@ interface Props {
   recent?: boolean;
   // تجربة /wide/: الخلفية مشهد واضح من اللعبة (أول صورة من صورها) بدل الغلاف المموّه
   wide?: boolean;
+  // سطر معلومات تحت الوصف (عدد التحميلات وأنواع اللعبة والنسخة) لكل لعبة
+  info?: Map<string, { dl: number; cats: string[] }>;
 }
-const { items, recent = false, wide = false } = Astro.props;
+const { items, recent = false, wide = false, info } = Astro.props;
+const compactN = new Intl.NumberFormat('en', { notation: 'compact', maximumFractionDigits: 1 });
 const multi = items.length > 1;
 const pad = (n: number) => String(n).padStart(2, '0');
 ---
@@ -75,6 +78,18 @@ const pad = (n: number) => String(n).padStart(2, '0');
               <h2 class:list={['hx-title', { long: d.title.length > 22, xlong: d.title.length > 34 }]} dir="ltr">{d.title}</h2>
               <p class="hx-ar">{d.titleAr}</p>
               <p class="hx-sum">{d.summary}</p>
+              {info?.get(item.id) && (
+                <ul class="hx-info">
+                  {info.get(item.id)!.dl > 0 && (
+                    <li class="hx-info-dl">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16" /></svg>
+                      <b dir="ltr">{compactN.format(info.get(item.id)!.dl)}</b> تحميل
+                    </li>
+                  )}
+                  {info.get(item.id)!.cats.map((c) => <li>{c}</li>)}
+                  <li dir="ltr">v{d.version}</li>
+                </ul>
+              )}
               <div class="hx-cta">
                 <a href={url} class="btn btn-primary hx-main-btn" tabindex={tab}>
                   صفحة التعريب
