@@ -16,7 +16,7 @@ screenshots:
   - ./shot-mx3rspq40ld.webp
   - ./shot-mx3rtjqf2rf.webp
   - ./shot-mx3rtzb6sx5.webp
-video: https://www.youtube.com/watch?v=VLw2AKk3vZk
+video: https://youtu.be/B7DJY8R5UsI
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Dawn_of_War_IV_Installer.zip
