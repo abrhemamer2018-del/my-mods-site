@@ -1,0 +1,63 @@
+---
+title: "Warhammer 40,000: Dawn of War IV"
+titleAr: "وارهامَر 40,000: فجر الحرب 4"
+summary: ارجع إلى جذور سلسلة RTS من خلال طريقة لعب إستراتيجية مُرضية للغاية. تولى قيادة أربعة فصائل فريدة من نوعها من Warhammer تضم 40,000، بما في ذلك Adeptus Mechanicus في أول سلسلة لها! قاتل في أكثر من 70 مهمة حملة ملحمية، بالإضافة إلى أوضاع Last Stand وSkirmish وتعدد اللاعبين القابلة لإعادة اللعب.
+category: modern
+platforms:
+  - PC
+status: complete
+releaseDate: 2026-12-01
+gameRelease: 2026-12-03
+version: "1.0"
+cover: ./cover-mx3rq825.webp
+screenshots:
+  - ./shot-mx3rrv3m46j.webp
+  - ./shot-mx3rsepn0qi.webp
+  - ./shot-mx3rspq40ld.webp
+  - ./shot-mx3rtjqf2rf.webp
+  - ./shot-mx3rtzb6sx5.webp
+video: https://www.youtube.com/watch?v=VLw2AKk3vZk
+downloads:
+  - label: تحميل مباشر
+    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Dawn_of_War_IV_Installer.zip
+    size: 7.89 MB
+requirements: []
+team:
+  - name: IBRAHIM ALOBAIDI
+    role: معرب العاب
+changelog:
+  - version: "1.0"
+    date: 2026-12-01
+    notes:
+      - الإصدار الأول
+addedAt: 2026-11-30T21:20:47.704Z
+tags:
+  - Strategy
+  - RTS
+  - Co-op
+  - Action RTS
+  - Real Time Tactics
+  - 3D
+  - Cinematic
+  - Action
+  - Aliens
+  - Realistic
+  - Dark
+  - Demons
+---
+
+## طريقة التثبيت
+
+1. حمّل الملف وفك ضغطه.
+2. أغلق اللعبة إن كانت مفتوحة.
+3. شغّل الأداة واضغط **تثبيت**.
+4. شغّل اللعبة، وستفتح بالعربية مباشرة.
+
+الأداة سوف تجد مجلد اللعبة تلقائياً في Steam أو GOG أو Epic. وإن لم تجده، اضغط **«اختيار يدوي»** وحدد مجلد اللعبة.
+
+## ملاحظة
+
+قد تظهر رسالة "Windows protected your PC" أو تحذير، وهذا طبيعي:
+
+- **في المتصفح:** اضغط على النقاط الثلاث بجانب الملف ← **Keep** ← **Keep anyway**.
+- **عند التشغيل:** اضغط **More info** ← **Run anyway**.
