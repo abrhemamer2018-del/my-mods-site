@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-11
 gameRelease: 2022-10-19
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-mwc7sbr1.webp
 screenshots:
   - ./shot-mwc7ttzfsuc.webp
@@ -26,6 +26,10 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-11-30
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.0"
     date: 2026-11-11
     notes:
