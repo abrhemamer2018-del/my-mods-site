@@ -1707,6 +1707,8 @@ const myFiles = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop()
     border: 1px solid rgb(25 195 214 / 0.2);
     color: #c9cde6;
     line-height: 1.9;
+    /* الصندوق يتمدد بطول صندوق «ملاحظة» المجاور: النص في وسطه بدل فراغ تحته */
+    align-content: center;
   }
   .prose :global(ol + p)::before {
     content: '';
