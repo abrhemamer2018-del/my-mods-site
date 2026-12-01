@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-25
 gameRelease: 2026-09-16
-version: "1.0"
+version: "1.1"
 cover: ./cover-mvnl7v4p.webp
 screenshots:
   - ./shot-mvnlaljnsdd.webp
@@ -22,7 +22,7 @@ video: https://www.youtube.com/watch?v=TGj35IfpCAI
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Trails_Sky_2nd_Installer.zip
-    size: 9.49 MB
+    size: 9.94 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
@@ -32,6 +32,13 @@ changelog:
     date: 2026-10-25
     notes:
       - الإصدار الأول
+  - version: "1.1"
+    date: 2026-12-01
+    at: 2026-12-01T14:15:00+03:00
+    notes:
+      - "إصلاح الخروج من اللعبة عند أخذ الأغراض من الأرض، وفي رسائل البيع والاستبدال واستخدام الأغراض وتغيير الأزرار"
+      - "متوافق مع آخر تحديث للعبة على Steam، مع ترجمة الجمل الجديدة اللي أضافها"
+      - "تصحيحات في بعض الجمل"
 addedAt: 2026-10-25T08:57:07.891Z
 tags:
   - RPG
