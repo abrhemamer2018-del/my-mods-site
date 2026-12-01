@@ -16,6 +16,7 @@ screenshots:
   - ./shot-mx4wtaj8lp6.webp
   - ./shot-mx4wu632ebj.webp
   - ./shot-mx4wv53tkrp.webp
+video: https://www.youtube.com/watch?v=1Hojv0m3TqA
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Undertale_Installer.zip
