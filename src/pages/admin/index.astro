@@ -818,7 +818,9 @@ import { CATEGORY_LABELS, SITE, STATUS_LABELS } from '../../config';
 3. شغّل الأداة واضغط **تثبيت**.
 4. شغّل اللعبة، وستفتح بالعربية مباشرة.
 
-الأداة سوف تجد مجلد اللعبة تلقائياً في Steam أو GOG أو Epic. وإن لم تجده، اضغط **«اختيار يدوي»** وحدد مجلد اللعبة.
+الأداة سوف تجد مجلد اللعبة تلقائياً. وإن لم تجده، اضغط **«اختيار يدوي»** وحدد مجلد اللعبة.
+
+التعريب مجرَّب على نسخة **Steam**، وقد يعمل على نسخ Epic وGOG لكنها غير مجرَّبة.
 
 ## ملاحظة
 
@@ -881,7 +883,7 @@ import { CATEGORY_LABELS, SITE, STATUS_LABELS } from '../../config';
   function fbText(it: { slug: string; title: string | null }) {
     const name = (it.title || it.slug).replace(/\s*\((.*)\)$/, ' ($1)');
     return `🎮 تعريب جديد: ${name}
-تعريب عربي كامل ومجاني مع أداة تثبيت سهلة، ويعمل على Steam و Epic و GOG ✅
+تعريب عربي كامل ومجاني مع أداة تثبيت سهلة، ومجرَّب على نسخة Steam ✅
 
 📥 التحميل من الرابط 👇
 https://ta3reebat.com/translations/${it.slug}/
