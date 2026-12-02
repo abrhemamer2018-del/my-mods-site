@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-14
 gameRelease: 2026-10-13
-version: "1.2"
+version: "1.3"
 cover: ./cover-mv8aczjj.webp
 screenshots:
   - ./shot-mv89vaxzr02.webp
@@ -20,12 +20,19 @@ video: https://www.youtube.com/watch?v=yuwryiCHaEU
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_PlanetZoo2_Installer.zip
-    size: 2.87 MB
+    size: 3.25 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.3"
+    date: 2026-12-02
+    at: 2026-12-02T21:30:00+03:00
+    notes:
+      - متوافق مع تحديث اللعبة الجديد على Steam (2 ديسمبر 2026) مع تعريب نصوصه
+      - تعريب الفهد وزينة الشتاء الاحتفالية الجديدة
+      - تصحيحات في الترجمة والإعدادات والرسائل
   - version: "1.2"
     date: 2026-10-29
     at: 2026-10-29T22:15:00+03:00
