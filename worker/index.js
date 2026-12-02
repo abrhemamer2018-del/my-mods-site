@@ -608,7 +608,8 @@ async function reportProblem(request, env, url) {
     throw httpError(502, 'تعذّر إرسال البلاغ، حاول لاحقاً أو استخدم ديسكورد');
   }
   // linked: انفتحت لصاحب البلاغ صفحته الخاصة في السيرفر (كتب اسمه في ديسكورد وهو عضو)
-  return { ok: true, linked: out.linked };
+  // code: رقم البلاغ لمن لم يُربط، يكتبه في زر «بلاغي من الموقع» بالسيرفر فتنفتح له صفحة بلاغه
+  return { ok: true, linked: out.linked, code: out.code || null };
 }
 
 // ------------------------------------------------------------

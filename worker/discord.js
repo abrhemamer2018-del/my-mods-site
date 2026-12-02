@@ -107,6 +107,14 @@ export async function discordInteraction(request, env, ctx, helpers) {
     return reply({ type: 5, data: { flags: EPHEMERAL } });
   }
 
+  if (it.type === 3 && id === 'rep:claim') return reply(claimModal());
+
+  if (it.type === 5 && id === 'rep:claimmodal') {
+    const f = modalFields(it);
+    ctx.waitUntil(background(env, it, () => claimReport(env, it, userId, f.code)));
+    return reply({ type: 5, data: { flags: EPHEMERAL } });
+  }
+
   if (it.type === 3 && id === 'rep:close') {
     ctx.waitUntil(background(env, it, () => closeReport(env, it.channel_id, userId)));
     return reply({ type: 5, data: { flags: EPHEMERAL } });
@@ -854,7 +862,7 @@ async function createReportThread(env, { title, fields, url, memberId, intro }) 
     }
   }
   await dc(env, 'POST', `/channels/${t.id}/messages`, {
-    content: intro,
+    content: typeof intro === 'function' ? await intro(t) : intro,
     // نص البلاغ من الزائر: لا منشن منه إطلاقاً، المنشن لصاحب البلاغ ورتبة الإدارة بس
     allowed_mentions: { users: memberId ? [memberId] : [], roles: [ADMIN_ROLE] },
     embeds: [{ title: `⚠️ بلاغ: ${title}`.slice(0, 250), url, color: REPORT_COLOR, fields, timestamp: new Date().toISOString() }],
@@ -936,10 +944,82 @@ export async function openSiteReport(env, { title, url, fields, contact }) {
     intro: memberId
       ? `أهلاً <@${memberId}> 👋 وصلنا بلاغك من الموقع، وسيتم الرد عليك قريباً.\n` +
         '-# إذا مو أنت اللي رفعت هذا البلاغ اضغط «إغلاق البلاغ».'
-      : `🌐 بلاغ من الموقع <@&${ADMIN_ROLE}>\n-# صاحبه ما كتب اسمه في ديسكورد أو مو موجود في السيرفر، فالصفحة للإدارة بس.`,
+      : async (thread) =>
+          `${SITE_MARK} <@&${ADMIN_ROLE}>\n` +
+          `-# صاحبه ما انربط بعضو في السيرفر، فالصفحة للإدارة بس. رقم البلاغ عنده: ${await reportCode(env, thread.id)}`,
   });
   await notifyOwner(env, `🚨 **بلاغ جديد من الموقع** (${title}): <#${t.id}>`);
-  return { linked: !!memberId, threadId: t.id };
+  return { linked: !!memberId, threadId: t.id, code: memberId ? null : await reportCode(env, t.id) };
+}
+
+// ---- رقم البلاغ (user 2026-12-02): زائر الموقع اللي ما انربط باسمه ياخذ رقماً، يكتبه في زر «بلاغي من الموقع»
+//      فينضاف لصفحة بلاغه. الرقم بلا تخزين: آخر 4 أرقام من رقم الصفحة + 4 أرقام توقيع (HMAC بتوكن البوت).
+const SITE_MARK = '🌐 بلاغ من الموقع';
+
+async function reportCode(env, threadId) {
+  const enc = new TextEncoder();
+  const key = await crypto.subtle.importKey('raw', enc.encode(env.DISCORD_BOT_TOKEN), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = new Uint8Array(await crypto.subtle.sign('HMAC', key, enc.encode(`report:${threadId}`)));
+  const n = ((sig[0] << 16) | (sig[1] << 8) | sig[2]) % 10000;
+  return `${String(threadId).slice(-4)}-${String(n).padStart(4, '0')}`;
+}
+
+function claimModal() {
+  return {
+    type: 9,
+    data: {
+      custom_id: 'rep:claimmodal',
+      title: 'بلاغي من الموقع',
+      components: [
+        {
+          type: 1,
+          components: [
+            { type: 4, custom_id: 'code', label: 'رقم البلاغ اللي ظهر لك في الموقع', style: 1, required: true, min_length: 8, max_length: 12, placeholder: '1234-5678' },
+          ],
+        },
+      ],
+    },
+  };
+}
+
+/** يربط العضو بصفحة بلاغه اللي رفعه من الموقع بالرقم اللي ظهر له هناك */
+export async function claimReport(env, it, userId, raw) {
+  // أرقام عربية أو إنجليزية، مع أو بدون الشرطة
+  const digits = String(raw || '')
+    .replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
+    .replace(/\D/g, '');
+  const bad = 'الرقم مو صحيح. انسخه مثل ما ظهر لك في الموقع بعد إرسال البلاغ (8 أرقام).';
+  if (digits.length !== 8) return bad;
+  const code = `${digits.slice(0, 4)}-${digits.slice(4)}`;
+  const active = (await dc(env, 'GET', `/guilds/${it.guild_id || GUILD_ID}/threads/active`)).threads || [];
+  const archived =
+    (await dc(env, 'GET', `/channels/${REPORTS_CHANNEL}/threads/archived/private?limit=50`, undefined, true))?.threads || [];
+  let found = null;
+  for (const t of [...active, ...archived]) {
+    if (t.parent_id !== REPORTS_CHANNEL || !String(t.id).endsWith(digits.slice(0, 4))) continue;
+    if ((await reportCode(env, t.id)) === code) {
+      found = t;
+      break;
+    }
+  }
+  if (!found) return bad;
+  if (await dc(env, 'GET', `/channels/${found.id}/thread-members/${userId}`, undefined, true)) return `هذي صفحة بلاغك: <#${found.id}>`;
+  if (found.thread_metadata?.locked) return 'هذا البلاغ انقفل. إذا المشكلة باقية ارفع بلاغ جديد بزر «رفع بلاغ».';
+  // أول رسالة في الصفحة رقمها نفس رقم الصفحة؟ لا: نقرأ أقدم رسالة ونتأكد إن البلاغ ما انربط بأحد
+  const first = (await dc(env, 'GET', `/channels/${found.id}/messages?limit=1&after=0`))?.[0];
+  if (!first?.content?.startsWith(SITE_MARK) || first.content.includes('صاحبه <@')) return 'هذا البلاغ مربوط بعضو ثاني. إذا هو بلاغك افتح استفسار ونساعدك.';
+  if (found.thread_metadata?.archived) await dc(env, 'PATCH', `/channels/${found.id}`, { archived: false });
+  await dc(env, 'PUT', `/channels/${found.id}/thread-members/${userId}`);
+  await dc(env, 'PATCH', `/channels/${found.id}/messages/${first.id}`, {
+    content: `🌐 بلاغ من الموقع، صاحبه <@${userId}>`,
+    allowed_mentions: { parse: [] },
+  });
+  await dc(env, 'POST', `/channels/${found.id}/messages`, {
+    content: `أهلاً <@${userId}> 👋 هذي صفحة بلاغك اللي رفعته من الموقع، وسيتم الرد عليك قريباً.`,
+    allowed_mentions: { users: [userId] },
+  });
+  await notifyOwner(env, `🔗 <@${userId}> انربط ببلاغه من الموقع: <#${found.id}>`);
+  return `✅ هذي صفحة بلاغك: <#${found.id}>`;
 }
 
 async function closeReport(env, threadId, userId) {

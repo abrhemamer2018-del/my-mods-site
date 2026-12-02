@@ -556,6 +556,7 @@ const myFiles = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop()
       </div>
       <div class="rf-done" id="report-done" hidden>
         <p id="report-done-text"></p>
+        <p class="rf-code" id="report-code-row" hidden>رقم بلاغك: <strong id="report-code" dir="ltr"></strong></p>
         <a class="btn btn-primary" href={SOCIAL.find((s) => s.icon === 'discord')?.url} target="_blank" rel="noopener">ادخل الديسكورد</a>
       </div>
       <p class="muted rf-alt">
@@ -981,9 +982,23 @@ const myFiles = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop()
   .report-form textarea {
     resize: vertical;
   }
+  .rf-code {
+    font-size: 1.05rem;
+  }
+  .rf-code strong {
+    padding: 2px 10px;
+    border-radius: 8px;
+    background: var(--bg-2);
+    color: var(--accent);
+    font-size: 1.25rem;
+    letter-spacing: 1px;
+    user-select: all;
+  }
+  /* لا left:-9999px هنا: في صفحة RTL يصنع شريط تمرير أفقي أسفل نافذة البلاغ */
   .rf-hp {
     position: absolute;
-    left: -9999px;
+    clip-path: inset(50%);
+    pointer-events: none;
     width: 1px;
     height: 1px;
     opacity: 0;
@@ -2036,7 +2051,13 @@ const myFiles = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop()
         if (doneText)
           doneText.textContent = out.linked
             ? 'فتحنا لك صفحة خاصة ببلاغك في سيرفر ديسكورد تعريبات، لا يراها غيرك وغير الإدارة، وسنرد عليك فيها.'
-            : 'بلاغك وصل للإدارة فقط ولا يراه أحد غيرها. لنرد عليك: ادخل سيرفر ديسكورد تعريبات واضغط زر «رفع بلاغ»، فتنفتح لك صفحة خاصة بينك وبين الإدارة.';
+            : 'بلاغك وصل للإدارة فقط ولا يراه أحد غيرها. لنرد عليك: احفظ رقم بلاغك، ثم ادخل سيرفر ديسكورد تعريبات واضغط زر «بلاغي من الموقع» في قناة الإبلاغ عن مشكلة واكتب الرقم، فتنفتح لك صفحة بلاغك الخاصة.';
+        const codeRow = document.getElementById('report-code-row');
+        const codeEl = document.getElementById('report-code');
+        if (codeRow && codeEl) {
+          codeEl.textContent = out.code || '';
+          codeRow.toggleAttribute('hidden', out.linked || !out.code);
+        }
         document.getElementById('report-done')?.removeAttribute('hidden');
       } catch (ex) {
         status.className = 'rf-status err';
