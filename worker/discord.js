@@ -1018,8 +1018,10 @@ export async function linkReport(env, thread, userId) {
   if (await dc(env, 'GET', `/channels/${t.id}/thread-members/${userId}`, undefined, true)) return 'member';
   if (t.thread_metadata?.locked) return 'locked';
   // أقدم رسالة في الصفحة: علامة بلاغ الموقع، وما انربط بأحد بعد
-  const first = (await dc(env, 'GET', `/channels/${t.id}/messages?limit=1&after=0`))?.[0];
-  if (!first?.content?.startsWith(SITE_MARK) || first.content.includes('صاحبه <@')) return 'taken';
+  // (2026-12-02: أقدم رسالة قد تكون سطر النظام «أضاف صاحب السيرفر»، فنبحث عن بطاقة البوت بين أول الرسائل)
+  const early = (await dc(env, 'GET', `/channels/${t.id}/messages?limit=10&after=0`)) || [];
+  const first = early.find((m) => m.author?.bot && m.content?.startsWith(SITE_MARK));
+  if (!first || first.content.includes('صاحبه <@')) return 'taken';
   if (t.thread_metadata?.archived) await dc(env, 'PATCH', `/channels/${t.id}`, { archived: false });
   await dc(env, 'PUT', `/channels/${t.id}/thread-members/${userId}`);
   await dc(env, 'PATCH', `/channels/${t.id}/messages/${first.id}`, {
