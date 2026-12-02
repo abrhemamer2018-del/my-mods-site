@@ -37,6 +37,8 @@ export const TAGS = {
   queue: 'بانتظار دورها',
 };
 
+import { isAbusive } from './moderation.js';
+
 const API = 'https://discord.com/api/v10';
 const SITE_URL = 'https://ta3reebat.com';
 const VOTES_FIELD = 'الأصوات';
@@ -94,6 +96,19 @@ export async function discordInteraction(request, env, ctx, helpers) {
 
   if (it.type === 3 && id === 'ask:close') {
     ctx.waitUntil(background(env, it, () => closeInquiry(env, it.channel_id, userId)));
+    return reply({ type: 5, data: { flags: EPHEMERAL } });
+  }
+
+  if (it.type === 3 && id === 'rep:open') return reply(reportModal());
+
+  if (it.type === 5 && id === 'rep:modal') {
+    const f = modalFields(it);
+    ctx.waitUntil(background(env, it, () => openMemberReport(env, it, userId, f)));
+    return reply({ type: 5, data: { flags: EPHEMERAL } });
+  }
+
+  if (it.type === 3 && id === 'rep:close') {
+    ctx.waitUntil(background(env, it, () => closeReport(env, it.channel_id, userId)));
     return reply({ type: 5, data: { flags: EPHEMERAL } });
   }
 
@@ -753,7 +768,7 @@ async function openInquiry(env, it, userId) {
     content:
       `أهلاً <@${userId}> 👋 هذي صفحتك الخاصة، ما يشوفها غيرك وغير <@&${ADMIN_ROLE}>.\n` +
       'اكتب استفسارك بالتفصيل هنا (وأرفق صورة إذا تحتاج)، وبنرد عليك هنا بأقرب وقت.\n' +
-      '⚠️ إذا عندك مشكلة في تعريب لعبة، البلاغ يكون في <#1558118652979454053> عشان نتابعه مع باقي البلاغات.',
+      `⚠️ إذا عندك مشكلة في تعريب لعبة، ارفع بلاغ من <#${REPORTS_CHANNEL}> عشان نتابعه مع باقي البلاغات.`,
     allowed_mentions: { users: [userId], roles: [ADMIN_ROLE] },
     components: [
       { type: 1, components: [{ type: 2, style: 4, custom_id: 'ask:close', emoji: { name: '🔒' }, label: 'إغلاق الاستفسار' }] },
@@ -772,6 +787,172 @@ async function closeInquiry(env, threadId, userId) {
   });
   await dc(env, 'PATCH', `/channels/${threadId}`, { archived: true, locked: true });
   return '🔒 انقفل الاستفسار.';
+}
+
+// ------------------------------------------------------------
+//  البلاغات الخاصة (user's rule 2026-12-02): كل بلاغ صفحة خاصة (Thread خاص type 12) في روم 🚨 البلاغات،
+//  ما يشوفها غير صاحب البلاغ والإدارة. من ديسكورد: زر «رفع بلاغ» ← نموذج. من الموقع: reportProblem ← openSiteReport،
+//  وإذا كتب الزائر اسمه في ديسكورد وهو عضو في السيرفر ينضاف لصفحة بلاغه.
+//  حالة البلاغ في أول اسم الصفحة: 🟡 قيد الفحص، 🟢 تم الحل، 🔵 بانتظار رد اللاعب، ⚪ ليس من التعريب.
+// ------------------------------------------------------------
+export const REPORTS_CHANNEL = '1577669386511323206';
+export const OLD_REPORTS_FORUM = '1558118652979454053';
+const GUILD_ID = '1554792025654825030';
+const REPORTS_OPEN_MAX = 3;
+const REPORT_COLOR = 0xe0344f;
+
+function reportModal() {
+  const input = (custom_id, label, style, extra) => ({
+    type: 1,
+    components: [{ type: 4, custom_id, label, style, required: true, ...extra }],
+  });
+  return {
+    type: 9,
+    data: {
+      custom_id: 'rep:modal',
+      title: 'رفع بلاغ عن مشكلة',
+      components: [
+        input('game', 'اسم اللعبة', 1, { min_length: 2, max_length: 80 }),
+        input('store', 'المتجر', 1, { min_length: 2, max_length: 30, placeholder: 'Steam أو Epic أو GOG أو غيره' }),
+        input('version', 'إصدار التعريب (إذا تعرفه)', 1, { required: false, max_length: 20, placeholder: 'مثال: 1.2' }),
+        input('text', 'وش المشكلة بالضبط؟', 2, {
+          min_length: 10,
+          max_length: 1500,
+          placeholder: 'مثال: ثبّت التعريب لكن القوائم باقية إنجليزي. الصور ترسلها بعد ما تنفتح صفحتك.',
+        }),
+      ],
+    },
+  };
+}
+
+/** قيم حقول النموذج باسم كل حقل (يدعم شكل الصفوف القديم وشكل Label الجديد) */
+function modalFields(it) {
+  const out = {};
+  for (const row of it.data?.components || []) {
+    for (const c of row.components || (row.component ? [row.component] : [])) {
+      if (c?.custom_id) out[c.custom_id] = String(c.value || '').trim();
+    }
+  }
+  return out;
+}
+
+/** يفتح صفحة البلاغ الخاصة ويكتب فيها بطاقة البلاغ. memberId: صاحب البلاغ إن كان معروفاً في السيرفر */
+async function createReportThread(env, { title, fields, url, memberId, intro }) {
+  const t = await dc(env, 'POST', `/channels/${REPORTS_CHANNEL}/threads`, {
+    name: `🟡 بلاغ: ${title}`.slice(0, 100),
+    type: 12,
+    invitable: false,
+    auto_archive_duration: 10080,
+  });
+  if (memberId) await dc(env, 'PUT', `/channels/${t.id}/thread-members/${memberId}`);
+  // صاحب السيرفر ما عنده رتبة Admin، فمنشن الرتبة ما يضيفه
+  if (env.DISCORD_OWNER_ID && env.DISCORD_OWNER_ID !== memberId) {
+    try {
+      await dc(env, 'PUT', `/channels/${t.id}/thread-members/${env.DISCORD_OWNER_ID}`);
+    } catch (err) {
+      console.log('add owner to report failed', err.message);
+    }
+  }
+  await dc(env, 'POST', `/channels/${t.id}/messages`, {
+    content: intro,
+    // نص البلاغ من الزائر: لا منشن منه إطلاقاً، المنشن لصاحب البلاغ ورتبة الإدارة بس
+    allowed_mentions: { users: memberId ? [memberId] : [], roles: [ADMIN_ROLE] },
+    embeds: [{ title: `⚠️ بلاغ: ${title}`.slice(0, 250), url, color: REPORT_COLOR, fields, timestamp: new Date().toISOString() }],
+    components: [
+      { type: 1, components: [{ type: 2, style: 4, custom_id: 'rep:close', emoji: { name: '🔒' }, label: 'إغلاق البلاغ' }] },
+    ],
+  });
+  return t;
+}
+
+/** بلاغ من زر ديسكورد */
+async function openMemberReport(env, it, userId, f) {
+  const user = it.member?.user || it.user || {};
+  const game = (f.game || '').slice(0, 80);
+  const text = (f.text || '').slice(0, 1500);
+  if (game.length < 2 || text.length < 10) return 'اكتب اسم اللعبة ووصف المشكلة (10 أحرف على الأقل).';
+  if (isAbusive(game, text, f.store, f.version)) return 'ما نقدر نستقبل البلاغ بهالصيغة. اكتب المشكلة بكلام محترم وحاول مرة ثانية.';
+
+  // حد للبلاغات المفتوحة لكل عضو (نفحص أحدث 20 صفحة مفتوحة بس)
+  const active = await dc(env, 'GET', `/guilds/${it.guild_id || GUILD_ID}/threads/active`);
+  const mine = [];
+  const open = (active.threads || []).filter((t) => t.parent_id === REPORTS_CHANNEL).slice(-20);
+  for (const t of open) {
+    if (await dc(env, 'GET', `/channels/${t.id}/thread-members/${userId}`, undefined, true)) mine.push(t);
+  }
+  if (userId !== env.DISCORD_OWNER_ID && mine.length >= REPORTS_OPEN_MAX) {
+    return (
+      `عندك ${mine.length} بلاغات مفتوحة: ${mine.map((t) => `<#${t.id}>`).join(' ')}\n` +
+      'اكتب في صفحة بلاغك، أو اقفل اللي انحل منها بزر «إغلاق البلاغ» ثم ارفع بلاغ جديد.'
+    );
+  }
+
+  const fields = [{ name: 'المتجر', value: (f.store || 'غير محدد').slice(0, 30), inline: true }];
+  if (f.version) fields.push({ name: 'إصدار التعريب', value: f.version.slice(0, 20), inline: true });
+  fields.push({ name: 'الوصف', value: text });
+  const t = await createReportThread(env, {
+    title: game,
+    fields,
+    memberId: userId,
+    intro:
+      `أهلاً <@${userId}> 👋 هذي صفحة بلاغك الخاصة، ما يشوفها غيرك وغير <@&${ADMIN_ROLE}>.\n` +
+      '📎 أرفق هنا صورة للمشكلة إذا عندك، وبنرد عليك هنا بأقرب وقت.',
+  });
+  await notifyOwner(env, `🚨 **بلاغ جديد** من <@${userId}> (${user.username}): <#${t.id}>`);
+  return `✅ انفتحت لك صفحة بلاغ خاصة: <#${t.id}>\nأرفق صورة المشكلة هناك، وبنرد عليك فيها.`;
+}
+
+/** عضو السيرفر اللي كتب الزائر اسمه في خانة التواصل (تطابق تام واحد فقط)، وإلا null */
+async function findMember(env, contact) {
+  const q = String(contact || '').trim().replace(/^@+/, '').replace(/#\d{1,4}$/, '').trim();
+  if (q.length < 2 || q.length > 40) return null;
+  try {
+    if (/^\d{17,20}$/.test(q)) {
+      const m = await dc(env, 'GET', `/guilds/${GUILD_ID}/members/${q}`, undefined, true);
+      return m && !m.user?.bot ? m.user.id : null;
+    }
+    const list = await dc(env, 'GET', `/guilds/${GUILD_ID}/members/search?limit=10&query=${encodeURIComponent(q)}`);
+    const want = q.toLowerCase();
+    const same = (v) => String(v || '').trim().toLowerCase() === want;
+    const people = (list || []).filter((m) => !m.user?.bot);
+    // اسم المستخدم فريد في ديسكورد؛ الاسم الظاهر يُقبل فقط إذا ما تكرر
+    const byUser = people.filter((m) => same(m.user.username));
+    if (byUser.length === 1) return byUser[0].user.id;
+    const byName = people.filter((m) => same(m.user.global_name) || same(m.nick));
+    return byName.length === 1 ? byName[0].user.id : null;
+  } catch (err) {
+    console.log('findMember failed', err.message);
+    return null;
+  }
+}
+
+/** بلاغ من نموذج الموقع. يرجع { linked }: هل انضاف صاحب البلاغ لصفحته */
+export async function openSiteReport(env, { title, url, fields, contact }) {
+  const memberId = await findMember(env, contact);
+  const t = await createReportThread(env, {
+    title,
+    url,
+    fields,
+    memberId,
+    intro: memberId
+      ? `أهلاً <@${memberId}> 👋 وصلنا بلاغك اللي رفعته من الموقع. هذي صفحته الخاصة، ما يشوفها غيرك وغير <@&${ADMIN_ROLE}>.\n` +
+        '📎 أرفق هنا صورة للمشكلة إذا عندك، وبنرد عليك هنا بأقرب وقت.\n' +
+        '-# إذا مو أنت اللي رفعت هذا البلاغ اضغط «إغلاق البلاغ».'
+      : `🌐 بلاغ من الموقع <@&${ADMIN_ROLE}>\n-# صاحبه ما كتب اسمه في ديسكورد أو مو موجود في السيرفر، فالصفحة للإدارة بس.`,
+  });
+  await notifyOwner(env, `🚨 **بلاغ جديد من الموقع** (${title}): <#${t.id}>`);
+  return { linked: !!memberId, threadId: t.id };
+}
+
+async function closeReport(env, threadId, userId) {
+  const t = await dc(env, 'GET', `/channels/${threadId}`, undefined, true);
+  if (!t || t.parent_id !== REPORTS_CHANNEL) return 'هذا الزر يشتغل داخل صفحة البلاغ بس.';
+  await dc(env, 'POST', `/channels/${threadId}/messages`, {
+    content: `🔒 <@${userId}> قفل البلاغ. إذا رجعت المشكلة أو عندك مشكلة ثانية ارفع بلاغ جديد من <#${REPORTS_CHANNEL}>.`,
+    allowed_mentions: { parse: [] },
+  });
+  await dc(env, 'PATCH', `/channels/${threadId}`, { archived: true, locked: true });
+  return '🔒 انقفل البلاغ.';
 }
 
 /** تنبيه لصاحب السيرفر في قناة التنبيهات الخاصة مع منشن. فشله لا يوقف الطلب */

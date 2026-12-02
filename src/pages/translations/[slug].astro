@@ -546,8 +546,8 @@ const myFiles = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop()
         <textarea name="text" rows="4" required minlength="10" maxlength="1500" placeholder="ماذا حدث بالضبط؟ مثلاً: ثبّتُّ التعريب لكن القوائم ما زالت بالإنجليزي."></textarea>
       </label>
       <label>
-        للتواصل معك (اختياري)
-        <input name="contact" maxlength="100" placeholder="اسمك في ديسكورد (حتى ننبّهك لما نرد)" />
+        اسمك في ديسكورد (اختياري)
+        <input name="contact" maxlength="100" placeholder="اكتبه لنفتح لك صفحة خاصة ببلاغك في سيرفرنا" />
       </label>
 
       <div class="rf-actions">
@@ -555,12 +555,12 @@ const myFiles = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop()
         <span class="rf-status" id="report-status" role="status"></span>
       </div>
       <div class="rf-done" id="report-done" hidden>
-        <p>تابع الرد على بلاغك في سيرفر ديسكورد تعريبات.</p>
+        <p id="report-done-text"></p>
         <a class="btn btn-primary" href={SOCIAL.find((s) => s.icon === 'discord')?.url} target="_blank" rel="noopener">ادخل الديسكورد</a>
       </div>
       <p class="muted rf-alt">
         تفضّل المتابعة مباشرة؟{" "}
-        <a href={SITE.reportDiscordUrl} target="_blank" rel="noopener">اكتب في قناة #الإبلاغ-عن-مشكلة في ديسكورد</a>
+        <a href={SITE.reportDiscordUrl} target="_blank" rel="noopener">افتح بلاغاً خاصاً في سيرفر ديسكورد</a>
       </p>
     </form>
   </dialog>
@@ -2031,6 +2031,12 @@ const myFiles = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop()
         status.className = 'rf-status ok';
         status.textContent = '✅ وصل بلاغك، شكراً لك!';
         form.reset();
+        // البلاغ خاص: لا يراه غير الإدارة، وصاحبه إن كتب اسمه في ديسكورد وكان عضواً في السيرفر
+        const doneText = document.getElementById('report-done-text');
+        if (doneText)
+          doneText.textContent = out.linked
+            ? 'فتحنا لك صفحة خاصة ببلاغك في سيرفر ديسكورد تعريبات، لا يراها غيرك وغير الإدارة، وسنرد عليك فيها.'
+            : 'بلاغك وصل للإدارة فقط ولا يراه أحد غيرها. لنرد عليك: ادخل سيرفر ديسكورد تعريبات واضغط زر «رفع بلاغ»، فتنفتح لك صفحة خاصة بينك وبين الإدارة.';
         document.getElementById('report-done')?.removeAttribute('hidden');
       } catch (ex) {
         status.className = 'rf-status err';

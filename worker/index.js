@@ -9,7 +9,7 @@
 //    GITHUB_TOKEN    توكن GitHub بصلاحية Contents: Read and write على المستودع
 // ============================================================
 import { isAbusive } from './moderation.js';
-import { discordInteraction, closeTranslatedRequest, queueTick } from './discord.js';
+import { discordInteraction, closeTranslatedRequest, queueTick, openSiteReport } from './discord.js';
 import { keepPresence, botStatus } from './presence.js';
 export { BotPresence } from './presence.js';
 import { indexNowCheck } from './indexnow.js';
@@ -530,8 +530,8 @@ async function steamGame(url) {
 }
 
 // ------------------------------------------------------------
-//  بلاغات المشاكل من الزوار ← قناة البلاغات في ديسكورد
-//  السر DISCORD_REPORTS_WEBHOOK_URL يُضاف في Cloudflare (Secret)
+//  بلاغات المشاكل من الزوار ← صفحة خاصة (Thread خاص) في روم البلاغات بديسكورد، يفتحها البوت
+//  (منذ 2026-12-02: لا يراها غير الإدارة وصاحب البلاغ إن كتب اسمه في ديسكورد وهو عضو في السيرفر)
 // ------------------------------------------------------------
 const REPORT_TYPES = {
   'not-showing': 'التعريب لا يظهر في اللعبة',
@@ -541,16 +541,6 @@ const REPORT_TYPES = {
   other: 'أخرى',
 };
 const REPORT_STORES = ['Steam', 'Epic', 'GOG', 'Xbox / Game Pass', 'أخرى'];
-
-// وسوم منتدى 🚨・الإبلاغ-عن-مشكلة (أُنشئت 2026-11-30). الحالات: قيد الفحص / تم الحل / بانتظار رد اللاعب / ليس من التعريب
-const REPORT_TAGS = {
-  checking: '1577002843213398056',
-  Steam: '1577002843238309891',
-  Epic: '1577002843238309892',
-  GOG: '1577002843238309893',
-  'Xbox / Game Pass': '1577002843238309894',
-  أخرى: '1577002843238309895',
-};
 
 const REPORTS_PER_DAY = 5;
 
@@ -569,7 +559,7 @@ async function checkDailyReports(request) {
 }
 
 async function reportProblem(request, env, url) {
-  if (!env.DISCORD_REPORTS_WEBHOOK_URL) throw httpError(503, 'الإبلاغ غير متاح حالياً، استخدم ديسكورد');
+  if (!env.DISCORD_BOT_TOKEN) throw httpError(503, 'الإبلاغ غير متاح حالياً، استخدم ديسكورد');
   if (env.REPORT_LIMITER) {
     const { success } = await env.REPORT_LIMITER.limit({ key: request.headers.get('CF-Connecting-IP') || 'unknown' });
     if (!success) throw httpError(429, 'أرسلت بلاغات كثيرة، انتظر دقيقة ثم حاول مرة أخرى');
@@ -608,65 +598,17 @@ async function reportProblem(request, env, url) {
   ];
   if (p.version) fields.push({ name: 'إصدار التعريب', value: String(p.version).slice(0, 20), inline: true });
   fields.push({ name: 'الوصف', value: text });
-  if (contact) fields.push({ name: 'للتواصل', value: contact });
+  if (contact) fields.push({ name: 'للتواصل (كما كتبه الزائر)', value: contact });
 
-  const body = {
-    username: 'بلاغات التعريب',
-    avatar_url: `${SITE_URL}/icon-512.png`,
-    // لا تنبيهات @everyone أو منشن من نص الزائر
-    allowed_mentions: { parse: [] },
-    embeds: [
-      { title: `⚠️ بلاغ: ${title}`.slice(0, 250), url: page, color: 0xe0344f, fields, timestamp: new Date().toISOString() },
-    ],
-  };
-  // wait=true: يرجع ديسكورد الرسالة، ومنها رقم منشور المنتدى
-  const hook = new URL(env.DISCORD_REPORTS_WEBHOOK_URL);
-  hook.searchParams.set('wait', 'true');
-  const send = (b) =>
-    fetch(hook, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(b),
-    });
-  let res = await send(body);
-  // إن كانت القناة منتدى (Forum) فهي تحتاج عنواناً لكل منشور
-  let forum = false;
-  if (res.status === 400 && /thread/i.test(await res.clone().text())) {
-    forum = true;
-    const named = { ...body, thread_name: `بلاغ: ${title}`.slice(0, 100) };
-    // وسم الحالة «قيد الفحص» + وسم المتجر؛ إن رفض ديسكورد الوسوم (حُذف وسم مثلاً) يُرسل البلاغ بدونها
-    const applied_tags = [REPORT_TAGS.checking, REPORT_TAGS[store]].filter(Boolean);
-    res = await send({ ...named, applied_tags });
-    if (res.status === 400) res = await send(named);
-  }
-  if (!res.ok) {
-    console.log('Report webhook error', res.status, await res.text());
+  let out;
+  try {
+    out = await openSiteReport(env, { title, url: page, fields, contact });
+  } catch (err) {
+    console.log('Report thread error', err.message);
     throw httpError(502, 'تعذّر إرسال البلاغ، حاول لاحقاً أو استخدم ديسكورد');
   }
-  // رد البوت تحت البلاغ مباشرة (فشله لا يُفشل البلاغ)
-  if (forum) await replyToReport(env, (await res.json().catch(() => null))?.channel_id);
-  return { ok: true };
-}
-
-const REPORT_REPLY =
-  '✅ وصلنا بلاغك، شكراً لك!\nفريق تعريبات بيراجعه في أقرب وقت.';
-
-async function replyToReport(env, threadId) {
-  if (!env.DISCORD_BOT_TOKEN || !threadId) return;
-  try {
-    const res = await fetch(`https://discord.com/api/v10/channels/${threadId}/messages`, {
-      method: 'POST',
-      headers: {
-        Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`,
-        'Content-Type': 'application/json',
-        'User-Agent': 'DiscordBot (https://ta3reebat.com, 1)',
-      },
-      body: JSON.stringify({ content: REPORT_REPLY, allowed_mentions: { parse: [] } }),
-    });
-    if (!res.ok) console.log('Report reply error', res.status, await res.text());
-  } catch (err) {
-    console.log('Report reply error', err.message);
-  }
+  // linked: انفتحت لصاحب البلاغ صفحته الخاصة في السيرفر (كتب اسمه في ديسكورد وهو عضو)
+  return { ok: true, linked: out.linked };
 }
 
 // ------------------------------------------------------------
