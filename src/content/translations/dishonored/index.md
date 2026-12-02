@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-11
 addedAt: 2026-10-11T19:36:08+03:00
 gameRelease: 2012-10-08
-version: "1.2"
+version: "1.3"
 cover: ./cover-mv41mb5w.webp
 screenshots:
   - ./shot-mv41mwnmuyv.webp
@@ -25,6 +25,12 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.3"
+    date: 2026-12-02
+    at: 2026-12-02T17:40:00.000Z
+    notes:
+      - "إصلاح النصوص المقلوبة والملتصقة في دفتر اليوميات (أسماء الأغراض وأوصافها والتسجيلات الصوتية) وفي كل اللعبة"
+      - "تقصير بعض أسماء الأغراض لتتسع تحت صورها"
   - version: "1.2"
     date: 2026-12-02
     at: 2026-12-02T16:05:00.000Z
