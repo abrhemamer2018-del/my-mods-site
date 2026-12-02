@@ -609,7 +609,8 @@ async function reportProblem(request, env, url) {
   }
   // linked: انفتحت لصاحب البلاغ صفحته الخاصة في السيرفر (كتب اسمه في ديسكورد وهو عضو)
   // code: رقم البلاغ لمن لم يُربط، يكتبه في زر «بلاغي من الموقع» بالسيرفر فتنفتح له صفحة بلاغه
-  return { ok: true, linked: out.linked, code: out.code || null };
+  // invite: دعوة لشخص واحد؛ من يدخل السيرفر منها ينضاف لصفحة بلاغه تلقائياً
+  return { ok: true, linked: out.linked, code: out.code || null, invite: out.invite || null };
 }
 
 // ------------------------------------------------------------

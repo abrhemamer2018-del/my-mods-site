@@ -949,7 +949,8 @@ export async function openSiteReport(env, { title, url, fields, contact }) {
           `-# صاحبه ما انربط بعضو في السيرفر، فالصفحة للإدارة بس. رقم البلاغ عنده: ${await reportCode(env, thread.id)}`,
   });
   await notifyOwner(env, `🚨 **بلاغ جديد من الموقع** (${title}): <#${t.id}>`);
-  return { linked: !!memberId, threadId: t.id, code: memberId ? null : await reportCode(env, t.id) };
+  if (memberId) return { linked: true, threadId: t.id, code: null, invite: null };
+  return { linked: false, threadId: t.id, code: await reportCode(env, t.id), invite: await reportInvite(env, t.id) };
 }
 
 // ---- رقم البلاغ (user 2026-12-02): زائر الموقع اللي ما انربط باسمه ياخذ رقماً، يكتبه في زر «بلاغي من الموقع»
@@ -1003,23 +1004,51 @@ export async function claimReport(env, it, userId, raw) {
     }
   }
   if (!found) return bad;
-  if (await dc(env, 'GET', `/channels/${found.id}/thread-members/${userId}`, undefined, true)) return `هذي صفحة بلاغك: <#${found.id}>`;
-  if (found.thread_metadata?.locked) return 'هذا البلاغ انقفل. إذا المشكلة باقية ارفع بلاغ جديد بزر «رفع بلاغ».';
-  // أول رسالة في الصفحة رقمها نفس رقم الصفحة؟ لا: نقرأ أقدم رسالة ونتأكد إن البلاغ ما انربط بأحد
-  const first = (await dc(env, 'GET', `/channels/${found.id}/messages?limit=1&after=0`))?.[0];
-  if (!first?.content?.startsWith(SITE_MARK) || first.content.includes('صاحبه <@')) return 'هذا البلاغ مربوط بعضو ثاني. إذا هو بلاغك افتح استفسار ونساعدك.';
-  if (found.thread_metadata?.archived) await dc(env, 'PATCH', `/channels/${found.id}`, { archived: false });
-  await dc(env, 'PUT', `/channels/${found.id}/thread-members/${userId}`);
-  await dc(env, 'PATCH', `/channels/${found.id}/messages/${first.id}`, {
+  const res = await linkReport(env, found, userId);
+  if (res === 'member' || res === 'linked') return `${res === 'linked' ? '✅ ' : ''}هذي صفحة بلاغك: <#${found.id}>`;
+  if (res === 'locked') return 'هذا البلاغ انقفل. إذا المشكلة باقية ارفع بلاغ جديد بزر «رفع بلاغ».';
+  return 'هذا البلاغ مربوط بعضو ثاني. إذا هو بلاغك افتح استفسار ونساعدك.';
+}
+
+/** يضيف العضو لصفحة بلاغ الموقع اللي ما انربطت بأحد. thread: كائن الصفحة أو رقمها.
+ *  يرجع: linked (انضاف الحين) / member (هو فيها أصلاً) / locked / taken (مربوطة بغيره) / missing */
+export async function linkReport(env, thread, userId) {
+  const t = typeof thread === 'string' ? await dc(env, 'GET', `/channels/${thread}`, undefined, true) : thread;
+  if (!t || t.parent_id !== REPORTS_CHANNEL) return 'missing';
+  if (await dc(env, 'GET', `/channels/${t.id}/thread-members/${userId}`, undefined, true)) return 'member';
+  if (t.thread_metadata?.locked) return 'locked';
+  // أقدم رسالة في الصفحة: علامة بلاغ الموقع، وما انربط بأحد بعد
+  const first = (await dc(env, 'GET', `/channels/${t.id}/messages?limit=1&after=0`))?.[0];
+  if (!first?.content?.startsWith(SITE_MARK) || first.content.includes('صاحبه <@')) return 'taken';
+  if (t.thread_metadata?.archived) await dc(env, 'PATCH', `/channels/${t.id}`, { archived: false });
+  await dc(env, 'PUT', `/channels/${t.id}/thread-members/${userId}`);
+  await dc(env, 'PATCH', `/channels/${t.id}/messages/${first.id}`, {
     content: `🌐 بلاغ من الموقع، صاحبه <@${userId}>`,
     allowed_mentions: { parse: [] },
   });
-  await dc(env, 'POST', `/channels/${found.id}/messages`, {
+  await dc(env, 'POST', `/channels/${t.id}/messages`, {
     content: `أهلاً <@${userId}> 👋 هذي صفحة بلاغك اللي رفعته من الموقع، وسيتم الرد عليك قريباً.`,
     allowed_mentions: { users: [userId] },
   });
-  await notifyOwner(env, `🔗 <@${userId}> انربط ببلاغه من الموقع: <#${found.id}>`);
-  return `✅ هذي صفحة بلاغك: <#${found.id}>`;
+  await notifyOwner(env, `🔗 <@${userId}> انربط ببلاغه من الموقع: <#${t.id}>`);
+  return 'linked';
+}
+
+// ---- دعوة البلاغ (user 2026-12-02): بلاغ الموقع اللي صاحبه مو في السيرفر ياخذ رابط دعوة لشخص واحد.
+//      أول ما يدخل السيرفر منه، البوت (chatbot.js onJoin) يشوف إن الدعوة انصرفت فيضيفه لصفحة بلاغه.
+export const REPORT_INVITE_TTL = 7 * 86400;
+
+async function reportInvite(env, threadId) {
+  try {
+    const inv = await dc(env, 'POST', `/channels/${REPORTS_CHANNEL}/invites`, { max_age: REPORT_INVITE_TTL, max_uses: 1, unique: true });
+    const stub = env.BOT_PRESENCE.get(env.BOT_PRESENCE.idFromName('bot'));
+    const r = await stub.fetch('https://presence/report-invite', { method: 'POST', body: JSON.stringify({ code: inv.code, thread: threadId }) });
+    if (!r.ok) throw new Error(`store ${r.status}`);
+    return inv.code;
+  } catch (err) {
+    console.log('report invite failed', err.message);
+    return null;
+  }
 }
 
 async function closeReport(env, threadId, userId) {

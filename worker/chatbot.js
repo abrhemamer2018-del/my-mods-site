@@ -13,6 +13,7 @@
 // ============================================================
 import Anthropic from '@anthropic-ai/sdk';
 import { chatAbuse } from './moderation.js';
+import { linkReport, REPORT_INVITE_TTL } from './discord.js';
 
 const API = 'https://discord.com/api/v10';
 const SITE = 'https://ta3reebat.com';
@@ -193,6 +194,35 @@ export class ChatBot {
     this.errors = []; // آخر الأخطاء
     this.counts = {};
     this.client = env.ANTHROPIC_API_KEY ? new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 2 }) : null;
+  }
+
+  // ---- دعوات البلاغات: كل بلاغ موقع بلا صاحب له دعوة لشخص واحد (discord.js reportInvite)
+  async addReportInvite(code, thread) {
+    if (!/^[\w-]{2,32}$/.test(String(code)) || !/^\d{17,20}$/.test(String(thread))) return;
+    await this.state.storage.put(`rinv:${code}`, { thread, at: Date.now() });
+  }
+
+  /** عضو جديد دخل: إذا انصرفت دعوة بلاغ وحدة بالضبط فهو صاحب ذاك البلاغ، ينضاف لصفحته */
+  async onJoin(d) {
+    if (d.guild_id !== GUILD || !d.user?.id || d.user.bot) return;
+    const all = await this.state.storage.list({ prefix: 'rinv:' });
+    if (!all.size) return;
+    const now = Date.now();
+    const fresh = [];
+    for (const [key, v] of all) {
+      // الدعوة المنتهية بالوقت تختفي مثل المصروفة، فنشيلها قبل انتهائها بخمس دقايق
+      if (now - v.at > REPORT_INVITE_TTL * 1000 - 300_000) await this.state.storage.delete(key);
+      else fresh.push([key, v]);
+    }
+    if (!fresh.length) return;
+    const live = new Set((await dc(this.env, 'GET', `/guilds/${GUILD}/invites`)).map((i) => i.code));
+    const used = fresh.filter(([key]) => !live.has(key.slice(5)));
+    if (!used.length) return;
+    for (const [key] of used) await this.state.storage.delete(key);
+    // دعوتان انصرفتا مع بعض: ما نعرف من صاحب أي بلاغ، فما نربط أحد (يبقى له رقم البلاغ)
+    if (used.length > 1) return this.note('report-invite ambiguous');
+    const res = await linkReport(this.env, used[0][1].thread, d.user.id);
+    this.note(`report-invite ${res}`);
   }
 
   note(type) {

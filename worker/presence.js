@@ -10,8 +10,8 @@
 import { ChatBot } from './chatbot.js';
 
 const GATEWAY = 'https://gateway.discord.gg/?v=10&encoding=json';
-// GUILDS (1) + GUILD_MESSAGES (512) + MESSAGE_CONTENT (32768)
-const INTENTS = 1 | (1 << 9) | (1 << 15);
+// GUILDS (1) + GUILD_MEMBERS (2: دخول الأعضاء، لربط دعوة البلاغ) + GUILD_MESSAGES (512) + MESSAGE_CONTENT (32768)
+const INTENTS = 1 | (1 << 1) | (1 << 9) | (1 << 15);
 const TICK_MS = 30_000;
 const PRESENCE = {
   status: 'online',
@@ -37,6 +37,12 @@ export class BotPresence {
     // ‎/api/bot-status: حالة الاتصال وآخر الأحداث والأخطاء (بدون أسرار) لتشخيص البوت
     if (new URL(request.url).pathname === '/status') {
       return Response.json({ connected: !!this.ws, seq: this.seq, ...this.chat.status() });
+    }
+    // من worker/discord.js: دعوة بلاغ جديدة ← رقم صفحة البلاغ
+    if (new URL(request.url).pathname === '/report-invite' && request.method === 'POST') {
+      const { code, thread } = await request.json();
+      await this.chat.addReportInvite(code, thread);
+      return new Response('ok');
     }
     await this.ensure();
     return new Response('ok');
@@ -117,6 +123,7 @@ export class BotPresence {
         if (msg.t === 'READY') this.chat.setBotId(msg.d.user.id);
         else if (msg.t === 'MESSAGE_CREATE')
           this.chat.onMessage(msg.d).catch((e) => this.chat.fail('onMessage', e));
+        else if (msg.t === 'GUILD_MEMBER_ADD') this.chat.onJoin(msg.d).catch((e) => this.chat.fail('onJoin', e));
         break;
       case 11: // Heartbeat ACK
         this.acked = true;
