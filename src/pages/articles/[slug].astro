@@ -13,7 +13,7 @@ const { item } = Astro.props as { item: CollectionEntry<'articles'> };
 const d = item.data;
 const { Content } = await render(item);
 const og = d.cover ? (await getImage({ src: d.cover, width: 1200, format: 'jpg' })).src : undefined;
-const back = d.kind === 'lesson' ? { href: '/lessons/', label: 'الدروس' } : { href: '/articles/', label: 'المقالات' };
+const back = { href: '/articles/', label: 'المقالات' };
 // البيانات المنظمة (schema.org): مقال ومسار الصفحة، تفهمها محركات البحث
 const pageUrl = new URL(`/articles/${item.id}/`, Astro.site).href;
 const jsonLd = [

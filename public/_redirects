@@ -4,3 +4,6 @@
 /translations/the /translations/ 301
 /translations/007-first- /translations/007-first-light/ 301
 /translations/007-first-/ /translations/007-first-light/ 301
+# قسم الدروس حُذف (2026-12-02): يُحوَّل إلى المقالات
+/lessons/ /articles/ 301
+/lessons /articles/ 301

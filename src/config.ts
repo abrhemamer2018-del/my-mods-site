@@ -49,7 +49,6 @@ export const NAV: { label: string; href: string; badge?: string }[] = [
   { label: 'قادمة', href: '/upcoming/' },
   { label: 'تعريبات لايف', href: '/live/', badge: 'جديد' },
   { label: 'المقالات', href: '/articles/' },
-  { label: 'الدروس', href: '/lessons/' },
   { label: 'تواصل', href: '/contact/' },
 ];
 

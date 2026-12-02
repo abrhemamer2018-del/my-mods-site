@@ -46,7 +46,7 @@ import { CATEGORY_LABELS, SITE, STATUS_LABELS } from '../../config';
       <section id="view-list" class="view" hidden>
         <div class="tabs">
           <button class="tab active" data-type="translations">التعريبات</button>
-          <button class="tab" data-type="articles">المقالات والدروس</button>
+          <button class="tab" data-type="articles">المقالات</button>
           <button class="tab" data-type="pinned">📌 التعريبات المثبتة</button>
           <button class="tab" data-type="hero">🎞️ البانر الرئيسي</button>
           <button class="tab" data-type="soon">⏳ قريباً</button>
@@ -250,7 +250,7 @@ import { CATEGORY_LABELS, SITE, STATUS_LABELS } from '../../config';
             <div class="grid3">
               <label>
                 النوع
-                <select name="kind"><option value="article">مقال</option><option value="lesson">درس</option></select>
+                <select name="kind"><option value="article">مقال</option></select>
               </label>
               <label>التاريخ * <input name="date" type="date" required /></label>
               <label>الوسوم (افصل بفاصلة) <input name="tags" /></label>
@@ -1209,7 +1209,7 @@ https://ta3reebat.com/translations/${it.slug}/
     setPinMode(false);
     try {
       const items: { slug: string; title: string | null; date?: string | null }[] = await api('list?type=' + currentType);
-      $('#list-title').textContent = currentType === 'translations' ? 'التعريبات' : 'المقالات والدروس';
+      $('#list-title').textContent = currentType === 'translations' ? 'التعريبات' : 'المقالات';
       const isT = currentType === 'translations';
       // التعريبات: الأحدث أولاً، والتي لم تظهر بعد في فهرس الموقع في الأعلى
       if (isT) items.sort((a, b) => (b.date || '9999').localeCompare(a.date || '9999'));
