@@ -16,7 +16,7 @@ screenshots:
   - ./shot-mx7vko2affl.webp
   - ./shot-mx7vkvw4d8z.webp
   - ./shot-mx7vm14tz4l.webp
-video: https://www.youtube.com/watch?v=FTZ5csdOdac
+video: https://www.youtube.com/watch?v=MqYD8hMRAJ8
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_MyTimeAtSandrock_Installer.zip
