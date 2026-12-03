@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-06
 addedAt: 2026-10-07T03:13:07+03:00
 gameRelease: 2018-02-13
-version: "1.7"
+version: "1.7.1"
 cover: ./cover-muxcsvaf.webp
 banner: ./banner-muxcs5m6.webp
 screenshots:
@@ -27,6 +27,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.7.1"
+    date: 2026-12-03
+    at: 2026-12-03T05:30:00.000Z
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.7"
     date: 2026-11-16
     at: 2026-11-16T19:10:00+03:00
