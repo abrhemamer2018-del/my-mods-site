@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-30
 gameRelease: 2015-03-10
-version: "1.2"
+version: "1.2.1"
 cover: ./cover-mvv41vmc.webp
 screenshots:
   - ./shot-mvv51dwdlwk.webp
@@ -26,6 +26,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.1"
+    date: 2026-12-03
+    at: 2026-12-03T05:00:00.000Z
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.2"
     date: 2026-11-09
     at: 2026-11-09T14:20:00+03:00
