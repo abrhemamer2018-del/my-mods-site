@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-28
 gameRelease: 2020-03-24
-version: "1.2"
+version: "1.2.1"
 cover: ./cover-mvshw759.webp
 screenshots:
   - ./shot-mvshwihn3rh.webp
@@ -26,6 +26,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.1"
+    date: 2026-12-03
+    at: 2026-12-03T15:30:00+03:00
+    notes:
+      - "تحديث أداة التثبيت حتى لا يحظر ويندوز تنزيلها. التعريب نفسه لم يتغير"
   - version: "1.2"
     date: 2026-11-24
     at: 2026-11-24T04:15:00+03:00
