@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-22
 gameRelease: 2024-04-26
-version: "1.0"
+version: "1.1"
 cover: ./cover-mvjkpdz0.webp
 screenshots:
   - ./shot-mvjkqbg67l8.webp
@@ -20,12 +20,19 @@ video: https://www.youtube.com/watch?v=hhk4HAxLhq8
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_ManorLords_Installer.zip
-    size: 7.98 MB
+    size: 5.04 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1"
+    date: 2026-12-04
+    at: 2026-12-04T07:10:00+03:00
+    notes:
+      - "أداة التثبيت تعمل مع كل نسخ اللعبة، ولم تعد ترفض التثبيت بعد تحديث اللعبة"
+      - "تعريب 221 نصاً جديداً أضافها تحديث اللعبة (مثل كوخ نحّال الأحراش وبائع السمك)"
+      - "تصحيحات في بعض النصوص"
   - version: "1.0"
     date: 2026-10-22
     notes:
