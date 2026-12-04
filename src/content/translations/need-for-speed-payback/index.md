@@ -1,0 +1,62 @@
+---
+title: Need for Speed Payback
+titleAr: نيد فور سبيد باي باك
+summary: تدور الأحداث في العالم السفلي لمدينة "فورتشن فالي" (Fortune Valley)، حيث تفرقت أنت وطاقمك بسبب الخيانة، ثم جمعكم الانتقام من جديد للإطاحة بـ "ذا هاوس" (The House)، وهي عصابة شريرة تسيطر على كازينوهات المدينة ومجرميها وشرطتها. في جنة المقامرين الفاسدة هذه، المخاطر عالية ودائماً ما يفوز "ذا هاوس
+category: modern
+platforms:
+  - PC
+status: complete
+releaseDate: 2026-12-04
+gameRelease: 2020-06-18
+version: "1.0"
+cover: ./cover-mx8yw0sg.webp
+screenshots:
+  - ./shot-mx8yxoa3vme.webp
+  - ./shot-mx8yxudq3xj.webp
+  - ./shot-mx8yyc8jifs.webp
+  - ./shot-mx8yyjf1xqi.webp
+  - ./shot-mx8yytgs6k0.webp
+downloads:
+  - label: تحميل مباشر
+    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_NFS_Payback_Installer.zip
+    size: 1.35 MB
+requirements: []
+team:
+  - name: IBRAHIM ALOBAIDI
+    role: معرب العاب
+changelog:
+  - version: "1.0"
+    date: 2026-12-04
+    notes:
+      - الإصدار الأول
+addedAt: 2026-12-04T12:40:05.318Z
+tags:
+  - Racing
+  - Open World
+  - Multiplayer
+  - Controller
+  - Combat Racing
+  - Sports
+  - Sandbox
+  - PvP
+  - Arcade
+  - Third Person
+  - First-Person
+  - Strategy
+---
+
+## طريقة التثبيت
+
+1. حمّل الملف وفك ضغطه.
+2. أغلق اللعبة إن كانت مفتوحة.
+3. شغّل الأداة واضغط **تثبيت**.
+4. شغّل اللعبة، وستفتح بالعربية مباشرة.
+
+الأداة سوف تجد مجلد اللعبة تلقائياً. وإن لم تجده، اضغط **«اختيار يدوي»** وحدد مجلد اللعبة. التعريب مجرّب على Steam. نسخ Epic و GOG قد تعمل لكنها غير مجرّبة.
+
+## ملاحظة
+
+قد تظهر رسالة "Windows protected your PC" أو تحذير، وهذا طبيعي:
+
+- **في المتصفح:** اضغط على النقاط الثلاث بجانب الملف ← **Keep** ← **Keep anyway**.
+- **عند التشغيل:** اضغط **More info** ← **Run anyway**.
