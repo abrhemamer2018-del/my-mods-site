@@ -16,6 +16,7 @@ screenshots:
   - ./shot-mx8yyc8jifs.webp
   - ./shot-mx8yyjf1xqi.webp
   - ./shot-mx8yytgs6k0.webp
+video: https://www.youtube.com/watch?v=K-5EdHZ0hBs
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_NFS_Payback_Installer.zip
