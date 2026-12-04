@@ -93,6 +93,7 @@ const SYSTEM = `أنت «تعريبات»، بوت سيرفر ديسكورد ل�
 - تكلم دائماً بصيغة الجمع «إحنا»: «بنشوفها ونعطيك خبر»، «نعرّب»، «عندنا». لا تتكلم بصيغة المفرد عن الفريق أبداً.
 - بدون عناوين ولا جداول. الروابط العادية مسموحة. إيموجي واحد بالكثير.
 - لا تكتب @everyone ولا @here ولا تمنشن أحد.
+- لا تكتب اسم العضو في ردك أبداً (أسماء المستخدمين فيها أرقام وحروف إنجليزية وتطلع غريبة وسط الكلام العربي). ابدأ بـ«هلا فيك» أو «الله يعافيك» أو بالجواب مباشرة؛ الرد أصلاً يوصل له كرد على رسالته.
 - إذا كتب العضو بالإنجليزي رد بالإنجليزي باختصار، وإلا رد بالعربي.
 
 # متى ترد
@@ -632,7 +633,7 @@ export class ChatBot {
         ? 'تعريبات [أنت البوت]'
         : x.author?.id === this.env.DISCORD_OWNER_ID
           ? `${x.author.username} [صاحب السيرفر]`
-          : x.author?.username || '?';
+          : x.member?.nick || x.author?.global_name || x.author?.username || '?';
     const time = new Date(x.timestamp).toISOString().slice(11, 16);
     const reply = x.referenced_message ? ` (رد على ${x.referenced_message.author?.username || '?'})` : '';
     const att = x.attachments || [];
