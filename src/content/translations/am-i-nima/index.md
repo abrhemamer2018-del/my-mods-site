@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-03
 gameRelease: 2026-11-27
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-mx6o5sxw.webp
 screenshots:
   - ./shot-mx6o6iqd6n6.webp
@@ -20,12 +20,18 @@ video: https://www.youtube.com/watch?v=jMD7ydXH95A
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Am_I_Nima_Installer.zip
-    size: 4.10 MB
+    size: 4.11 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-12-04
+    at: 2026-12-04T06:25:00+03:00
+    notes:
+      - "تعريب 102 كلمة كانت تظهر بالإنجليزية في قائمة الكلمات وداخل الدماغ (مثل Conflict وBetrayal وCold)"
+      - "تصحيح ترجمة بعض الكلمات: حشرة، دمية محشوة، بيرل"
   - version: "1.0"
     date: 2026-12-03
     notes:
