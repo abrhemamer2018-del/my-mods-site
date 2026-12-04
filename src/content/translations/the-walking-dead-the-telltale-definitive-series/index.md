@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-13
 addedAt: 2026-10-13T08:12:17+03:00
 gameRelease: 2020-10-29
-version: "1.4"
+version: "1.5"
 cover: ./cover-mv6824mz.webp
 screenshots:
   - ./shot-mv683ipvmap.webp
@@ -21,12 +21,19 @@ video: https://www.youtube.com/watch?v=8jPuRaVhGEM
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_TWD_Definitive_Installer.zip
-    size: 5.97 MB
+    size: 6.05 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.5"
+    date: 2026-12-04
+    at: 2026-12-04T07:35:00+03:00
+    notes:
+      - "الموسم الثاني: الترجمة ما عادت تنتقل إلى يسار الشاشة وتنقص بعد الخيارات، وصارت في نفس مكانها في الموسم الأول بكل المواسم"
+      - "21 عبارة قصيرة في القوائم (استيراد الحفظ، التقديم والإرجاع، أهداف الفصول) صارت سطراً واحداً بدل سطرين"
+      - "تحديث أداة التثبيت إلى أحدث نسخة"
   - version: "1.4"
     date: 2026-11-21
     at: 2026-11-21T14:35:00+03:00
