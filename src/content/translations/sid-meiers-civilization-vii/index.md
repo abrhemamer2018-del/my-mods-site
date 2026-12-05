@@ -16,6 +16,7 @@ screenshots:
   - ./shot-mxa9llhb0sc.webp
   - ./shot-mxa9ln4kiz0.webp
   - ./shot-mxa9lpb2acd.webp
+video: https://youtu.be/TJb7gSIYTQ0
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Civilization_VII_Installer.zip
