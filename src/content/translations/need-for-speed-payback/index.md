@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-04
 gameRelease: 2020-06-18
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-mx8yw0sg.webp
 screenshots:
   - ./shot-mx8yxoa3vme.webp
@@ -20,7 +20,7 @@ video: https://www.youtube.com/watch?v=K-5EdHZ0hBs
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_NFS_Payback_Installer.zip
-    size: 1.35 MB
+    size: 1.37 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
@@ -30,6 +30,12 @@ changelog:
     date: 2026-12-04
     notes:
       - الإصدار الأول
+  - version: "1.0.1"
+    date: 2026-12-05
+    at: 2026-12-05T08:10:00+03:00
+    notes:
+      - "أداة التثبيت تعمل الآن على نسخ اللعبة الأخرى غير Steam (كانت تظهر رسالة «جدول نصوص اللعبة غير موجود في نسختك»)"
+      - "زر «إزالة التعريب» يعيد ملفات اللعبة إلى أصلها بالكامل"
 addedAt: 2026-12-04T12:40:05.318Z
 tags:
   - Racing
