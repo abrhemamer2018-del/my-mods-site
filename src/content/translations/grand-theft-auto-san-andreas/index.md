@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-28
 gameRelease: 2023-01-19
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-mvshr5n4.webp
 screenshots:
   - ./shot-mvsht36v0ku.webp
@@ -19,12 +19,18 @@ video: https://www.youtube.com/watch?v=yOzcbtsw_pQ
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_GTA_San_Andreas_Installer.zip
-    size: 0.59 MB
+    size: 0.98 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-12-05
+    at: 2026-12-05T19:45:00+03:00
+    notes:
+      - أداة التثبيت صارت تختار مجلد سان أندرياس الصحيح حتى لو كانت عندك Vice City مثبّتة (كانت تختار Vice City وتطلع رسالة «صيغة ملف غير مفهومة»)
+      - لوحة الحركات البهلوانية: «الدوران: 360 درجة» بدل علامة «/»
   - version: "1.0"
     date: 2026-10-28
     notes:
