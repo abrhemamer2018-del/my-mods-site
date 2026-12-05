@@ -13,7 +13,7 @@ status: complete
 releaseDate: 2026-10-05
 addedAt: 2026-10-06T00:57:14+03:00
 gameRelease: 2024-08-19
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-muvsgtk6.webp
 banner: ./banner-muvsic6j.webp
 screenshots:
@@ -31,6 +31,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-05
+    at: 2026-12-05T19:22:00+03:00
+    notes:
+      - أداة تثبيت جديدة سليمة، بعد ما صار المتصفح والحماية يمنعون تحميل ملف 1.0.1
   - version: "1.0.1"
     date: 2026-11-26
     at: 2026-11-26T03:10:00+03:00
