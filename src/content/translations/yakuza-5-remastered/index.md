@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-14
 gameRelease: 2021-01-28
-version: "2.0"
+version: "2.1"
 cover: ./cover-mv83x8zy.webp
 screenshots:
   - ./shot-mv83ye14542.webp
@@ -20,7 +20,7 @@ video: https://www.youtube.com/watch?v=kF93KfCILGY
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Yakuza5_Remastered_Installer_Full.zip
-    size: 18.72 MB
+    size: 28.59 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
@@ -30,6 +30,13 @@ changelog:
     date: 2026-10-14
     notes:
       - الإصدار الثاني
+  - version: "2.1"
+    date: 2026-12-05
+    at: 2026-12-05T15:45:00+03:00
+    notes:
+      - "إصلاح خروج اللعبة عند جمع القمامة وبعض الأغراض من الأرض"
+      - "تعريب كلام الناس في الشارع وكلام سايجيما أثناء القتال (كان بالإنجليزية)"
+      - "نصوص الجوال (الرسائل والقوائم) صارت بالإنجليزية بدل العربي الناقص الحروف، وتعريبها في تحديث قادم"
 addedAt: 2026-10-14T13:03:36.755Z
 tags:
   - Action
