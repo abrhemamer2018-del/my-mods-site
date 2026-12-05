@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-12-05
 gameRelease: 2026-12-03
 version: "1.0"
-cover: ./cover-mxa9ooxi.webp
+cover: ./cover-mxaa6gl3.webp
 screenshots:
   - ./shot-mxa9w097lzn.webp
   - ./shot-mxa9wh3lj4l.webp
