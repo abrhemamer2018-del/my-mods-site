@@ -16,6 +16,7 @@ screenshots:
   - ./shot-mxa9wnoj4jr.webp
   - ./shot-mxa9wt6o76g.webp
   - ./shot-mxa9xp92tzu.webp
+video: https://youtu.be/kMdAXkawgZQ
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_RaymanLegendsRetold_Installer.zip
