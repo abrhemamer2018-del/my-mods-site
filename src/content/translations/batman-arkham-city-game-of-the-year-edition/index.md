@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-08
 gameRelease: 2012-09-07
-version: "1.0"
+version: "1.1"
 cover: ./cover-mw7r2hy8.webp
 screenshots:
   - ./shot-mw7r3fnrt18.webp
@@ -20,12 +20,19 @@ video: https://www.youtube.com/watch?v=FCTdm8Nb7Ps
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_BatmanArkhamCity_Installer.zip
-    size: 6.07 MB
+    size: 6.31 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1"
+    date: 2026-12-05
+    at: 2026-12-05T20:15:00+03:00
+    notes:
+      - "إصلاح ألغاز الريدلر ذات العجلتين: صارت تنحل (الجواب بنفس لغة قطع العجلتين)"
+      - "إصلاح سطر تفاصيل الحفظ ونسبة الإكمال، وتواريخ شاشة زساز"
+      - "أداة تثبيت محدّثة"
   - version: "1.0"
     date: 2026-11-08
     notes:
