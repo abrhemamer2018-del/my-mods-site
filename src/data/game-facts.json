@@ -7301,6 +7301,51 @@
    ]
   ]
  },
+ "rayman-legends-retold": {
+  "lines": 3454,
+  "terms": [
+   [
+    "Rayman",
+    "رايمان"
+   ],
+   [
+    "Globox",
+    "غلوبوكس"
+   ],
+   [
+    "Barbara",
+    "باربرا"
+   ],
+   [
+    "Murphy",
+    "مورفي"
+   ],
+   [
+    "Betilla",
+    "بيتيلا"
+   ],
+   [
+    "Teensie",
+    "تينسي"
+   ],
+   [
+    "Dark Teensie",
+    "التينسي المظلم"
+   ],
+   [
+    "Elder Teensie",
+    "كبير التينسيز"
+   ],
+   [
+    "Bubble Dreamer",
+    "حالم الفقاعات"
+   ],
+   [
+    "Lums",
+    "اللومز"
+   ]
+  ]
+ },
  "ready-or-not": {
   "lines": 83635,
   "terms": [
@@ -8156,6 +8201,51 @@
    [
     "Great Artist",
     "الفنان العظيم"
+   ]
+  ]
+ },
+ "sid-meiers-civilization-vii": {
+  "lines": 39825,
+  "terms": [
+   [
+    "Food",
+    "الغذاء"
+   ],
+   [
+    "Production",
+    "الإنتاج"
+   ],
+   [
+    "Gold",
+    "الذهب"
+   ],
+   [
+    "Science",
+    "العلوم"
+   ],
+   [
+    "Culture",
+    "الثقافة"
+   ],
+   [
+    "Happiness",
+    "السعادة"
+   ],
+   [
+    "Influence",
+    "النفوذ"
+   ],
+   [
+    "Antiquity Age",
+    "العصر القديم"
+   ],
+   [
+    "Exploration Age",
+    "عصر الاستكشاف"
+   ],
+   [
+    "Modern Age",
+    "العصر الحديث"
    ]
   ]
  },
