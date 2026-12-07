@@ -1,0 +1,49 @@
+---
+title: Attack on Titan 3 / A.O.T. 3
+titleAr: هجوم العمالقة 3 / A.O.T. 3
+summary: استمتع بتجربة القصة من البداية إلى النهاية في الذروة النهائية لسلسلة ألعاب Attack on Titan. لقد تم تحسين حركة ODM بشكل أكبر، مما يوفر القتال الأكثر إثارة وأناقة الذي شهدته السلسلة على الإطلاق.
+category: modern
+platforms:
+  - PC
+status: complete
+releaseDate: 2026-12-07
+version: "1.0"
+cover: ./cover-mxd88wl5.webp
+screenshots:
+  - ./shot-mxd8acsfhrl.webp
+  - ./shot-mxd8asiy5x3.webp
+  - ./shot-mxd8bbz9drv.webp
+  - ./shot-mxd8bmodzqw.webp
+  - ./shot-mxd8ceke3ep.webp
+downloads:
+  - label: تحميل مباشر
+    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_AOT3_Installer.zip
+    size: 4.09 MB
+requirements: []
+team:
+  - name: IBRAHIM ALOBAIDI
+    role: معرب العاب
+changelog:
+  - version: "1.0"
+    date: 2026-12-07
+    notes:
+      - الإصدار الأول
+addedAt: 2026-12-07T12:12:27.895Z
+tags: []
+---
+
+## طريقة التثبيت
+
+1. حمّل الملف وفك ضغطه.
+2. أغلق اللعبة إن كانت مفتوحة.
+3. شغّل الأداة واضغط **تثبيت**.
+4. شغّل اللعبة، وستفتح بالعربية مباشرة.
+
+الأداة سوف تجد مجلد اللعبة تلقائياً. وإن لم تجده، اضغط **«اختيار يدوي»** وحدد مجلد اللعبة. التعريب مجرّب على Steam. نسخ Epic و GOG قد تعمل لكنها غير مجرّبة.
+
+## ملاحظة
+
+قد تظهر رسالة "Windows protected your PC" أو تحذير، وهذا طبيعي:
+
+- **في المتصفح:** اضغط على النقاط الثلاث بجانب الملف ← **Keep** ← **Keep anyway**.
+- **عند التشغيل:** اضغط **More info** ← **Run anyway**.
