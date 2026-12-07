@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-05
 gameRelease: 2026-12-03
-version: "1.0"
+version: "1.1"
 cover: ./cover-mxaa6gl3.webp
 screenshots:
   - ./shot-mxa9w097lzn.webp
@@ -20,12 +20,19 @@ video: https://youtu.be/kMdAXkawgZQ
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_RaymanLegendsRetold_Installer.zip
-    size: 5.59 MB
+    size: 6.26 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1"
+    date: 2026-12-07
+    at: 2026-12-07T18:55:00+03:00
+    notes:
+      - "يدعم تحديث اللعبة الجديد (بعد التحديث رجعت اللعبة إنجليزية؛ أعد تشغيل أداة التثبيت الجديدة)"
+      - "العناوين المزخرفة تظهر بالعربية مع الخط الجديد الذي جاء به التحديث"
+      - "ترجمة الجملتين اللتين تغيّرتا في التحديث"
   - version: "1.0"
     date: 2026-12-05
     notes:
