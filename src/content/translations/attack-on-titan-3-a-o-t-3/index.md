@@ -15,6 +15,7 @@ screenshots:
   - ./shot-mxd8bbz9drv.webp
   - ./shot-mxd8bmodzqw.webp
   - ./shot-mxd8ceke3ep.webp
+video: https://youtu.be/d1nFcU0CPSs
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_AOT3_Installer.zip
