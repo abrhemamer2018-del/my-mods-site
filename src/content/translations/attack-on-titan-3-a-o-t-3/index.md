@@ -7,7 +7,7 @@ platforms:
   - PC
 status: complete
 releaseDate: 2026-12-07
-version: "1.0"
+version: "1.1"
 cover: ./cover-mxd88wl5.webp
 screenshots:
   - ./shot-mxd8acsfhrl.webp
@@ -25,6 +25,13 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1"
+    date: 2026-12-07
+    at: 2026-12-07T16:45:00+03:00
+    notes:
+      - "إصلاح النصوص التي كانت تظهر مقلوبة (من الأسفل إلى الأعلى) في شرح الإعدادات وشرح نمط الشروح"
+      - "ضبط عرض نصوص السير والمهارات والأوصاف حتى لا تنقلب أسطرها"
+      - "أداة تثبيت محدّثة"
   - version: "1.0"
     date: 2026-12-07
     notes:
