@@ -7,7 +7,7 @@ platforms:
   - PC
 status: complete
 releaseDate: 2026-12-07
-version: "1.2.1"
+version: "1.2.2"
 cover: ./cover-mxd88wl5.webp
 screenshots:
   - ./shot-mxd8acsfhrl.webp
@@ -25,6 +25,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.2"
+    date: 2026-12-08
+    at: 2026-12-08T02:10:00+03:00
+    notes:
+      - "تحسين شكل زر اختيار المجلد في أداة التثبيت"
   - version: "1.2.1"
     date: 2026-12-08
     at: 2026-12-08T01:30:00+03:00
