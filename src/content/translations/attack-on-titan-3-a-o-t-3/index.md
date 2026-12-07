@@ -7,7 +7,7 @@ platforms:
   - PC
 status: complete
 releaseDate: 2026-12-07
-version: "1.2"
+version: "1.2.1"
 cover: ./cover-mxd88wl5.webp
 screenshots:
   - ./shot-mxd8acsfhrl.webp
@@ -19,12 +19,17 @@ video: https://youtu.be/d1nFcU0CPSs
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_AOT3_Installer.zip
-    size: 4.30 MB
+    size: 4.32 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.1"
+    date: 2026-12-08
+    at: 2026-12-08T01:30:00+03:00
+    notes:
+      - "تصحيح شعار تعريبات في أداة التثبيت ليطابق شعار الموقع"
   - version: "1.2"
     date: 2026-12-08
     at: 2026-12-08T00:50:00+03:00
