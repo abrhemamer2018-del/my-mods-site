@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-05
 gameRelease: 2026-12-03
-version: "1.1"
+version: "1.2"
 cover: ./cover-mxaa6gl3.webp
 screenshots:
   - ./shot-mxa9w097lzn.webp
@@ -26,6 +26,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2"
+    date: 2026-12-07
+    at: 2026-12-07T19:40:00+03:00
+    notes:
+      - "إصلاح رموز غريبة (font color) كانت تظهر حول أسماء الأماكن في بعض حوارات القصة"
   - version: "1.1"
     date: 2026-12-07
     at: 2026-12-07T18:55:00+03:00
