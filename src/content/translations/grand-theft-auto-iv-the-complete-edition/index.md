@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-28
 gameRelease: 2020-03-24
-version: "1.2.1"
+version: "1.2.2"
 cover: ./cover-mvshw759.webp
 screenshots:
   - ./shot-mvshwihn3rh.webp
@@ -26,6 +26,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.2"
+    date: 2026-12-07
+    at: 2026-12-07T18:30:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بعد أن صار برنامج الحماية في ويندوز يُنذر بالقديمة خطأً. التعريب نفسه لم يتغير"
   - version: "1.2.1"
     date: 2026-12-03
     at: 2026-12-03T15:30:00+03:00
