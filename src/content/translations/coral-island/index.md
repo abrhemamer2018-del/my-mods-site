@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-04
 gameRelease: 2023-11-14
-version: "1.0"
+version: "1.1"
 cover: ./cover-mw27rjko.webp
 screenshots:
   - ./shot-mw280zd3nvw.webp
@@ -20,12 +20,19 @@ video: https://www.youtube.com/watch?v=uAAmpD925LM
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_CoralIsland_Installer.zip
-    size: 5.72 MB
+    size: 6.62 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1"
+    date: 2026-12-08
+    notes:
+      - دعم آخر تحديث للعبة وترجمة الحوارات والنصوص الجديدة
+      - الحوار صار يبدأ من اليمين وترتيب الجمل صحيح
+      - إصلاح تداخل الأرقام والحروف الإنجليزية مع العربي في الإعدادات وخانات الحفظ
+      - ترجمة نصوص بقيت بالإنجليزي وتصحيح سطر الحقوق
   - version: "1.0"
     date: 2026-11-04
     notes:
