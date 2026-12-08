@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-10
 addedAt: 2026-10-10T10:54:46+03:00
 gameRelease: 2025-03-27
-version: "1.0"
+version: "1.1"
 cover: ./cover-mv23hi8o.webp
 screenshots:
   - ./shot-mv23g0wgpre.webp
@@ -20,12 +20,19 @@ video: https://www.youtube.com/watch?v=aApSteSbeGA
 downloads:
   - label: تحميل مباشر
     url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/inZOI.rar
-    size: 6.56 MB
+    size: 8.60 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1"
+    date: 2026-12-08
+    at: 2026-12-08T06:25:00+03:00
+    notes:
+      - "يعمل مع تحديث اللعبة 0.12 (ديسمبر)"
+      - "تعريب كل النصوص الجديدة، ومنها إضافة Spotlight وتطبيق بابلي في الهاتف"
+      - "أداة تثبيت بشكل جديد"
   - version: "1.0"
     date: 2026-10-10
     notes:
