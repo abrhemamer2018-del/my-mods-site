@@ -601,8 +601,15 @@ const jsonLd = [
     }
     /* الصور المصغّرة تتمدد قليلاً لتملأ العرض الجديد */
     :global(.hx .hx-thumbs) {
-    /* إزاحة الصورة (74px) تأكل الفراغ بين العمودين، فيلتصق العنوان الطويل بالصورة:
-       نعوّض النص بنفس الإزاحة ناقص الفراغ، ليبقى بينه وبين الصورة 40px دائماً */
+      flex: 1 1 auto;
+    }
+    :global(.hx .hx-thumb) {
+      flex: 1 1 118px;
+    }
+  }
+  /* إزاحة الصورة (74px) تأكل الفراغ بين العمودين، فيلتصق العنوان الطويل بالصورة:
+     نعوّض النص بنفس الإزاحة ناقص الفراغ (clamp في Hero.astro، و28px حتى 1100px)، فيبقى بينهما 40px */
+  @media (min-width: 1101px) {
     :global(.hx .hx-text) {
       padding-inline-end: calc(114px - clamp(28px, 4vw, 64px));
     }
@@ -610,11 +617,6 @@ const jsonLd = [
   @media (min-width: 761px) and (max-width: 1100px) {
     :global(.hx .hx-text) {
       padding-inline-end: 86px;
-    }
-      flex: 1 1 auto;
-    }
-    :global(.hx .hx-thumb) {
-      flex: 1 1 118px;
     }
   }
   /* نرفع نقاط وأسهم البانر حتى لا يغطيها الشريط، ونُبعد الصورة والنص عنها بنفس المقدار */
