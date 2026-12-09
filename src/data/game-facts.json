@@ -44,96 +44,6 @@
    ]
   ]
  },
- "7-days-to-die": {
-  "lines": 23408,
-  "terms": [
-   [
-    "Blood Moon",
-    "القمر الدموي"
-   ],
-   [
-    "Blood Moon Horde",
-    "قطيع القمر الدموي"
-   ],
-   [
-    "Navezgane",
-    "نافيزغين"
-   ],
-   [
-    "Trader Joel",
-    "التاجر جويل"
-   ],
-   [
-    "Trader Rekt",
-    "التاجر ريكت"
-   ],
-   [
-    "Trader Hugh",
-    "التاجر هيو"
-   ],
-   [
-    "Trader Bob",
-    "التاجر بوب"
-   ],
-   [
-    "Trader Jen",
-    "التاجرة جين"
-   ],
-   [
-    "Duke of Cassadore",
-    "دوق كاسادور"
-   ],
-   [
-    "Noah",
-    "نوح"
-   ]
-  ]
- },
- "a-way-out": {
-  "lines": 10924,
-  "terms": [
-   [
-    "Leo Caruso",
-    "ليو كاروسو"
-   ],
-   [
-    "Vincent",
-    "فنسنت"
-   ],
-   [
-    "Vincent Moretti",
-    "فنسنت موريتي"
-   ],
-   [
-    "Harvey",
-    "هارفي"
-   ],
-   [
-    "Linda",
-    "ليندا"
-   ],
-   [
-    "Alex",
-    "أليكس"
-   ],
-   [
-    "Carol",
-    "كارول"
-   ],
-   [
-    "Emily",
-    "إيميلي"
-   ],
-   [
-    "Grandpa",
-    "الجدّ"
-   ],
-   [
-    "Emeric",
-    "إيميريك"
-   ]
-  ]
- },
  "absolum": {
   "lines": 5524,
   "terms": [
@@ -947,51 +857,6 @@
    ]
   ]
  },
- "bioshock-2-remastered": {
-  "lines": 16784,
-  "terms": [
-   [
-    "Rapture",
-    "رابتشر"
-   ],
-   [
-    "Big Daddy",
-    "بيغ دادي"
-   ],
-   [
-    "Big Daddies",
-    "البيغ دادي"
-   ],
-   [
-    "Little Sister",
-    "الأخت الصغيرة"
-   ],
-   [
-    "Big Sister",
-    "الأخت الكبرى"
-   ],
-   [
-    "Plasmid",
-    "بلازميد"
-   ],
-   [
-    "Gene Tonic",
-    "منشّط جيني"
-   ],
-   [
-    "Tonics",
-    "منشّطات"
-   ],
-   [
-    "Splicer",
-    "سبلايسر"
-   ],
-   [
-    "Subject Delta",
-    "العيّنة دلتا"
-   ]
-  ]
- },
  "bioshock-infinite": {
   "lines": 12425,
   "terms": [
@@ -1034,51 +899,6 @@
    [
     "Robert Lutece",
     "روبرت لوتيس"
-   ]
-  ]
- },
- "bioshock-remastered": {
-  "lines": 8404,
-  "terms": [
-   [
-    "Rapture",
-    "رابتشر"
-   ],
-   [
-    "Big Daddy",
-    "بيغ دادي"
-   ],
-   [
-    "Big Daddies",
-    "البيغ دادي"
-   ],
-   [
-    "Little Sister",
-    "الأخت الصغيرة"
-   ],
-   [
-    "Plasmid",
-    "بلازميد"
-   ],
-   [
-    "Gene Tonic",
-    "منشّط جيني"
-   ],
-   [
-    "Tonics",
-    "منشّطات"
-   ],
-   [
-    "Splicer",
-    "سبلايسر"
-   ],
-   [
-    "Jack",
-    "جاك"
-   ],
-   [
-    "Atlas",
-    "أطلس"
    ]
   ]
  },
@@ -1664,51 +1484,6 @@
    [
     "Low Density",
     "منخفض الكثافة"
-   ]
-  ]
- },
- "clive-barkers-hellraiser-revival": {
-  "lines": 6075,
-  "terms": [
-   [
-    "Aidan",
-    "إيدن"
-   ],
-   [
-    "Aidan Lynch",
-    "إيدن لينش"
-   ],
-   [
-    "Sunny",
-    "صني"
-   ],
-   [
-    "Yoon Sun",
-    "يون صن"
-   ],
-   [
-    "Marlowe",
-    "مارلو"
-   ],
-   [
-    "Bruno",
-    "برونو"
-   ],
-   [
-    "Bruno Keller",
-    "برونو كيلر"
-   ],
-   [
-    "Charlotte",
-    "شارلوت"
-   ],
-   [
-    "Zora",
-    "زورا"
-   ],
-   [
-    "Sean",
-    "شون"
    ]
   ]
  },
@@ -2432,51 +2207,6 @@
    ]
   ]
  },
- "deep-rock-galactic": {
-  "lines": 19064,
-  "terms": [
-   [
-    "Deep Rock Galactic",
-    "ديب روك جالاكتيك"
-   ],
-   [
-    "Hoxxes IV",
-    "هوكسيس الرابع"
-   ],
-   [
-    "Glyphid",
-    "جليفِد"
-   ],
-   [
-    "Praetorian",
-    "بريتوري"
-   ],
-   [
-    "Mactera",
-    "ماكتيرا"
-   ],
-   [
-    "Dreadnought",
-    "الجبّار"
-   ],
-   [
-    "Bulk Detonator",
-    "العملاق المفجّر"
-   ],
-   [
-    "Space Rig",
-    "المحطة الفضائية"
-   ],
-   [
-    "Mission Control",
-    "مركز القيادة"
-   ],
-   [
-    "Management",
-    "الإدارة"
-   ]
-  ]
- },
  "deep-rock-galactic-survivor": {
   "lines": 1993,
   "terms": [
@@ -2654,51 +2384,6 @@
    [
     "Griffon",
     "غريفون"
-   ]
-  ]
- },
- "dishonored": {
-  "lines": 13845,
-  "terms": [
-   [
-    "Corvo",
-    "كورفو"
-   ],
-   [
-    "Corvo Attano",
-    "كورفو أتانو"
-   ],
-   [
-    "Dunwall",
-    "دانوول"
-   ],
-   [
-    "Empress",
-    "الإمبراطورة"
-   ],
-   [
-    "Jessamine",
-    "جيسامين"
-   ],
-   [
-    "Kaldwin",
-    "كالدوين"
-   ],
-   [
-    "Emily",
-    "إميلي"
-   ],
-   [
-    "Lord Regent",
-    "اللورد الوصي"
-   ],
-   [
-    "Burrows",
-    "باروز"
-   ],
-   [
-    "Outsider",
-    "الغريب"
    ]
   ]
  },
@@ -6401,51 +6086,6 @@
    ]
   ]
  },
- "omori": {
-  "lines": 18138,
-  "terms": [
-   [
-    "OMORI",
-    "أوموري"
-   ],
-   [
-    "SUNNY",
-    "صني"
-   ],
-   [
-    "AUBREY",
-    "أوبري"
-   ],
-   [
-    "BASIL",
-    "بازل"
-   ],
-   [
-    "SOMETHING",
-    "الشيء"
-   ],
-   [
-    "STRANGER",
-    "الغريب"
-   ],
-   [
-    "SWEETHEART",
-    "سويت هارت"
-   ],
-   [
-    "POLLY",
-    "بولي"
-   ],
-   [
-    "CHARLIE",
-    "تشارلي"
-   ],
-   [
-    "ANGEL",
-    "إينجل"
-   ]
-  ]
- },
  "once-human": {
   "lines": 153702,
   "terms": [
@@ -8651,51 +8291,6 @@
    [
     "Victoria Peak",
     "فيكتوريا بيك"
-   ]
-  ]
- },
- "sons-of-the-forest": {
-  "lines": 1121,
-  "terms": [
-   [
-    "Kelvin",
-    "كلفن"
-   ],
-   [
-    "Virginia",
-    "فرجينيا"
-   ],
-   [
-    "Timmy",
-    "تيمي"
-   ],
-   [
-    "Puffton",
-    "بافتون"
-   ],
-   [
-    "Edward Puffton",
-    "إدوارد بافتون"
-   ],
-   [
-    "Holosprings",
-    "هولوسبرينغز"
-   ],
-   [
-    "Solafite",
-    "سولافايت"
-   ],
-   [
-    "GPS Tracker",
-    "جهاز التتبع"
-   ],
-   [
-    "GPS Locator",
-    "محدد المواقع"
-   ],
-   [
-    "Cannibal",
-    "آكل لحوم البشر"
    ]
   ]
  },
