@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-02
 addedAt: 2026-10-02T22:30:34+03:00
 gameRelease: 2025-02-04
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-murcy2ga.webp
 banner: ./banner-murcy5am.webp
 screenshots:
@@ -30,6 +30,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-12-09
+    at: 2026-12-09T20:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.0"
     date: 2026-10-02
     notes:
