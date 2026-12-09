@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-16
 gameRelease: 2017-09-14
-version: "1.2"
+version: "1.2.1"
 cover: ./cover-mwjhurge.webp
 screenshots:
   - ./shot-mwjhauiekgk.webp
@@ -26,6 +26,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.1"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.2"
     date: 2026-11-17
     at: 2026-11-17T00:10:00+03:00

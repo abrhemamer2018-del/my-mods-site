@@ -12,7 +12,7 @@ status: complete
 releaseDate: 2026-09-30
 addedAt: 2026-09-30T14:26:28+03:00
 gameRelease: 2020-09-17
-version: "2.1"
+version: "2.1.1"
 cover: ./cover-murhbbxe.webp
 banner: ./banner-muo0pqjy.webp
 screenshots:
@@ -28,6 +28,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "2.1.1"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "2.1"
     date: 2026-11-03
     notes:

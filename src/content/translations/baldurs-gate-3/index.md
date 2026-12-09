@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-02
 addedAt: 2026-10-02T21:15:26+03:00
 gameRelease: 2023-08-03
-version: "2.3"
+version: "2.3.1"
 cover: ./cover-mv4kxul3.webp
 screenshots:
   - ./shot-muvkec8tptm.webp
@@ -27,6 +27,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "2.3.1"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "2.3"
     date: 2026-10-28
     at: 2026-10-28T18:20:00+03:00

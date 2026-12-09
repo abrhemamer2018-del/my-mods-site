@@ -12,7 +12,7 @@ status: complete
 releaseDate: 2026-10-04
 addedAt: 2026-10-04T13:55:15+03:00
 gameRelease: 2024-10-29
-version: "1.2"
+version: "1.2.1"
 cover: ./cover-mutp0ay7.webp
 banner: ./banner-mutp2eew.webp
 screenshots:
@@ -30,6 +30,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.1"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.2"
     date: 2026-11-25
     at: 2026-11-25T09:30:00+03:00

@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-01
 addedAt: 2026-10-01T06:39:08+03:00
 gameRelease: 2024-11-21
-version: "2.4"
+version: "2.4.1"
 cover: ./cover-mv4pnsqh.webp
 screenshots:
   - ./shot-mv4pdqg4j06.webp
@@ -26,6 +26,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "2.4.1"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "2.4"
     date: 2026-10-31
     at: 2026-10-31T13:05:00+03:00

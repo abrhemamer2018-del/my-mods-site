@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-06
 addedAt: 2026-10-07T02:06:08+03:00
 gameRelease: 2026-09-24
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-muxaeg0k.webp
 banner: ./banner-muxaeopi.webp
 screenshots:
@@ -27,6 +27,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-11-16
     notes:

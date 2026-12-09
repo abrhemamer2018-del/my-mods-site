@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-17
 gameRelease: 2025-12-11
-version: "1.4"
+version: "1.4.1"
 cover: ./cover-mvchbsql.webp
 screenshots: []
 video: https://www.youtube.com/watch?v=oz1E9OJjxb8
@@ -21,6 +21,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.4.1"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.4"
     date: 2026-11-25
     at: 2026-11-25T11:47:44+03:00

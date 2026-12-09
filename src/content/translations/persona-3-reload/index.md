@@ -11,7 +11,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-16
 gameRelease: 2024-02-01
-version: "1.1"
+version: "1.1.1"
 cover: ./cover-mvb1z3ll.webp
 screenshots:
   - ./shot-mvb20l8tw7o.webp
@@ -28,6 +28,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.1"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.1"
     date: 2026-11-03
     notes:

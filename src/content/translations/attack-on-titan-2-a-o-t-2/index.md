@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-19
 gameRelease: 2023-04-26
-version: "1.4"
+version: "1.4.1"
 cover: ./cover-mvfan8p0.webp
 screenshots:
   - ./shot-mvfaoefdwcp.webp
@@ -25,6 +25,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.4.1"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.4"
     date: 2026-11-08
     at: 2026-11-08T18:35:00+03:00

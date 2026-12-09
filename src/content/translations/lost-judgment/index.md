@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-03
 addedAt: 2026-10-03T11:58:55+03:00
 gameRelease: 2022-09-14
-version: "1.2"
+version: "1.2.1"
 cover: ./cover-mus5ffwv.webp
 banner: ./banner-mus5h1g9.webp
 screenshots:
@@ -27,6 +27,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.1"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.2"
     date: 2026-11-14
     at: 2026-11-14T21:05:00+03:00

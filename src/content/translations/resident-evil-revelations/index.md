@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-20
 gameRelease: 2013-05-20
-version: "1.1"
+version: "1.1.1"
 cover: ./cover-mvgj1wcp.webp
 screenshots:
   - ./shot-mvgj3amxglx.webp
@@ -26,6 +26,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.1"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.1"
     date: 2026-10-26
     at: 2026-10-26T03:08:44+03:00

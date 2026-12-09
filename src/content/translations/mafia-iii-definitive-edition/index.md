@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-22
 gameRelease: 2020-05-19
-version: "1.2"
+version: "1.2.1"
 cover: ./cover-mvjla4pe.webp
 screenshots: []
 video: https://www.youtube.com/watch?v=kmKOLvnullE
@@ -21,6 +21,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.1"
+    date: 2026-12-09
+    at: 2026-12-09T15:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.0"
     date: 2026-10-22
     at: 2026-10-22T16:53:45+03:00
