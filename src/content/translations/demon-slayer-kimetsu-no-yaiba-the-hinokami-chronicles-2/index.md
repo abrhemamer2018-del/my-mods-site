@@ -16,6 +16,7 @@ screenshots:
   - ./shot-mxg8kbp5haj.webp
   - ./shot-mxg8kj7j5qb.webp
   - ./shot-mxg8le9su8t.webp
+video: https://youtu.be/MLPmM7DBteo
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DemonSlayer_HC2_Installer.zip
