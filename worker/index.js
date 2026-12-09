@@ -25,9 +25,47 @@ const PATHS = {
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const FILE_RE = /^[a-z0-9][a-z0-9._-]*\.(webp|jpg|jpeg|png|gif)$/i;
 
+function maintenanceAllowed(path) {
+  return path === '/admin' || path.startsWith('/admin/') || path.startsWith('/api/') || path.startsWith('/_astro/') ||
+    path.startsWith('/live/') || path === '/live' || path === '/admin-index.json' || path === '/bot-catalog.json' ||
+    path === '/robots.txt' || path === '/logo.svg' || path === '/favicon.svg' || path === '/favicon-32.png' ||
+    path === '/apple-touch-icon.png' || path === '/site.webmanifest' || path === '/f1246762d2966315fcb31ce6252e3253.txt';
+}
+
+function maintenancePage() {
+  const html = `<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>تعريبات — الموقع تحت الصيانة</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  html,body{margin:0;height:100%;background:#0f1115;color:#e9ecef;font-family:Tahoma,"Segoe UI",Arial,sans-serif}
+  main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
+  img{width:96px;height:96px;margin-bottom:20px}
+  h1{font-size:30px;margin:0 0 14px}
+  p{font-size:18px;line-height:1.9;color:#b8c0c8;max-width:560px;margin:0 0 10px}
+  a.btn{display:inline-block;margin-top:18px;padding:12px 26px;border-radius:10px;background:#5865f2;color:#fff;text-decoration:none;font-size:17px}
+</style></head>
+<body><main>
+  <img src="/logo.svg" alt="تعريبات">
+  <h1>الموقع تحت الصيانة</h1>
+  <p>نعمل حالياً على تحديث ملفات التحميل، وسيعود الموقع قريباً إن شاء الله.</p>
+  <p>شكراً لصبركم.</p>
+  <a class="btn" href="https://discord.gg/Tb829VJD6M">تابعنا على ديسكورد</a>
+</main></body></html>`;
+  return new Response(html, {
+    status: 503,
+    headers: { 'content-type': 'text/html; charset=utf-8', 'retry-after': '3600', 'cache-control': 'no-store' },
+  });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    // وضع الصيانة (MAINTENANCE = "1" في wrangler.jsonc): كل الزوار يرون صفحة الصيانة،
+    // ولوحة التحكم /admin والـ API وبوت ديسكورد وتطبيق Live تبقى تعمل
+    if (env.MAINTENANCE === '1' && !maintenanceAllowed(url.pathname)) return maintenancePage();
     if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);
     // بوت ديسكورد: طلبات التعريب (worker/discord.js)
     if (url.pathname === '/api/discord/interactions' && request.method === 'POST') {

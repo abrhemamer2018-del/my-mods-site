@@ -11,7 +11,8 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*"]
+    // true = كل طلب يمر بالعامل أولاً (لازم لوضع الصيانة MAINTENANCE)
+    "run_worker_first": true
   },
   // حد محاولات تسجيل الدخول: 5 محاولات في الدقيقة لكل IP
   "ratelimits": [
@@ -28,6 +29,8 @@
     }
   ],
   "vars": {
+    // وضع الصيانة: "1" = كل الزوار يرون صفحة «الموقع تحت الصيانة»؛ "0" = الموقع يعمل عادياً
+    "MAINTENANCE": "1",
     "GITHUB_REPO": "abrhemamer2018-del/my-mods-site",
     // مستودع ملفات التعريب (GitHub Releases)، في حساب منفصل
     "FILES_REPO": "abrhemamer2017-debug/files",
