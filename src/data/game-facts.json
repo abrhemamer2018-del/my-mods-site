@@ -179,51 +179,6 @@
    ]
   ]
  },
- "alice-madness-returns": {
-  "lines": 3617,
-  "terms": [
-   [
-    "Alice",
-    "أليس"
-   ],
-   [
-    "Alice Liddell",
-    "أليس ليدل"
-   ],
-   [
-    "Wonderland",
-    "بلاد العجائب"
-   ],
-   [
-    "Cheshire Cat",
-    "قط شيشاير"
-   ],
-   [
-    "Bumby",
-    "بامبي"
-   ],
-   [
-    "Angus Bumby",
-    "أنغس بامبي"
-   ],
-   [
-    "Nan Sharpe",
-    "نان شارب"
-   ],
-   [
-    "Nanny",
-    "المربية"
-   ],
-   [
-    "Hatter",
-    "القبعاتي"
-   ],
-   [
-    "Mad Hatter",
-    "القبعاتي المجنون"
-   ]
-  ]
- },
  "am-i-nima": {
   "lines": 12051
  },
@@ -857,51 +812,6 @@
    ]
   ]
  },
- "bioshock-infinite": {
-  "lines": 12425,
-  "terms": [
-   [
-    "Booker",
-    "بوكر"
-   ],
-   [
-    "Booker DeWitt",
-    "بوكر ديويت"
-   ],
-   [
-    "Elizabeth",
-    "إليزابيث"
-   ],
-   [
-    "Comstock",
-    "كومستوك"
-   ],
-   [
-    "Zachary Hale Comstock",
-    "زكاري هيل كومستوك"
-   ],
-   [
-    "the Prophet",
-    "النبي"
-   ],
-   [
-    "Lady Comstock",
-    "السيدة كومستوك"
-   ],
-   [
-    "Annabelle",
-    "أنابيل"
-   ],
-   [
-    "Lutece",
-    "لوتيس"
-   ],
-   [
-    "Robert Lutece",
-    "روبرت لوتيس"
-   ]
-  ]
- },
  "black-myth-wukong": {
   "lines": 8544,
   "terms": [
@@ -1079,51 +989,6 @@
    [
     "Eden-6",
     "إيدن-6"
-   ]
-  ]
- },
- "borderlands-4": {
-  "lines": 111596,
-  "terms": [
-   [
-    "Vault Hunter",
-    "صائد الخزائن"
-   ],
-   [
-    "Vault Key",
-    "مفتاح الخزنة"
-   ],
-   [
-    "Ultimate Vault Hunter",
-    "صائد الخزائن الأعلى"
-   ],
-   [
-    "True Mode",
-    "الوضع الحقيقي"
-   ],
-   [
-    "Kairos",
-    "كايروس"
-   ],
-   [
-    "Pandora",
-    "باندورا"
-   ],
-   [
-    "Elpis",
-    "إلبيس"
-   ],
-   [
-    "The Timekeeper",
-    "حارس الزمن"
-   ],
-   [
-    "The Order",
-    "الرهبنة"
-   ],
-   [
-    "Rippers",
-    "المُمزِّقون"
    ]
   ]
  },
@@ -1892,96 +1757,6 @@
    ]
   ]
  },
- "cuphead": {
-  "lines": 1072,
-  "terms": [
-   [
-    "Cuphead",
-    "كابهيد"
-   ],
-   [
-    "Mugman",
-    "ماغمان"
-   ],
-   [
-    "Ms. Chalice",
-    "الآنسة تشاليس"
-   ],
-   [
-    "Elder Kettle",
-    "الجد كيتل"
-   ],
-   [
-    "King Dice",
-    "الملك دايس"
-   ],
-   [
-    "The Devil",
-    "الشيطان"
-   ],
-   [
-    "Inkwell Isle",
-    "جزيرة المحبرة"
-   ],
-   [
-    "Inkwell Hell",
-    "جحيم المحبرة"
-   ],
-   [
-    "Inkwell Isle One",
-    "جزيرة المحبرة الأولى"
-   ],
-   [
-    "Inkwell Isle Two",
-    "جزيرة المحبرة الثانية"
-   ]
-  ]
- },
- "dark-souls-iii": {
-  "lines": 23049,
-  "terms": [
-   [
-    "Ashen One",
-    "الرمادي"
-   ],
-   [
-    "Unkindled",
-    "المنطفئ"
-   ],
-   [
-    "Lords of Cinder",
-    "أسياد الجمر"
-   ],
-   [
-    "Lord of Cinder",
-    "سيد الجمر"
-   ],
-   [
-    "First Flame",
-    "الشعلة الأولى"
-   ],
-   [
-    "Age of Fire",
-    "عصر النار"
-   ],
-   [
-    "Age of Dark",
-    "عصر الظلام"
-   ],
-   [
-    "Linking the Fire",
-    "ربط النار"
-   ],
-   [
-    "Bonfire",
-    "الموقد"
-   ],
-   [
-    "Ember",
-    "جذوة"
-   ]
-  ]
- },
  "dark-souls-remastered": {
   "lines": 21286,
   "terms": [
@@ -2429,96 +2204,6 @@
    [
     "Outsider",
     "الغريب"
-   ]
-  ]
- },
- "dishonored-2": {
-  "lines": 15776,
-  "terms": [
-   [
-    "Emily Kaldwin",
-    "إميلي كالدوين"
-   ],
-   [
-    "Corvo Attano",
-    "كورفو أتانو"
-   ],
-   [
-    "Delilah Copperspoon",
-    "ديليلا كوبرسبون"
-   ],
-   [
-    "The Outsider",
-    "الغريب"
-   ],
-   [
-    "Luca Abele",
-    "لوكا أبيلي"
-   ],
-   [
-    "Duke Abele",
-    "الدوق أبيلي"
-   ],
-   [
-    "Theodanis Abele",
-    "ثيودانيس أبيلي"
-   ],
-   [
-    "Kirin Jindosh",
-    "كيرين جيندوش"
-   ],
-   [
-    "Anton Sokolov",
-    "أنطون سوكولوف"
-   ],
-   [
-    "Meagan Foster",
-    "ميغان فوستر"
-   ]
-  ]
- },
- "dishonored-death-of-the-outsider": {
-  "lines": 13488,
-  "terms": [
-   [
-    "Billie Lurk",
-    "بيلي لورك"
-   ],
-   [
-    "Daud",
-    "داود"
-   ],
-   [
-    "Outsider",
-    "الغريب"
-   ],
-   [
-    "Mark of the Outsider",
-    "علامة الغريب"
-   ],
-   [
-    "Void",
-    "الفراغ"
-   ],
-   [
-    "Karnaca",
-    "كارناكا"
-   ],
-   [
-    "Dunwall",
-    "دَنوول"
-   ],
-   [
-    "Serkonos",
-    "سيركونوس"
-   ],
-   [
-    "Gristol",
-    "غريستول"
-   ],
-   [
-    "Empire of the Isles",
-    "إمبراطورية الجزر"
    ]
   ]
  },
@@ -4685,51 +4370,6 @@
    ]
   ]
  },
- "lies-of-p": {
-  "lines": 9335,
-  "terms": [
-   [
-    "Pinocchio",
-    "بينوكيو"
-   ],
-   [
-    "Geppetto",
-    "جيبيتو"
-   ],
-   [
-    "Sophia",
-    "صوفيا"
-   ],
-   [
-    "Gemini",
-    "جيميني"
-   ],
-   [
-    "Venigni",
-    "فينيني"
-   ],
-   [
-    "Antonia",
-    "أنطونيا"
-   ],
-   [
-    "Polendina",
-    "بولندينا"
-   ],
-   [
-    "Eugénie",
-    "أوجيني"
-   ],
-   [
-    "Alidoro",
-    "أليدورو"
-   ],
-   [
-    "Simon Manus",
-    "سايمون مانوس"
-   ]
-  ]
- },
  "life-is-strange-episode-1": {
   "lines": 15732,
   "terms": [
@@ -4817,51 +4457,6 @@
    [
     "Homare Nishitani",
     "هوماري نيشيتاني"
-   ]
-  ]
- },
- "like-a-dragon-infinite-wealth": {
-  "lines": 79991,
-  "terms": [
-   [
-    "Ichiban Kasuga",
-    "إيتشيبان كاسوغا"
-   ],
-   [
-    "Ichi",
-    "إيتشي"
-   ],
-   [
-    "Kazuma Kiryu",
-    "كازوما كيريو"
-   ],
-   [
-    "Dragon of Dojima",
-    "تنين دوجيما"
-   ],
-   [
-    "Koichi Adachi",
-    "كويتشي أداتشي"
-   ],
-   [
-    "Yu Nanba",
-    "يو نانبا"
-   ],
-   [
-    "Saeko Mukoda",
-    "سايكو موكودا"
-   ],
-   [
-    "Joongi Han",
-    "جونغي هان"
-   ],
-   [
-    "Tianyou Zhao",
-    "تيانيو جاو"
-   ],
-   [
-    "Eric Tomizawa",
-    "إريك توميزاوا"
    ]
   ]
  },
@@ -5002,51 +4597,6 @@
  },
  "lost-judgment": {
   "lines": 84455
- },
- "mafia-definitive-edition": {
-  "lines": 25837,
-  "terms": [
-   [
-    "Tommy Angelo",
-    "تومي أنجيلو"
-   ],
-   [
-    "Paulie",
-    "بولي"
-   ],
-   [
-    "Ennio Salieri",
-    "إنيو ساليري"
-   ],
-   [
-    "Don Salieri",
-    "الدون ساليري"
-   ],
-   [
-    "Frank Colletti",
-    "فرانك كوليتي"
-   ],
-   [
-    "Vincenzo",
-    "فينتشنزو"
-   ],
-   [
-    "Ralph",
-    "رالف"
-   ],
-   [
-    "Luigi",
-    "لويجي"
-   ],
-   [
-    "Sarah",
-    "سارة"
-   ],
-   [
-    "Lucas Bertone",
-    "لوكاس بيرتوني"
-   ]
-  ]
  },
  "mafia-ii-definitive-edition": {
   "lines": 10525,
@@ -5315,51 +4865,6 @@
    [
     "Captain Watanabe",
     "النقيب واتانابي"
-   ]
-  ]
- },
- "mass-effect-legendary-edition": {
-  "lines": 160502,
-  "terms": [
-   [
-    "Shepard",
-    "شيبرد"
-   ],
-   [
-    "Commander Shepard",
-    "القائد شيبرد"
-   ],
-   [
-    "Normandy",
-    "نورماندي"
-   ],
-   [
-    "Garrus",
-    "غاروس"
-   ],
-   [
-    "Garrus Vakarian",
-    "غاروس فاكاريان"
-   ],
-   [
-    "Tali",
-    "تالي"
-   ],
-   [
-    "Tali'Zorah",
-    "تالي زورا"
-   ],
-   [
-    "Liara",
-    "ليارا"
-   ],
-   [
-    "Liara T'Soni",
-    "ليارا تيسوني"
-   ],
-   [
-    "Ashley",
-    "آشلي"
    ]
   ]
  },
@@ -5903,9 +5408,6 @@
    ]
   ]
  },
- "no-mans-sky": {
-  "lines": 78632
- },
  "no-rest-for-the-wicked": {
   "lines": 12636,
   "terms": [
@@ -6038,51 +5540,6 @@
    [
     "Deviation",
     "انحراف"
-   ]
-  ]
- },
- "ori-and-the-blind-forest": {
-  "lines": 373,
-  "terms": [
-   [
-    "Naru",
-    "نارو"
-   ],
-   [
-    "Kuro",
-    "كورو"
-   ],
-   [
-    "Sein",
-    "سين"
-   ],
-   [
-    "Gumo",
-    "غومو"
-   ],
-   [
-    "Gumon",
-    "الغومون"
-   ],
-   [
-    "Nibel",
-    "نيبل"
-   ],
-   [
-    "Spirit Tree",
-    "شجرة الروح"
-   ],
-   [
-    "Ancestral Tree",
-    "شجرة الأسلاف"
-   ],
-   [
-    "Ginso Tree",
-    "شجرة جينسو"
-   ],
-   [
-    "Forlorn Ruins",
-    "الأطلال المنسية"
    ]
   ]
  },
@@ -7304,51 +6761,6 @@
    ]
   ]
  },
- "sally-face-episode-one": {
-  "lines": 6102,
-  "terms": [
-   [
-    "Sally Face",
-    "سالي فيس"
-   ],
-   [
-    "Sal Fisher",
-    "سال فيشر"
-   ],
-   [
-    "Henry",
-    "هنري"
-   ],
-   [
-    "Larry",
-    "لاري"
-   ],
-   [
-    "Larry Johnson",
-    "لاري جونسون"
-   ],
-   [
-    "Lisa",
-    "ليزا"
-   ],
-   [
-    "Todd",
-    "تود"
-   ],
-   [
-    "Todd Morrison",
-    "تود موريسون"
-   ],
-   [
-    "Neil",
-    "نيل"
-   ],
-   [
-    "Ashley",
-    "آشلي"
-   ]
-  ]
- },
  "scarlet-nexus": {
   "lines": 31945,
   "terms": [
@@ -7481,51 +6893,6 @@
    [
     "Warehouse",
     "المستودع"
-   ]
-  ]
- },
- "sekiro-shadows-die-twice-goty-edition": {
-  "lines": 18021,
-  "terms": [
-   [
-    "Wolf",
-    "الذئب"
-   ],
-   [
-    "Sekiro",
-    "سيكيرو"
-   ],
-   [
-    "Kuro",
-    "كورو"
-   ],
-   [
-    "Divine Heir",
-    "الوريث الإلهي"
-   ],
-   [
-    "Isshin Ashina",
-    "إيشين آشينا"
-   ],
-   [
-    "Isshin, the Sword Saint",
-    "إيشين، قدّيس السيف"
-   ],
-   [
-    "Genichiro Ashina",
-    "غينيتشيرو آشينا"
-   ],
-   [
-    "Great Shinobi",
-    "الشينوبي العظيم"
-   ],
-   [
-    "Emma",
-    "إيما"
-   ],
-   [
-    "Sculptor",
-    "النحّات"
    ]
   ]
  },
@@ -7706,96 +7073,6 @@
    [
     "Modern Age",
     "العصر الحديث"
-   ]
-  ]
- },
- "sifu": {
-  "lines": 3172,
-  "terms": [
-   [
-    "Sifu",
-    "المعلّم"
-   ],
-   [
-    "Kung Fu",
-    "الكونغ فو"
-   ],
-   [
-    "Pak Mei",
-    "باك مِي"
-   ],
-   [
-    "Wude",
-    "الوو دي"
-   ],
-   [
-    "Yang",
-    "يانغ"
-   ],
-   [
-    "Fajar",
-    "فجر"
-   ],
-   [
-    "Sean",
-    "شون"
-   ],
-   [
-    "Kuroki",
-    "كوروكي"
-   ],
-   [
-    "Jinfeng",
-    "جينفنغ"
-   ],
-   [
-    "Fengjie",
-    "فنغجي"
-   ]
-  ]
- },
- "silent-hill-2": {
-  "lines": 4258,
-  "terms": [
-   [
-    "Silent Hill",
-    "سايلنت هيل"
-   ],
-   [
-    "James",
-    "جيمس"
-   ],
-   [
-    "James Sunderland",
-    "جيمس ساندرلاند"
-   ],
-   [
-    "Mary",
-    "ماري"
-   ],
-   [
-    "Maria",
-    "ماريا"
-   ],
-   [
-    "Angela",
-    "أنجيلا"
-   ],
-   [
-    "Angela Orosco",
-    "أنجيلا أوروسكو"
-   ],
-   [
-    "Eddie",
-    "إدي"
-   ],
-   [
-    "Eddie Dombrowski",
-    "إدي دومبروفسكي"
-   ],
-   [
-    "Laura",
-    "لورا"
    ]
   ]
  },
@@ -8024,51 +7301,6 @@
    ]
   ]
  },
- "split-fiction": {
-  "lines": 12599,
-  "terms": [
-   [
-    "Mio Hudson",
-    "ميو هدسون"
-   ],
-   [
-    "Zoe Foster",
-    "زوي فوستر"
-   ],
-   [
-    "Rader",
-    "رايدر"
-   ],
-   [
-    "J.D. Rader",
-    "جيه دي رايدر"
-   ],
-   [
-    "Rader Publishing",
-    "دار رايدر للنشر"
-   ],
-   [
-    "The Machine",
-    "الآلة"
-   ],
-   [
-    "Dark Mio",
-    "ميو المظلمة"
-   ],
-   [
-    "Ella",
-    "إيلا"
-   ],
-   [
-    "Mr. Hammer",
-    "السيد هامر"
-   ],
-   [
-    "Monkey King",
-    "ملك القرود"
-   ]
-  ]
- },
  "star-wars-outlaws": {
   "lines": 201268
  },
@@ -8168,51 +7400,6 @@
    ]
   ]
  },
- "stray": {
-  "lines": 1529,
-  "terms": [
-   [
-    "Momo",
-    "مومو"
-   ],
-   [
-    "Elliot",
-    "إليوت"
-   ],
-   [
-    "Grandma",
-    "الجدة"
-   ],
-   [
-    "Clementine",
-    "كليمنتين"
-   ],
-   [
-    "Seamus",
-    "شيموس"
-   ],
-   [
-    "Zbaltazar",
-    "زبالتازار"
-   ],
-   [
-    "Morusque",
-    "موروسك"
-   ],
-   [
-    "Blazer",
-    "بليزر"
-   ],
-   [
-    "Azooz",
-    "عزوز"
-   ],
-   [
-    "Guardian",
-    "الحارس"
-   ]
-  ]
- },
  "styx-blades-of-greed": {
   "lines": 5285,
   "terms": [
@@ -8255,51 +7442,6 @@
    [
     "Harlow",
     "هارلو"
-   ]
-  ]
- },
- "subnautica": {
-  "lines": 3100,
-  "terms": [
-   [
-    "Subnautica",
-    "سبنوتيكا"
-   ],
-   [
-    "Aurora",
-    "أورورا"
-   ],
-   [
-    "Alterra",
-    "ألتيرا"
-   ],
-   [
-    "Degasi",
-    "ديغاسي"
-   ],
-   [
-    "Sunbeam",
-    "صنبيم"
-   ],
-   [
-    "Mercury II",
-    "ميركوري 2"
-   ],
-   [
-    "Precursor",
-    "السلف"
-   ],
-   [
-    "Kharaa",
-    "خارا"
-   ],
-   [
-    "Seamoth",
-    "سيموث"
-   ],
-   [
-    "Cyclops",
-    "سايكلوبس"
    ]
   ]
  },
@@ -8615,50 +7757,6 @@
    [
     "Father Theodore",
     "الأب ثيودور"
-   ]
-  ]
- },
- "the-last-of-us-part-i": {
-  "terms": [
-   [
-    "Runners",
-    "العدّاؤون"
-   ],
-   [
-    "Speedrun",
-    "السباق السريع"
-   ],
-   [
-    "Permadeath",
-    "الموت الدائم"
-   ],
-   [
-    "Workbench",
-    "طاولة العمل"
-   ],
-   [
-    "Get him!",
-    "أمسكوه!"
-   ],
-   [
-    "I got him!",
-    "أصبته!"
-   ],
-   [
-    "Hey, man",
-    "يا رجل"
-   ],
-   [
-    "Down here",
-    "هنا في الأسفل"
-   ],
-   [
-    "Safe (strongbox)",
-    "خزنة"
-   ],
-   [
-    "Anti-aliasing",
-    "تنعيم الحواف"
    ]
   ]
  },
@@ -9202,51 +8300,6 @@
    ]
   ]
  },
- "two-point-hospital": {
-  "lines": 10641,
-  "terms": [
-   [
-    "Two Point County",
-    "مقاطعة تو بوينت"
-   ],
-   [
-    "Two Point Health Ministry",
-    "وزارة الصحة في تو بوينت"
-   ],
-   [
-    "Two Point Radio",
-    "إذاعة تو بوينت"
-   ],
-   [
-    "Two Point Squabbler",
-    "صحيفة تو بوينت سكوابلر"
-   ],
-   [
-    "Kudosh",
-    "كودوش"
-   ],
-   [
-    "Hospital Level",
-    "مستوى المستشفى"
-   ],
-   [
-    "Hospital Reputation",
-    "سمعة المستشفى"
-   ],
-   [
-    "Cure Rate",
-    "نسبة الشفاء"
-   ],
-   [
-    "Superbug",
-    "الجرثومة الخارقة"
-   ],
-   [
-    "Superbug Initiative",
-    "مبادرة الجرثومة الخارقة"
-   ]
-  ]
- },
  "uncharted-legacy-of-thieves-collection": {
   "lines": 7387,
   "terms": [
@@ -9652,186 +8705,6 @@
    [
     "Qinchuan",
     "تشينتشوان"
-   ]
-  ]
- },
- "wolfenstein-ii-the-new-colossus": {
-  "lines": 13322,
-  "terms": [
-   [
-    "Blazkowicz",
-    "بلازكوفيتش"
-   ],
-   [
-    "Blazko",
-    "بلازكو"
-   ],
-   [
-    "Terror-Billy",
-    "بيلي الإرهابي"
-   ],
-   [
-    "Anya",
-    "آنيا"
-   ],
-   [
-    "Grace",
-    "غريس"
-   ],
-   [
-    "Set Roth",
-    "سيت روث"
-   ],
-   [
-    "Fergus",
-    "فيرغوس"
-   ],
-   [
-    "Wyatt",
-    "وايت"
-   ],
-   [
-    "Max Hass",
-    "ماكس هاس"
-   ],
-   [
-    "Sigrun",
-    "سيغرون"
-   ]
-  ]
- },
- "wolfenstein-the-new-order": {
-  "lines": 5522,
-  "terms": [
-   [
-    "B.J. Blazkowicz",
-    "بي جي بلازكوفيتش"
-   ],
-   [
-    "Blazko",
-    "بلازكو"
-   ],
-   [
-    "William J. Blazkowicz",
-    "ويليام جي بلازكوفيتش"
-   ],
-   [
-    "Fergus Reid",
-    "فيرغس ريد"
-   ],
-   [
-    "Probst Wyatt III",
-    "بروبست وايت الثالث"
-   ],
-   [
-    "Anya Oliwa",
-    "أنيا أوليفا"
-   ],
-   [
-    "Set Roth",
-    "سيت روث"
-   ],
-   [
-    "Klaus Kreutz",
-    "كلاوس كرويتس"
-   ],
-   [
-    "Caroline Becker",
-    "كارولين بيكر"
-   ],
-   [
-    "Max Hass",
-    "ماكس هاس"
-   ]
-  ]
- },
- "wolfenstein-the-old-blood": {
-  "lines": 2529,
-  "terms": [
-   [
-    "B.J. Blazkowicz",
-    "بي جي بلازكوفيتش"
-   ],
-   [
-    "Blazko",
-    "بلازكو"
-   ],
-   [
-    "William J. Blazkowicz",
-    "ويليام جي بلازكوفيتش"
-   ],
-   [
-    "Billy Boy",
-    "بيلي بوي"
-   ],
-   [
-    "Wesley",
-    "ويسلي"
-   ],
-   [
-    "Agent One",
-    "العميل الأول"
-   ],
-   [
-    "Agent Two",
-    "العميلة الثانية"
-   ],
-   [
-    "Pippa",
-    "بيبا"
-   ],
-   [
-    "Pippa Shepherd",
-    "بيبا شيبرد"
-   ],
-   [
-    "Kessler",
-    "كيسلر"
-   ]
-  ]
- },
- "wolfenstein-youngblood": {
-  "lines": 11943,
-  "terms": [
-   [
-    "Jess",
-    "جيس"
-   ],
-   [
-    "Jessica",
-    "جيسيكا"
-   ],
-   [
-    "Soph",
-    "صوف"
-   ],
-   [
-    "Sophia",
-    "صوفيا"
-   ],
-   [
-    "Blazkowicz",
-    "بلازكوفيتش"
-   ],
-   [
-    "B.J. Blazkowicz",
-    "بي جي بلازكوفيتش"
-   ],
-   [
-    "Terror-Billy",
-    "بيلي الإرهابي"
-   ],
-   [
-    "Terror Twins",
-    "التوأمان الإرهابيتان"
-   ],
-   [
-    "Anya",
-    "أنيا"
-   ],
-   [
-    "Abby",
-    "آبي"
    ]
   ]
  },
