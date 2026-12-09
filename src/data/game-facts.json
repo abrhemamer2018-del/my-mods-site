@@ -5678,51 +5678,6 @@
    ]
   ]
  },
- "oxygen-not-included": {
-  "lines": 20400,
-  "terms": [
-   [
-    "Duplicant",
-    "مستنسخ"
-   ],
-   [
-    "Printing Pod",
-    "حجرة الطباعة"
-   ],
-   [
-    "Gravitas",
-    "غرافيتاس"
-   ],
-   [
-    "Gravitas Facility",
-    "منشأة غرافيتاس"
-   ],
-   [
-    "Spaced Out!",
-    "سبيسد آوت!"
-   ],
-   [
-    "Oxylite",
-    "أوكسيلايت"
-   ],
-   [
-    "Algae",
-    "طحالب"
-   ],
-   [
-    "Polluted Water",
-    "ماء ملوث"
-   ],
-   [
-    "Polluted Oxygen",
-    "أكسجين ملوث"
-   ],
-   [
-    "Polluted Dirt",
-    "تراب ملوث"
-   ]
-  ]
- },
  "pacific-drive": {
   "lines": 9830,
   "terms": [
@@ -8569,9 +8524,6 @@
     "الملائكة المظلمة"
    ]
   ]
- },
- "warhammer-40-000-space-marine-2": {
-  "lines": 34267
  },
  "watch-dogs": {
   "lines": 39673,
