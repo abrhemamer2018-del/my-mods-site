@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-13
 addedAt: 2026-10-13T08:12:17+03:00
 gameRelease: 2020-10-29
-version: "1.5.1"
+version: "1.6"
 cover: ./cover-mv6824mz.webp
 screenshots:
   - ./shot-mv683ipvmap.webp
@@ -21,12 +21,21 @@ video: https://www.youtube.com/watch?v=8jPuRaVhGEM
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_TWD_Definitive_Installer.zip
-    size: 6.05 MB
+    size: 6.37 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.6"
+    date: 2026-12-09
+    at: 2026-12-09T17:19:00+03:00
+    notes:
+      - "الموسم الأول: ردود الحوار ما عادت تتلاصق وتركب على بعض، كل رد صار في سطر واحد (بالفأرة ويد التحكم)"
+      - "الموسم الرابع: جملة «سيتذكر ذلك» بعد الاختيار صارت بحجم واضح بدل ما تطلع صغيرة جداً"
+      - "الموسم الأول: الكلام اللي يطلع أعلى الشاشة ما عاد يطلع برا الشاشة من اليسار"
+      - "الموسم الرابع: وصف الأغراض («لديك: ...») صار يُقرأ بالترتيب الصحيح بدل ما تنزل أول كلمة للسطر الثاني"
+      - "ترجمة 20 عبارة كانت إنجليزية (تعليمات إطلاق النار في الموسم الأول، صفحة المتجر في الموسم الثالث، أسماء ملفات الحفظ في الموسم الرابع)"
   - version: "1.5.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
