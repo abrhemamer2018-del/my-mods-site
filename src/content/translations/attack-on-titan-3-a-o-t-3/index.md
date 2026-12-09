@@ -7,7 +7,7 @@ platforms:
   - PC
 status: complete
 releaseDate: 2026-12-07
-version: "1.2.3"
+version: "1.2.4"
 cover: ./cover-mxd88wl5.webp
 screenshots:
   - ./shot-mxd8acsfhrl.webp
@@ -25,6 +25,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.4"
+    date: 2026-12-09
+    at: 2026-12-09T20:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.2.3"
     date: 2026-12-08
     at: 2026-12-08T09:09:00+03:00
