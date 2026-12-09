@@ -731,8 +731,11 @@ async function postDiscord(env, slug, d) {
 
   // قناة المنتدى (Forum) تحتاج عنواناً لكل منشور. اسم اللعبة أولاً حتى تظهر "تعريب" على اليمين
   // في واجهة ديسكورد الإنجليزية، مثل المنشورات اليدوية: "Star Wars Outlaws تعريب"
+  // wait=true: ديسكورد يعيد الرسالة المنشورة، فنعرف المنشور ونضع عليه قلب البوت
+  const hook = new URL(env.DISCORD_WEBHOOK_URL);
+  hook.searchParams.set('wait', 'true');
   const send = (b) =>
-    fetch(env.DISCORD_WEBHOOK_URL, {
+    fetch(hook, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(b),
@@ -750,6 +753,19 @@ async function postDiscord(env, slug, d) {
   if (!res.ok) {
     console.log('Discord error', res.status, await res.text());
     throw httpError(502, res.status === 429 ? 'ديسكورد طلب التمهل، حاول بعد قليل' : `خطأ من ديسكورد (${res.status})`);
+  }
+  // البوت يضع ❤️ على المنشور (فشله لا يُفشل الإعلان)
+  try {
+    const msg = await res.json();
+    if (env.DISCORD_BOT_TOKEN && msg?.id && msg?.channel_id) {
+      const r = await fetch(
+        `https://discord.com/api/v10/channels/${msg.channel_id}/messages/${msg.id}/reactions/${encodeURIComponent('❤️')}/@me`,
+        { method: 'PUT', headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, 'User-Agent': 'DiscordBot (https://ta3reebat.com, 1.0)' } },
+      );
+      if (!r.ok) console.log('Discord heart failed', r.status, await r.text());
+    }
+  } catch (err) {
+    console.log('Discord heart failed', err.message);
   }
 }
 
