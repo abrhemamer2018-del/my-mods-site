@@ -2387,6 +2387,51 @@
    ]
   ]
  },
+ "dishonored": {
+  "lines": 21133,
+  "terms": [
+   [
+    "Corvo",
+    "كورفو"
+   ],
+   [
+    "Corvo Attano",
+    "كورفو أتانو"
+   ],
+   [
+    "Dunwall",
+    "دانوول"
+   ],
+   [
+    "Empress",
+    "الإمبراطورة"
+   ],
+   [
+    "Jessamine",
+    "جيسامين"
+   ],
+   [
+    "Kaldwin",
+    "كالدوين"
+   ],
+   [
+    "Emily",
+    "إميلي"
+   ],
+   [
+    "Lord Regent",
+    "اللورد الوصي"
+   ],
+   [
+    "Burrows",
+    "باروز"
+   ],
+   [
+    "Outsider",
+    "الغريب"
+   ]
+  ]
+ },
  "dishonored-2": {
   "lines": 15776,
   "terms": [
@@ -5813,96 +5858,6 @@
    ]
   ]
  },
- "nier-replicant-ver-1-22474487139": {
-  "lines": 16276,
-  "terms": [
-   [
-    "Nier",
-    "نير"
-   ],
-   [
-    "Yonah",
-    "يونا"
-   ],
-   [
-    "Kainé",
-    "كايني"
-   ],
-   [
-    "Emil",
-    "إميل"
-   ],
-   [
-    "Master Emil",
-    "السيد إميل"
-   ],
-   [
-    "Grimoire Weiss",
-    "غريموار فايس"
-   ],
-   [
-    "Weissey",
-    "فايسي"
-   ],
-   [
-    "Grimoire Noir",
-    "غريموار نوار"
-   ],
-   [
-    "Popola",
-    "بوبولا"
-   ],
-   [
-    "Devola",
-    "ديفولا"
-   ]
-  ]
- },
- "nierautomata": {
-  "lines": 16532,
-  "terms": [
-   [
-    "YoRHa",
-    "يورها"
-   ],
-   [
-    "Pod 042",
-    "بود 042"
-   ],
-   [
-    "Pod 153",
-    "بود 153"
-   ],
-   [
-    "Pods",
-    "البودات"
-   ],
-   [
-    "Bunker",
-    "المخبأ"
-   ],
-   [
-    "Commander",
-    "القائدة"
-   ],
-   [
-    "Commander White",
-    "القائدة وايت"
-   ],
-   [
-    "Operator",
-    "المشغّلة"
-   ],
-   [
-    "Resistance",
-    "المقاومة"
-   ],
-   [
-    "Resistance Camp",
-    "معسكر المقاومة"
-   ]
-  ]
- },
  "nioh-2-the-complete-edition": {
   "lines": 25547,
   "terms": [
@@ -5948,98 +5903,8 @@
    ]
   ]
  },
- "nioh-complete-edition": {
-  "lines": 13361,
-  "terms": [
-   [
-    "William",
-    "ويليام"
-   ],
-   [
-    "William Adams",
-    "ويليام آدامز"
-   ],
-   [
-    "Anjin",
-    "أنجين"
-   ],
-   [
-    "Saoirse",
-    "سيرشا"
-   ],
-   [
-    "Edward Kelley",
-    "إدوارد كيلي"
-   ],
-   [
-    "John Dee",
-    "جون دي"
-   ],
-   [
-    "Hattori Hanzo",
-    "هاتوري هانزو"
-   ],
-   [
-    "Okatsu",
-    "أوكاتسو"
-   ],
-   [
-    "Tokugawa Ieyasu",
-    "توكوغاوا إيياسو"
-   ],
-   [
-    "Ishida Mitsunari",
-    "إيشيدا ميتسوناري"
-   ]
-  ]
- },
  "no-mans-sky": {
   "lines": 78632
- },
- "no-rest-for-the-wicked": {
-  "lines": 12636,
-  "terms": [
-   [
-    "Cerim",
-    "سيريم"
-   ],
-   [
-    "Sacrament",
-    "ساكرامنت"
-   ],
-   [
-    "Isola Sacra",
-    "إيزولا ساكرا"
-   ],
-   [
-    "the Pestilence",
-    "الوباء"
-   ],
-   [
-    "Plague",
-    "الطاعون"
-   ],
-   [
-    "Inquisition",
-    "محكمة التفتيش"
-   ],
-   [
-    "Inquisitor",
-    "المحقق"
-   ],
-   [
-    "Magnus",
-    "ماغنوس"
-   ],
-   [
-    "Harol",
-    "هارول"
-   ],
-   [
-    "Phalen",
-    "فالين"
-   ]
-  ]
  },
  "octopath-traveler": {
   "lines": 40261,
@@ -6221,51 +6086,6 @@
    ]
   ]
  },
- "outlast": {
-  "lines": 1452,
-  "terms": [
-   [
-    "Miles Upshur",
-    "مايلز أبشر"
-   ],
-   [
-    "Waylon Park",
-    "ويلون بارك"
-   ],
-   [
-    "Chris Walker",
-    "كريس ووكر"
-   ],
-   [
-    "Father Martin",
-    "الأب مارتن"
-   ],
-   [
-    "Martin Archimbaud",
-    "مارتن أرشيمبو"
-   ],
-   [
-    "Richard Trager",
-    "ريتشارد تريجر"
-   ],
-   [
-    "Rudolf Wernicke",
-    "رودولف فيرنيكه"
-   ],
-   [
-    "Billy Hope",
-    "بيلي هوب"
-   ],
-   [
-    "Jeremy Blaire",
-    "جيريمي بلير"
-   ],
-   [
-    "Eddie Gluskin",
-    "إدي غلاسكين"
-   ]
-  ]
- },
  "outlast-2": {
   "lines": 3124,
   "terms": [
@@ -6353,51 +6173,6 @@
    [
     "Polluted Dirt",
     "تراب ملوث"
-   ]
-  ]
- },
- "pacific-drive": {
-  "lines": 9830,
-  "terms": [
-   [
-    "Zone",
-    "المنطقة"
-   ],
-   [
-    "Olympic Exclusion Zone",
-    "منطقة الحظر الأولمبية"
-   ],
-   [
-    "Olympic Peninsula",
-    "شبه الجزيرة الأولمبية"
-   ],
-   [
-    "Outer Zone",
-    "المنطقة الخارجية"
-   ],
-   [
-    "Mid-Zone",
-    "المنطقة الوسطى"
-   ],
-   [
-    "Deep Zone",
-    "المنطقة العميقة"
-   ],
-   [
-    "Oppy",
-    "أوبي"
-   ],
-   [
-    "Ophelia Turner",
-    "أوفيليا تيرنر"
-   ],
-   [
-    "Francis",
-    "فرانسيس"
-   ],
-   [
-    "Tobias",
-    "توبياس"
    ]
   ]
  },
