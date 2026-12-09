@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-07
 addedAt: 2026-10-07T22:28:50+03:00
 gameRelease: 2024-02-22
-version: "2.0.1"
+version: "2.0.2"
 cover: ./cover-muyi0cld.webp
 banner: ./banner-muyi33dg.webp
 screenshots:
@@ -26,6 +26,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "2.0.2"
+    date: 2026-12-09
+    at: 2026-12-09T12:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "2.0.1"
     date: 2026-11-24
     at: 2026-11-24T04:30:00+03:00

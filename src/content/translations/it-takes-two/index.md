@@ -11,7 +11,7 @@ status: complete
 releaseDate: 2026-10-05
 addedAt: 2026-10-06T01:01:51+03:00
 gameRelease: 2021-03-25
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-muvsls9r.webp
 banner: ./banner-muvslvdz.webp
 screenshots:
@@ -28,6 +28,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-09
+    at: 2026-12-09T12:00:00+03:00
+    notes:
+      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-11-12
     notes:
