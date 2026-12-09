@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-01
 gameRelease: 2015-09-15
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mx4wpefb.webp
 screenshots:
   - ./shot-mx4wqed1cx8.webp
@@ -26,6 +26,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-09
+    at: 2026-12-09T20:00:00+03:00
+    notes:
+      - "إصلاح خطأ «ملف ترجمة غير صالح» عند التثبيت في أداة 1.0.1 (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
