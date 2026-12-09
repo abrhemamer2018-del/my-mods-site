@@ -5906,6 +5906,51 @@
  "no-mans-sky": {
   "lines": 78632
  },
+ "no-rest-for-the-wicked": {
+  "lines": 12636,
+  "terms": [
+   [
+    "Cerim",
+    "سيريم"
+   ],
+   [
+    "Sacrament",
+    "ساكرامنت"
+   ],
+   [
+    "Isola Sacra",
+    "إيزولا ساكرا"
+   ],
+   [
+    "the Pestilence",
+    "الوباء"
+   ],
+   [
+    "Plague",
+    "الطاعون"
+   ],
+   [
+    "Inquisition",
+    "محكمة التفتيش"
+   ],
+   [
+    "Inquisitor",
+    "المحقق"
+   ],
+   [
+    "Magnus",
+    "ماغنوس"
+   ],
+   [
+    "Harol",
+    "هارول"
+   ],
+   [
+    "Phalen",
+    "فالين"
+   ]
+  ]
+ },
  "octopath-traveler": {
   "lines": 40261,
   "terms": [
@@ -6086,6 +6131,51 @@
    ]
   ]
  },
+ "outlast": {
+  "lines": 1452,
+  "terms": [
+   [
+    "Miles Upshur",
+    "مايلز أبشر"
+   ],
+   [
+    "Waylon Park",
+    "ويلون بارك"
+   ],
+   [
+    "Chris Walker",
+    "كريس ووكر"
+   ],
+   [
+    "Father Martin",
+    "الأب مارتن"
+   ],
+   [
+    "Martin Archimbaud",
+    "مارتن أرشيمبو"
+   ],
+   [
+    "Richard Trager",
+    "ريتشارد تريجر"
+   ],
+   [
+    "Rudolf Wernicke",
+    "رودولف فيرنيكه"
+   ],
+   [
+    "Billy Hope",
+    "بيلي هوب"
+   ],
+   [
+    "Jeremy Blaire",
+    "جيريمي بلير"
+   ],
+   [
+    "Eddie Gluskin",
+    "إدي غلاسكين"
+   ]
+  ]
+ },
  "outlast-2": {
   "lines": 3124,
   "terms": [
@@ -6176,6 +6266,51 @@
    ]
   ]
  },
+ "pacific-drive": {
+  "lines": 9830,
+  "terms": [
+   [
+    "Zone",
+    "المنطقة"
+   ],
+   [
+    "Olympic Exclusion Zone",
+    "منطقة الحظر الأولمبية"
+   ],
+   [
+    "Olympic Peninsula",
+    "شبه الجزيرة الأولمبية"
+   ],
+   [
+    "Outer Zone",
+    "المنطقة الخارجية"
+   ],
+   [
+    "Mid-Zone",
+    "المنطقة الوسطى"
+   ],
+   [
+    "Deep Zone",
+    "المنطقة العميقة"
+   ],
+   [
+    "Oppy",
+    "أوبي"
+   ],
+   [
+    "Ophelia Turner",
+    "أوفيليا تيرنر"
+   ],
+   [
+    "Francis",
+    "فرانسيس"
+   ],
+   [
+    "Tobias",
+    "توبياس"
+   ]
+  ]
+ },
  "palia": {
   "lines": 114682,
   "terms": [
@@ -6218,96 +6353,6 @@
    [
     "Chayne",
     "تشاين"
-   ]
-  ]
- },
- "palworld": {
-  "lines": 12464,
-  "terms": [
-   [
-    "Pals",
-    "بالات"
-   ],
-   [
-    "Pal Sphere",
-    "كرة بال"
-   ],
-   [
-    "Palbox",
-    "صندوق البالات"
-   ],
-   [
-    "Global Palbox",
-    "صندوق البالات العالمي"
-   ],
-   [
-    "Palpagos Islands",
-    "جزر بالباغوس"
-   ],
-   [
-    "Pal Essence Condenser",
-    "مكثّف جوهر البالات"
-   ],
-   [
-    "Alpha Pal",
-    "بال ألفا"
-   ],
-   [
-    "Lucky Pal",
-    "بال محظوظ"
-   ],
-   [
-    "Pal Tamer",
-    "مروّض بالات"
-   ],
-   [
-    "Base",
-    "القاعدة"
-   ]
-  ]
- },
- "permafrost": {
-  "lines": 14931,
-  "terms": [
-   [
-    "Permafrost Armor",
-    "درع الصقيع الدائم"
-   ],
-   [
-    "House Camp",
-    "مخيم البيت"
-   ],
-   [
-    "Moon Cult",
-    "طائفة القمر"
-   ],
-   [
-    "Moon Cultist",
-    "أحد أتباع طائفة القمر"
-   ],
-   [
-    "Moon Rock",
-    "حجر القمر"
-   ],
-   [
-    "White Hell",
-    "الجحيم الأبيض"
-   ],
-   [
-    "Hunters Glade",
-    "مرج الصيادين"
-   ],
-   [
-    "City Mall",
-    "مركز المدينة التجاري"
-   ],
-   [
-    "Horizon",
-    "هورايزن"
-   ],
-   [
-    "Solar Facility",
-    "المنشأة الشمسية"
    ]
   ]
  },
@@ -7214,51 +7259,6 @@
    ]
   ]
  },
- "robocop-rogue-city": {
-  "lines": 9374,
-  "terms": [
-   [
-    "RoboCop",
-    "روبوكوب"
-   ],
-   [
-    "Alex Murphy",
-    "أليكس مورفي"
-   ],
-   [
-    "Anne Lewis",
-    "آن لويس"
-   ],
-   [
-    "Sgt. Warren Reed",
-    "الرقيب وارن ريد"
-   ],
-   [
-    "Dr. Olivia Blanche",
-    "د. أوليفيا بلانش"
-   ],
-   [
-    "Max Becker",
-    "ماكس بيكر"
-   ],
-   [
-    "Ulysses Washington",
-    "يوليسيس واشنطن"
-   ],
-   [
-    "Wendell Antonowsky",
-    "ويندل أنتونوفسكي"
-   ],
-   [
-    "Old Man",
-    "العجوز"
-   ],
-   [
-    "Samantha Ortiz",
-    "سامانثا أورتيز"
-   ]
-  ]
- },
  "rv-there-yet": {
   "lines": 2333,
   "terms": [
@@ -7346,51 +7346,6 @@
    [
     "Ashley",
     "آشلي"
-   ]
-  ]
- },
- "satisfactory": {
-  "lines": 1104,
-  "terms": [
-   [
-    "AI Limiter",
-    "محدد الذكاء الاصطناعي"
-   ],
-   [
-    "AWESOME Shop",
-    "متجر المكافآت"
-   ],
-   [
-    "AWESOME Sink",
-    "حوض المكافآت"
-   ],
-   [
-    "Alien Protein",
-    "بروتين كائن فضائي"
-   ],
-   [
-    "Alternate Recipe",
-    "الوصفة البديلة"
-   ],
-   [
-    "Biofuel",
-    "وقود حيوي"
-   ],
-   [
-    "Black Powder",
-    "المسحوق الأسود"
-   ],
-   [
-    "Blueprint",
-    "المخطط"
-   ],
-   [
-    "Boombox",
-    "مشغل الموسيقى"
-   ],
-   [
-    "Build Gun",
-    "مسدس البناء"
    ]
   ]
  },
