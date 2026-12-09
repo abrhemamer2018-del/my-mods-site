@@ -18,7 +18,7 @@ screenshots:
 video: https://youtu.be/xv7hKyb_5qE
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Crysis_Remastered_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Crysis_Remastered_Installer.zip
     size: 0.62 MB
 requirements: []
 team:

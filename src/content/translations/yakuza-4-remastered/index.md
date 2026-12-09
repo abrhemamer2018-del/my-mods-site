@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=XEXau52ey6Q
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Yakuza4_Remastered_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Yakuza4_Remastered_Installer.zip
     size: 34.35 MB
 requirements: []
 team:

@@ -22,7 +22,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=R2Ebc_OFeug
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_TLOU1_Installer_V2.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_TLOU1_Installer_V2.zip
     size: 1.51 MB
 requirements: []
 team:

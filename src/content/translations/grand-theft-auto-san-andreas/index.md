@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=yOzcbtsw_pQ
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_GTA_San_Andreas_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_GTA_San_Andreas_Installer.zip
     size: 0.98 MB
 requirements: []
 team:

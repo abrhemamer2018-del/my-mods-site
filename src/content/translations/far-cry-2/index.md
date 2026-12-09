@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=gf5h4co4Ydc
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_FarCry2_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_FarCry2_Installer.zip
     size: 8.07 MB
 requirements: []
 team:

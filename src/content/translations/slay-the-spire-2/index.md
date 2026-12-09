@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/ukUezykO7ek
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_SlayTheSpire2_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_SlayTheSpire2_Installer.zip
     size: 1.75 MB
 requirements: []
 team:

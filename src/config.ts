@@ -38,9 +38,8 @@ export const LIVE = {
   version: '1.2.0',
   label: 'تجريبي',
   sizeMB: 305,
-  // ملف البرنامج في GitHub Releases (مستودع الملفات)
-  downloadUrl:
-    'https://github.com/abrhemamer2017-debug/files/releases/download/ta3reebat-live-v1.2.0/Ta3reebat-Live-v1.2.0-beta.zip',
+  // ملف البرنامج في خدمة الملفات (R2، منذ 2026-12-09)
+  downloadUrl: 'https://ta3reebat-files.ta3reebat-files.workers.dev/Ta3reebat-Live-v1.2.0-beta.zip',
 };
 
 export const NAV: { label: string; href: string; badge?: string }[] = [

@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=7bLNC8VDTlQ
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Dishonored2_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Dishonored2_Installer.zip
     size: 4.32 MB
 requirements: []
 team:

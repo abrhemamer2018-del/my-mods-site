@@ -22,7 +22,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=YznXuKwJtMg
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_LifeIsStrange_Arabic.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_LifeIsStrange_Arabic.zip
     size: 1.35 MB
 requirements: []
 team:

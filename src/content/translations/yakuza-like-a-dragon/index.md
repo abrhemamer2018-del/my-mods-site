@@ -21,7 +21,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=hkygiqC7ulQ
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Yakuza_Like_a_Dragon_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Yakuza_Like_a_Dragon_Installer.zip
     size: 27.74 MB
 requirements: []
 team:

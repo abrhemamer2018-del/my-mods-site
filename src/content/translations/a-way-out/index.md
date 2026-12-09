@@ -21,7 +21,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=yGZGSdgJVPM
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_AWayOut_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_AWayOut_Installer.zip
     size: 1.75 MB
 requirements: []
 team:

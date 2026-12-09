@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=m3EF-71dodo
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_The_Witcher_EE_Arabic.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_The_Witcher_EE_Arabic.zip
     size: 7.75 MB
 requirements: []
 team:

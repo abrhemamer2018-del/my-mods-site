@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=rXMX4YJ7Lks
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Sekiro.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Sekiro.zip
     size: 7.99 MB
 requirements: []
 team:

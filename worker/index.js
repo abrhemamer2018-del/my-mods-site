@@ -263,8 +263,6 @@ async function safeEqual(a, b) {
 //  يُحفظ مؤقتاً 15 دقيقة حتى لا نطلب GitHub مع كل زائر
 // ------------------------------------------------------------
 const DOWNLOADS_CACHE_SECONDS = 900;
-// تحميلات الملفات في المستودع القديم (my-mods-site) قبل نقلها، حتى لا يرجع العدّاد إلى الصفر
-const OLD_DOWNLOADS = 189;
 
 async function downloadsCount(env) {
   const cacheKey = new Request('https://cache.internal/downloads-count-v2');
@@ -272,23 +270,10 @@ async function downloadsCount(env) {
   const cached = await cache.match(cacheKey);
   if (cached) return cached;
 
-  const repo = env.FILES_REPO || env.GITHUB_REPO;
-  const res = await fetch(`${env.GITHUB_API || 'https://api.github.com'}/repos/${repo}/releases?per_page=100`, {
-    headers: githubReadHeaders(env),
-  });
+  // خدمة الملفات (حساب Cloudflare منفصل) تعدّ كل تحميل؛ total فيها يشمل تحميلات المستودع القديم
+  const res = await fetch(`${env.FILES_HOST}/api/counts`, { headers: { 'User-Agent': 'ta3reebat-site' } });
   if (!res.ok) throw httpError(502, 'تعذّر جلب عدد التحميلات');
-  const releases = await res.json();
-  let total = OLD_DOWNLOADS;
-  const files = {};
-  for (const r of releases) {
-    // إصدارات برنامج "تعريبات لايف" ليست تعريبات، فلا تُحسب في عدد تحميلات التعريبات
-    if ((r.tag_name || '').startsWith('ta3reebat-live')) continue;
-    for (const a of await releaseAssets(env, repo, r.id)) {
-      const n = assetDownloads(a);
-      total += n;
-      files[a.name] = (files[a.name] || 0) + n;
-    }
-  }
+  const { total, files } = await res.json();
 
   const out = new Response(JSON.stringify({ total, files }), {
     headers: {
@@ -801,6 +786,13 @@ async function releaseAssets(env, repo, releaseId) {
 /** حجم ملف من GitHub Releases انطلاقاً من رابط التحميل المباشر، مثل "7.06 MB" */
 async function assetSize(env, url) {
   const link = url.searchParams.get('url') || '';
+  // ملفات خدمة الملفات الجديدة (R2): الحجم من رأس الاستجابة
+  if (env.FILES_HOST && link.startsWith(env.FILES_HOST + '/')) {
+    const r = await fetch(link, { method: 'HEAD' });
+    if (!r.ok) throw httpError(404, 'لم يُعثر على الملف في خدمة الملفات، تأكد من الرابط');
+    const bytes = Number(r.headers.get('content-length') || 0);
+    return { bytes, size: formatSize(bytes) };
+  }
   const m = link.match(/^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+)\/releases\/download\/([^/]+)\/([^/?#]+)$/);
   if (!m) throw httpError(400, 'ليس رابط تحميل من GitHub Releases');
   const [, owner, repo, tag, file] = m;

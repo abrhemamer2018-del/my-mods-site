@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=fhj5phhsqC0
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_StateOfDecay2_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_StateOfDecay2_Installer.zip
     size: 15.93 MB
 requirements: []
 team:

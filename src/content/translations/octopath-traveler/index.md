@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/GGJwD8kV5Do
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_OctopathTraveler_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_OctopathTraveler_Installer.zip
     size: 32.00 MB
 requirements: []
 team:

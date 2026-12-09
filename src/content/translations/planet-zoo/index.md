@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=UCgppIh1tnY
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_PlanetZoo_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_PlanetZoo_Installer.zip
     size: 4.43 MB
 requirements: []
 team:

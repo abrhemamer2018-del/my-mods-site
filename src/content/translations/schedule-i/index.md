@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=fR1-GXVPbuo
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_ScheduleI_Arabic_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_ScheduleI_Arabic_Installer.zip
     size: 56.85 MB
 requirements: []
 team:

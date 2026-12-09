@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=E9LVVX0Wa8Y
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_CK3_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_CK3_Installer.zip
     size: 11.03 MB
 requirements: []
 team:

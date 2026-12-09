@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=__w615A5lC4
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Raft_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Raft_Installer.zip
     size: 1.82 MB
 requirements: []
 team:

@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=EUI48f4iWPc
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_ResidentEvil5_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_ResidentEvil5_Installer.zip
     size: 14.07 MB
 requirements: []
 team:

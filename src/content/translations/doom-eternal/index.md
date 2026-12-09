@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=_UuktemkCFI
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_DOOM_Eternal_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DOOM_Eternal_Installer.zip
     size: 2.30 MB
 requirements: []
 team:

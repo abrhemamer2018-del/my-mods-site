@@ -1332,8 +1332,8 @@ https://ta3reebat.com/translations/${it.slug}/
     container.appendChild(add);
   }
 
-  // عند لصق رابط تحميل من GitHub Releases يُملأ الحجم تلقائياً
-  const GITHUB_ASSET_RE = /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/releases\/download\/[^/]+\/[^/?#]+$/;
+  // عند لصق رابط تحميل (خدمة الملفات أو GitHub Releases) يُملأ الحجم تلقائياً
+  const GITHUB_ASSET_RE = /^https:\/\/(github\.com\/[\w.-]+\/[\w.-]+\/releases\/download\/[^/]+|ta3reebat-files\.ta3reebat-files\.workers\.dev)\/[^/?#]+$/;
   function watchDownloadSize(row: HTMLElement) {
     const urlEl = $<HTMLInputElement>('[data-key="url"]', row);
     const sizeEl = $<HTMLInputElement>('[data-key="size"]', row);

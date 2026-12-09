@@ -17,7 +17,7 @@ screenshots:
 video: https://youtu.be/w3nBfNaBwVs
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_AoE2DE_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_AoE2DE_Installer.zip
     size: 2.45 MB
 requirements: []
 team:

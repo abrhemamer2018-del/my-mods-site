@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=FX1uGqXD2n8
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_BatmanArkhamKnight_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_BatmanArkhamKnight_Installer.zip
     size: 12.93 MB
 requirements: []
 team:

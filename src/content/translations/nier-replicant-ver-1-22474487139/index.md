@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=KZMV6cXSlLg
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_NieR_Replicant_Arabic.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_NieR_Replicant_Arabic.zip
     size: 6.83 MB
 requirements: []
 team:

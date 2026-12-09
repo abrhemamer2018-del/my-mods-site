@@ -21,7 +21,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=Viv8e9_-kHo
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Wolfenstein_TOB_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Wolfenstein_TOB_Installer.zip
     size: 119.79 MB
 requirements: []
 team:

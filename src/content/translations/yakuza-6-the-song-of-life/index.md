@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=W9L3kG_HC5I
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Yakuza6_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Yakuza6_Installer.zip
     size: 60.67 MB
 requirements: []
 team:

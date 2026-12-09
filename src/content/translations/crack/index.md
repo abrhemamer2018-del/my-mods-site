@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=m6m25-zRJfU
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_CRACK_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_CRACK_Installer.zip
     size: 1.07 MB
 requirements: []
 team:

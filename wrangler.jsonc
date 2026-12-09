@@ -11,8 +11,8 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    // true = كل طلب يمر بالعامل أولاً (لازم لوضع الصيانة MAINTENANCE)
-    "run_worker_first": true
+    // لوضع الصيانة: MAINTENANCE = "1" و run_worker_first = true (كل طلب يمر بالعامل). في التشغيل العادي /api فقط
+    "run_worker_first": ["/api/*"]
   },
   // حد محاولات تسجيل الدخول: 5 محاولات في الدقيقة لكل IP
   "ratelimits": [
@@ -30,10 +30,10 @@
   ],
   "vars": {
     // وضع الصيانة: "1" = كل الزوار يرون صفحة «الموقع تحت الصيانة»؛ "0" = الموقع يعمل عادياً
-    "MAINTENANCE": "1",
+    "MAINTENANCE": "0",
     "GITHUB_REPO": "abrhemamer2018-del/my-mods-site",
-    // مستودع ملفات التعريب (GitHub Releases)، في حساب منفصل
-    "FILES_REPO": "abrhemamer2017-debug/files",
+    // خدمة ملفات التعريب (R2 في حساب Cloudflare منفصل) منذ 2026-12-09؛ حساب GitHub للملفات أُوقف
+    "FILES_HOST": "https://ta3reebat-files.ta3reebat-files.workers.dev",
     "GITHUB_BRANCH": "main",
     // بوت ديسكورد "تعريبات" (المفتاح العام ليس سراً؛ التوكن DISCORD_BOT_TOKEN سر في Cloudflare)
     "DISCORD_APP_ID": "1564569249974845490",

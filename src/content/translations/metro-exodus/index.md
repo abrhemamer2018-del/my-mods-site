@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=c_YddLpfD5o
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Metro_Exodus_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Metro_Exodus_Installer.zip
     size: 5.28 MB
 requirements: []
 team:

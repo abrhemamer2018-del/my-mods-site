@@ -18,7 +18,7 @@ screenshots: []
 video: https://www.youtube.com/watch?v=NXTlh31ZWZ4
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Grand.Theft.Auto.V.Enhanced.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Grand.Theft.Auto.V.Enhanced.zip
     size: 8.13 MB
 requirements: []
 team:

@@ -21,7 +21,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=vKbIQTq2EUU
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_FF7_Rebirth_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_FF7_Rebirth_Installer.zip
     size: 22.78 MB
 requirements: []
 team:

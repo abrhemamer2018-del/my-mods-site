@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/O7oQFxAnIwQ
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_RVThereYet_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_RVThereYet_Installer.zip
     size: 1.28 MB
 requirements: []
 team:

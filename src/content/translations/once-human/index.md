@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=XXpfbP9Ml_4
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Once_Human_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Once_Human_Installer.zip
     size: 34.78 MB
 requirements: []
 team:

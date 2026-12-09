@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=ZL-8rOIDPGM
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_DemonSlayer_HC_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DemonSlayer_HC_Installer.zip
     size: 6.91 MB
 requirements: []
 team:

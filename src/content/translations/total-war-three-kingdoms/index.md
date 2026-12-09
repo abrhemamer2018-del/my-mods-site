@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=4UhSsPhIpqM
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Total_War_THREE_KINGDOMS_Arabic.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Total_War_THREE_KINGDOMS_Arabic.zip
     size: 19.43 MB
 requirements: []
 team:

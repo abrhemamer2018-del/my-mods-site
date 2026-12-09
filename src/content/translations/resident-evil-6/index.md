@@ -22,7 +22,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=8SlXT8JtYSM
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Resident_Evil_6_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Resident_Evil_6_Installer.zip
     size: 1.98 MB
 requirements: []
 team:

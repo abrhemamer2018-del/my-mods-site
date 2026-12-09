@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/kMdAXkawgZQ
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_RaymanLegendsRetold_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_RaymanLegendsRetold_Installer.zip
     size: 6.26 MB
 requirements: []
 team:

@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=H_GCywy6uhY
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_LAD_IW_Installer.rar
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_LAD_IW_Installer.rar
     size: 187.19 MB
 requirements: []
 team:

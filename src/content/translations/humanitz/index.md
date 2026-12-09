@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/S7DXpgLvaH8
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_HumanitZ_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_HumanitZ_Installer.zip
     size: 5.91 MB
 requirements: []
 team:

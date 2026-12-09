@@ -23,7 +23,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=gFj8qt9HiZg
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_DMC5_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DMC5_Installer.zip
     size: 18.45 MB
 requirements: []
 team:

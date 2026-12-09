@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=KgnZpfoR4Hk
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Resident_Evil_Revelations_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Resident_Evil_Revelations_Installer.zip
     size: 18.51 MB
 requirements: []
 team:

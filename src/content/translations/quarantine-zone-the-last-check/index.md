@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=eUptSUuCPb4
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Quarantine_Zone_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Quarantine_Zone_Installer.zip
     size: 4.75 MB
 requirements: []
 team:

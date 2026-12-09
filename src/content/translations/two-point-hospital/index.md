@@ -20,7 +20,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=CqqVi7fkKPE
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_TwoPointHospital_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_TwoPointHospital_Installer.zip
     size: 11.22 MB
 requirements: []
 team:

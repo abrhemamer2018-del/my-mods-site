@@ -22,7 +22,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=6XGeJwsUP9c
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Silksong_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Silksong_Installer.zip
     size: 9.53 MB
 requirements: []
 team:

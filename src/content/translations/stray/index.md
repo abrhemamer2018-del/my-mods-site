@@ -20,7 +20,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=Rda52S3Jah8
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Stray_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Stray_Installer.zip
     size: 1.33 MB
 requirements: []
 team:

@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=fr5OBDfoXuc
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Supermarket_Simulator_Arabic_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Supermarket_Simulator_Arabic_Installer.zip
     size: 0.59 MB
 requirements: []
 team:

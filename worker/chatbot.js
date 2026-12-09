@@ -832,7 +832,8 @@ function matchHost(host, list) {
 
 /** ملفات تعريباتنا على GitHub Releases */
 function isOurFile(host, path) {
-  return host === 'ta3reebat.com' || (host === 'github.com' && path.startsWith('/abrhemamer2017-debug/files/'));
+  return host === 'ta3reebat.com' || host === 'ta3reebat-files.ta3reebat-files.workers.dev' ||
+    (host === 'github.com' && path.startsWith('/abrhemamer2017-debug/files/'));
 }
 
 async function dc(env, method, path, body, extraHeaders = {}, optional = false) {

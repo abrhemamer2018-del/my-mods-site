@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=2YlVumsPHx4
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_RA2YR_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_RA2YR_Installer.zip
     size: 1.11 MB
 requirements: []
 team:

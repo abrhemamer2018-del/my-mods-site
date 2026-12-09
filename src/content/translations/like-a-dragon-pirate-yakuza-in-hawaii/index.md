@@ -14,7 +14,7 @@ screenshots: []
 video: https://www.youtube.com/watch?v=vBmYPiWoigQ
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_LAD_Pirate_Yakuza_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_LAD_Pirate_Yakuza_Installer.zip
     size: 189.66 MB
 requirements: []
 team:

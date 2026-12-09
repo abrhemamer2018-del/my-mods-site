@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=_YTh_-C6HKI
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_BioShock2_Remastered_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_BioShock2_Remastered_Installer.zip
     size: 667 KB
 requirements: []
 team:

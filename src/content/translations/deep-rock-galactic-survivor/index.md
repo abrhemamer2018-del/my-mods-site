@@ -14,7 +14,7 @@ screenshots: []
 video: https://www.youtube.com/watch?v=BktYZWvd1Fg
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Deep_Rock_Galactic_Survivor_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Deep_Rock_Galactic_Survivor_Installer.zip
     size: 2.16 MB
 requirements: []
 team:

@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=ctQl9wa3ydE
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/DeadSpace.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/DeadSpace.zip
     size: 778 KB
 requirements: []
 team:

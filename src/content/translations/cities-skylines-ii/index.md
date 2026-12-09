@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=7vlKoMi4Qr0
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_Cities_Skylines_II_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Cities_Skylines_II_Installer.zip
     size: 0.60 MB
 requirements: []
 team:

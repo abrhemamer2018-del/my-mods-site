@@ -20,7 +20,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=gDvbGANDH4E
 downloads:
   - label: تحميل مباشر
-    url: https://github.com/abrhemamer2017-debug/files/releases/download/downloads/Tarib_007FirstLight_Installer.zip
+    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_007FirstLight_Installer.zip
     size: 51.47 MB
 requirements: []
 team:
