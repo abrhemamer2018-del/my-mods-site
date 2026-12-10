@@ -12,7 +12,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-16
 gameRelease: 2022-10-20
-version: "1.4.1"
+version: "1.5"
 cover: ./cover-mvb1o5up.webp
 screenshots:
   - ./shot-mvb1pfap4ir.webp
@@ -23,12 +23,18 @@ video: https://www.youtube.com/watch?v=SKpSpvFCZRw
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_P5R_Installer.zip
-    size: 50.38 MB
+    size: 50.76 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.5"
+    date: 2026-12-10
+    at: 2026-12-10T21:00:00+03:00
+    notes:
+      - "ترجمة 80 جملة كانت تظهر بالإنجليزية في 24 مشهد أنمي"
+      - "ترجمة «+15% EXP» في أسماء المهارات"
   - version: "1.4.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
