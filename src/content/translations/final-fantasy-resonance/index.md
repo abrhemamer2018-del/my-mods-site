@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-23
 gameRelease: 2026-10-22
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mvlgwl4l.webp
 screenshots:
   - ./shot-mvktyv5o2rd.webp
@@ -20,12 +20,18 @@ video: https://www.youtube.com/watch?v=xpxi0MEVsus
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_FFRS_Installer.zip
-    size: 56.77 MB
+    size: 57.54 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-10
+    at: 2026-12-10T18:00:00+03:00
+    notes:
+      - "يعمل مع تحديث اللعبة 1.0.2.0 (القوائم كانت تظهر بالإنجليزية بعد التحديث)"
+      - "ترجمة النصوص الجديدة في التحديث، ومنها خيار «مشاهد الرنين ثلاثية الأبعاد» في الإعدادات"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
