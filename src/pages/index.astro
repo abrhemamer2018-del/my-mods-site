@@ -2404,12 +2404,20 @@ const jsonLd = [
         dlEl.textContent = fmt.format(total + offset);
         // أرقام البطاقات الحالية (لا ننتظر البناء التالي للموقع)
         if (!files) return;
+        const countOf = (names: string) => names.split('|').reduce((sum, f) => sum + (files[f] || 0), 0);
         document.querySelectorAll<HTMLElement>('.card[data-files]').forEach((card) => {
-          const n = card.dataset.files!.split('|').reduce((sum, f) => sum + (files[f] || 0), 0);
+          const n = countOf(card.dataset.files!);
           if (!n) return;
           card.querySelector('.dl-n')!.textContent = fmt.format(n);
           card.querySelector<HTMLElement>('.dls')!.hidden = false;
           card.querySelector<HTMLElement>('.when')!.hidden = true;
+        });
+        // رقم البانر كان يبقى على عدد وقت البناء بينما البطاقة تتحدّث من العدّاد الحي
+        document.querySelectorAll<HTMLElement>('.hx-info-dl[data-files]').forEach((el) => {
+          const n = countOf(el.dataset.files!);
+          if (!n) return;
+          el.querySelector('.hx-dl-n')!.textContent = fmt.format(n);
+          el.hidden = false;
         });
       })
       .catch(() => (dlEl.textContent = fmt.format(Number(dlEl.dataset.fallback) + offset)));

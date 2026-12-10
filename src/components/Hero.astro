@@ -62,6 +62,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
         const d = item.data;
         const file = d.downloads[0];
         const url = `/translations/${item.id}/`;
+        const files = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop() ?? '')).filter(Boolean).join('|');
+        const dl = info?.get(item.id)?.dl ?? 0;
         return (
           <div class:list={['hx-slide', { on }]} aria-hidden={on ? undefined : 'true'}>
             <div class="hx-text">
@@ -80,10 +82,10 @@ const pad = (n: number) => String(n).padStart(2, '0');
               <p class="hx-sum">{d.summary}</p>
               {info?.get(item.id) && (
                 <ul class="hx-info">
-                  {info.get(item.id)!.dl > 0 && (
-                    <li class="hx-info-dl">
+                  {files && (
+                    <li class="hx-info-dl" data-files={files} hidden={dl <= 0}>
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16" /></svg>
-                      <b dir="ltr">{compactN.format(info.get(item.id)!.dl)}</b> تحميل
+                      <b dir="ltr" class="hx-dl-n">{compactN.format(dl)}</b> تحميل
                     </li>
                   )}
                   {info.get(item.id)!.cats.map((c) => <li>{c}</li>)}
