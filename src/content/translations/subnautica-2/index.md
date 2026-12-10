@@ -16,7 +16,7 @@ screenshots:
   - ./shot-mxhi8jp6tqp.webp
   - ./shot-mxhi8lwl3ts.webp
   - ./shot-mxhi8oqgeyg.webp
-video: https://www.youtube.com/watch?v=8EZhCzFaQuw
+video: https://youtu.be/DvreQ2ICRAo
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Subnautica2_Installer.zip
