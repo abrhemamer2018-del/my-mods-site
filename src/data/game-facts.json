@@ -3647,6 +3647,51 @@
    ]
   ]
  },
+ "guns-of-eschaton": {
+  "lines": 6015,
+  "terms": [
+   [
+    "Gunslinger",
+    "المسلّح"
+   ],
+   [
+    "Sheriff",
+    "المأمور"
+   ],
+   [
+    "Reverend",
+    "القسّ"
+   ],
+   [
+    "Hunter",
+    "الصيّاد"
+   ],
+   [
+    "Deadeye",
+    "ديدآي"
+   ],
+   [
+    "Warrior",
+    "المحارب"
+   ],
+   [
+    "Bokor",
+    "بوكور"
+   ],
+   [
+    "Widow",
+    "الأرملة"
+   ],
+   [
+    "Hanged Man",
+    "المشنوق"
+   ],
+   [
+    "Black Rider",
+    "الفارس الأسود"
+   ]
+  ]
+ },
  "hades": {
   "lines": 25629
  },
@@ -7487,6 +7532,51 @@
    [
     "Harlow",
     "هارلو"
+   ]
+  ]
+ },
+ "subnautica-2": {
+  "lines": 6778,
+  "terms": [
+   [
+    "Noetic Advisor",
+    "المستشار النوئي"
+   ],
+   [
+    "Alterra",
+    "ألتيرا"
+   ],
+   [
+    "Alterra Corporation",
+    "مؤسسة ألتيرا"
+   ],
+   [
+    "Axum Tailings",
+    "ذيول أكسوم"
+   ],
+   [
+    "Masefield syndrome",
+    "متلازمة ماسفيلد"
+   ],
+   [
+    "Tadpole Pens",
+    "حظائر التادبول"
+   ],
+   [
+    "Cicada",
+    "سيكادا"
+   ],
+   [
+    "Habitat Builder",
+    "باني الموائل"
+   ],
+   [
+    "Proteavirus",
+    "فيروس بروتيا"
+   ],
+   [
+    "Zezura",
+    "زيزورا"
    ]
   ]
  },
