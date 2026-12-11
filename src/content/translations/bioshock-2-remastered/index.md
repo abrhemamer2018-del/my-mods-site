@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-15
 gameRelease: 2016-09-15
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mv8lz8w0.webp
 screenshots:
   - ./shot-mv8m11dkl2o.webp
@@ -20,12 +20,19 @@ video: https://www.youtube.com/watch?v=_YTh_-C6HKI
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_BioShock2_Remastered_Installer.zip
-    size: 667 KB
+    size: 2.2 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-11
+    at: 2026-12-11T12:30:00+03:00
+    notes:
+      - "تحديث لنسخة «BioShock 2: Legacy Edition» (تحديث اللعبة 10 ديسمبر): انتهت مشكلة الحروف المربعة"
+      - "ترجمة الصحف واليوميات الجديدة ونصائح شاشة التحميل وشاشات الحساب والإعدادات الجديدة"
+      - "التعريب يبقى بعد تحديثات اللعبة القادمة: أعد التثبيت فقط"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

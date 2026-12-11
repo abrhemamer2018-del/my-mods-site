@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-15
 gameRelease: 2016-09-15
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mv8m9tmn.webp
 screenshots:
   - ./shot-mv8mb8ajj01.webp
@@ -18,12 +18,20 @@ video: https://www.youtube.com/watch?v=Nzv70fFdOQ0
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_BioShock_Remastered_Installer.zip
-    size: 497 KB
+    size: 1.8 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-11
+    at: 2026-12-11T12:30:00+03:00
+    notes:
+      - "تحديث لنسخة «BioShock: Legacy Edition» (تحديث اللعبة 10 ديسمبر): انتهت مشكلة الحروف المربعة"
+      - "ترجمة الصحف واليوميات الجديدة وشاشات الحساب والإعدادات الجديدة"
+      - "تصحيح أسماء أماكن في الخريطة"
+      - "التعريب يبقى بعد تحديثات اللعبة القادمة: أعد التثبيت فقط"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
