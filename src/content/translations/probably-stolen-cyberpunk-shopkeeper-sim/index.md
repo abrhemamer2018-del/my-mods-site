@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-28
 gameRelease: 2026-10-28
-version: "1.2.1"
+version: "1.3"
 cover: ./cover-mvsh804g.webp
 screenshots:
   - ./shot-mvsi107k7ij.webp
@@ -20,12 +20,20 @@ video: https://www.youtube.com/watch?v=eL828dBUM-4
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Probably_Stolen_Installer.zip
-    size: 0.96 MB
+    size: 1.43 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.3"
+    date: 2026-12-11
+    at: 2026-12-11T22:30:00+03:00
+    notes:
+      - "يعمل على تحديث اللعبة الجديد (The Junker Update): التحديث صار يرفض التعريب السابق فرجعت اللعبة كلها بالإنجليزية"
+      - "تعريب كل نصوص التحديث الجديدة: بداية Junker والتخصصات، الصعوبة المخصّصة، المزايا المبدئية، مكبس الذخيرة، لافتة «نفد المخزون» وغيرها"
+      - "خانات الحفظ: اسم الحفظ لم يعد يركب فوق الوقت والتاريخ"
+      - "بعد التثبيت: من شاشة Mods فعّل التعريب، وإن ظهر «لم يتم التحميل» اضغط «مراجعة وتفعيل»"
   - version: "1.2.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
