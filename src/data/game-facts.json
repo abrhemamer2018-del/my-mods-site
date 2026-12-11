@@ -4910,6 +4910,51 @@
    ]
   ]
  },
+ "lost-bitcoin": {
+  "lines": 1647,
+  "terms": [
+   [
+    "Bitcoin",
+    "بيتكوين"
+   ],
+   [
+    "Scrap Colossus",
+    "عملاق الخردة"
+   ],
+   [
+    "scrap miner",
+    "منقّب الخردة"
+   ],
+   [
+    "furnace",
+    "الفرن"
+   ],
+   [
+    "factory deck",
+    "سطح المصنع"
+   ],
+   [
+    "heap",
+    "الكومة"
+   ],
+   [
+    "junkyard",
+    "ساحة الخردة"
+   ],
+   [
+    "magnet",
+    "المغناطيس"
+   ],
+   [
+    "cutter",
+    "القاطع"
+   ],
+   [
+    "vacuum",
+    "الشفّاط"
+   ]
+  ]
+ },
  "lost-judgment": {
   "lines": 84455
  },
