@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-15
 gameRelease: 2013-03-25
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mv8mfixr.webp
 screenshots:
   - ./shot-mv8mh0wkc99.webp
@@ -19,12 +19,21 @@ video: https://www.youtube.com/watch?v=T9CcbwO9LFk
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_BioShockInfinite_Installer.zip
-    size: 8.01 MB
+    size: 7.1 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-11
+    at: 2026-12-11T13:00:00+03:00
+    notes:
+      - "أداة التثبيت تعمل بعد تحديث اللعبة الأخير (Legacy Edition) والتحديثات القادمة"
+      - "ترجمة النصوص الجديدة: حساسية الماوس، وضع الأداء، والأسلحة والأشكال الإضافية"
+      - "إصلاح الحوارات الطويلة التي كان نصفها يظهر بالإنجليزي"
+      - "إصلاح رسالة الخروج وشاشة الأهداف التي كانت تظهر مقلوبة"
+      - "«المتنبئ» بدل «النبي» في كل الحوارات"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
