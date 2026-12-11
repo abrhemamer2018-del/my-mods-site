@@ -861,16 +861,46 @@ async function createReportThread(env, { title, fields, url, memberId, intro }) 
       console.log('add owner to report failed', err.message);
     }
   }
-  await dc(env, 'POST', `/channels/${t.id}/messages`, {
-    content: typeof intro === 'function' ? await intro(t) : intro,
-    // نص البلاغ من الزائر: لا منشن منه إطلاقاً، المنشن لصاحب البلاغ ورتبة الإدارة بس
-    allowed_mentions: { users: memberId ? [memberId] : [], roles: [ADMIN_ROLE] },
-    embeds: [{ title: `⚠️ بلاغ: ${title}`.slice(0, 250), url, color: REPORT_COLOR, fields, timestamp: new Date().toISOString() }],
-    components: [
-      { type: 1, components: [{ type: 2, style: 4, custom_id: 'rep:close', emoji: { name: '🔒' }, label: 'إغلاق البلاغ' }] },
-    ],
-  });
+  const content = typeof intro === 'function' ? await intro(t) : intro;
+  // نص البلاغ من الزائر: لا منشن منه إطلاقاً، المنشن لصاحب البلاغ ورتبة الإدارة بس
+  const allowed_mentions = { users: memberId ? [memberId] : [], roles: [ADMIN_ROLE] };
+  const components = [
+    { type: 1, components: [{ type: 2, style: 4, custom_id: 'rep:close', emoji: { name: '🔒' }, label: 'إغلاق البلاغ' }] },
+  ];
+  try {
+    await dc(env, 'POST', `/channels/${t.id}/messages`, {
+      content,
+      allowed_mentions,
+      embeds: [{ title: `⚠️ بلاغ: ${title}`.slice(0, 250), url, color: REPORT_COLOR, fields: fitFields(fields), timestamp: new Date().toISOString() }],
+      components,
+    });
+  } catch (err) {
+    // 2026-12-11: بطاقة رفضها ديسكورد ضيّعت نص بلاغ كامل (الصفحة انفتحت فاضية). الاحتياط: نص عادي بدون بطاقة
+    console.log('report card failed, sending plain text', err.message);
+    const plain = fields.map((f) => `**${f.name}:** ${f.value}`).join('\n');
+    const body = `${content}\n${url ? `<${url}>\n` : ''}${plain}`;
+    for (let i = 0; i < body.length; i += 1900) {
+      await dc(env, 'POST', `/channels/${t.id}/messages`, {
+        content: body.slice(i, i + 1900),
+        allowed_mentions: i === 0 ? allowed_mentions : { parse: [] },
+        components: i + 1900 >= body.length ? components : [],
+      });
+    }
+  }
   return t;
+}
+
+/** حدود ديسكورد للبطاقة: اسم الحقل 256 والقيمة 1024 حرفاً. النص الأطول (الوصف حتى 1500) ينقسم على حقول «(تابع)» */
+export function fitFields(fields) {
+  const out = [];
+  for (const f of fields) {
+    const name = String(f.name || '-').slice(0, 256);
+    const value = String(f.value ?? '').trim() || '-';
+    for (let i = 0; i < value.length; i += 1024) {
+      out.push({ name: i ? `${name} (تابع)`.slice(0, 256) : name, value: value.slice(i, i + 1024), inline: i ? false : !!f.inline });
+    }
+  }
+  return out.slice(0, 25);
 }
 
 /** بلاغ من زر ديسكورد */
