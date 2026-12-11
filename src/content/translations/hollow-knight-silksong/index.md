@@ -12,7 +12,7 @@ status: complete
 releaseDate: 2026-10-13
 addedAt: 2026-10-13T00:21:50+03:00
 gameRelease: 2025-09-04
-version: "1.1.1"
+version: "1.2"
 cover: ./cover-mv5r7sr8.webp
 screenshots:
   - ./shot-mv5rb5yibes.webp
@@ -23,12 +23,19 @@ video: https://www.youtube.com/watch?v=6XGeJwsUP9c
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Silksong_Installer.zip
-    size: 9.53 MB
+    size: 11.11 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2"
+    date: 2026-12-11
+    at: 2026-12-11T23:30:00+03:00
+    notes:
+      - "تعريب تحديث «بحر الأحزان» (Sea of Sorrow): المنطقة البحرية الجديدة وشخصياتها ومهامها ومتاجرها"
+      - "إصلاح ترتيب الأسطر في وصف أدوات الحقيبة ووصف أغراض كل المتاجر ولوحة الأمنيات (كانت تُقرأ من الأسفل للأعلى)"
+      - "إصلاح ظهور السنة مقلوبة، وتحسين بعض الأسماء"
   - version: "1.1.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
