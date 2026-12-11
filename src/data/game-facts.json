@@ -857,6 +857,51 @@
    ]
   ]
  },
+ "bioshock-infinite": {
+  "lines": 12425,
+  "terms": [
+   [
+    "Booker",
+    "بوكر"
+   ],
+   [
+    "Booker DeWitt",
+    "بوكر ديويت"
+   ],
+   [
+    "Elizabeth",
+    "إليزابيث"
+   ],
+   [
+    "Comstock",
+    "كومستوك"
+   ],
+   [
+    "Zachary Hale Comstock",
+    "زكاري هيل كومستوك"
+   ],
+   [
+    "the Prophet",
+    "النبي"
+   ],
+   [
+    "Lady Comstock",
+    "السيدة كومستوك"
+   ],
+   [
+    "Annabelle",
+    "أنابيل"
+   ],
+   [
+    "Lutece",
+    "لوتيس"
+   ],
+   [
+    "Robert Lutece",
+    "روبرت لوتيس"
+   ]
+  ]
+ },
  "bioshock-remastered": {
   "lines": 9475,
   "terms": [
@@ -2294,6 +2339,51 @@
    [
     "Griffon",
     "غريفون"
+   ]
+  ]
+ },
+ "dirt-town": {
+  "lines": 3642,
+  "terms": [
+   [
+    "excavator",
+    "الحفارة"
+   ],
+   [
+    "wheel loader",
+    "لودر بعجلات"
+   ],
+   [
+    "large wheel loader",
+    "لودر كبير بعجلات"
+   ],
+   [
+    "crawler dozer",
+    "بلدوزر مجنزر"
+   ],
+   [
+    "single drum roller",
+    "مدحلة أسطوانة مفردة"
+   ],
+   [
+    "hooklift truck",
+    "شاحنة برافعة خطافية"
+   ],
+   [
+    "pickup truck",
+    "شاحنة بيك أب"
+   ],
+   [
+    "farm tractor",
+    "جرار زراعي"
+   ],
+   [
+    "tiltrotator",
+    "الرأس الدوّار المائل"
+   ],
+   [
+    "front loader",
+    "المحمّل الأمامي"
    ]
   ]
  },
@@ -6350,6 +6440,51 @@
    [
     "Republic Navy",
     "بحرية الجمهورية"
+   ]
+  ]
+ },
+ "professor-layton-and-the-new-world-of-steam": {
+  "lines": 9248,
+  "terms": [
+   [
+    "Hershel Layton",
+    "هيرشل لايتون"
+   ],
+   [
+    "Professor Layton",
+    "البروفيسور لايتون"
+   ],
+   [
+    "Luke Triton",
+    "لوك تريتون"
+   ],
+   [
+    "Clark Triton",
+    "كلارك تريتون"
+   ],
+   [
+    "Steam Bison",
+    "ستيم بايسون"
+   ],
+   [
+    "Eggmuffin Sonder",
+    "إغمافن سوندر"
+   ],
+   [
+    "Herr Sonder",
+    "هير سوندر"
+   ],
+   [
+    "Gunman King Joe",
+    "الملك جو المسلّح"
+   ],
+   [
+    "Baumkuchens",
+    "عصابة باومكوخن"
+   ],
+   [
+    "Bobsley",
+    "بوبسلي"
    ]
   ]
  },
