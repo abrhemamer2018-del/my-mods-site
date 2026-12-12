@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-13
 addedAt: 2026-10-13T08:12:17+03:00
 gameRelease: 2020-10-29
-version: "1.6"
+version: "1.7"
 cover: ./cover-mv6824mz.webp
 screenshots:
   - ./shot-mv683ipvmap.webp
@@ -27,6 +27,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.7"
+    date: 2026-12-12
+    at: 2026-12-12T21:45:00+03:00
+    notes:
+      - "ترجمة خيارات الأفعال اللي كانت تطلع بالإنجليزي في كل المواسم، مثل «[ احرق الحطب ]» و«[ تراجع ]» عند النار في الموسم الثاني و«[التزم الصمت]» في الموسم الأول (474 خيار)"
   - version: "1.6"
     date: 2026-12-09
     at: 2026-12-09T17:19:00+03:00
