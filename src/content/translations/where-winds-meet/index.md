@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-03
 gameRelease: 2025-11-14
-version: "1.3.11"
+version: "1.3.12"
 cover: ./cover-mw0rdoev.webp
 screenshots:
   - ./shot-mw0rgjh3152.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=8wq9AddMIfk
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Where_Winds_Meet_Installer.zip
-    size: 72.43 MB
+    size: 72.44 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.3.12"
+    date: 2026-12-12
+    at: 2026-12-12T17:30:00+03:00
+    notes:
+      - "إصلاح نصوص ترجع إنجليزية بعد فتح اللعبة (مثل «المعرض» وحوارات الأحداث الجديدة): اختصار «شغّل Where Winds Meet بالعربي» يرجع التعريب تلقائياً بعد تحديثات اللعبة الصغيرة"
   - version: "1.3.11"
     date: 2026-12-10
     at: 2026-12-10T16:16:00+03:00
