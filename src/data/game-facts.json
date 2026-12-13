@@ -7661,6 +7661,276 @@
    ]
   ]
  },
+ "sniper-elite": {
+  "lines": 3435,
+  "terms": [
+   [
+    "Karl Fairburne",
+    "كارل فيربيرن"
+   ],
+   [
+    "von Eisenberg",
+    "فون آيزنبرغ"
+   ],
+   [
+    "Kreidl",
+    "كرايدل"
+   ],
+   [
+    "Gunther",
+    "غونتر"
+   ],
+   [
+    "Schwaiger",
+    "شفايغر"
+   ],
+   [
+    "Mueller",
+    "مولر"
+   ],
+   [
+    "Wolff",
+    "وولف"
+   ],
+   [
+    "Berlin",
+    "برلين"
+   ],
+   [
+    "Brandenburg Gate",
+    "بوابة براندنبورغ"
+   ],
+   [
+    "Museum Island",
+    "جزيرة المتاحف"
+   ]
+  ]
+ },
+ "sniper-elite-3": {
+  "lines": 8484,
+  "terms": [
+   [
+    "Karl Fairburne",
+    "كارل فيربيرن"
+   ],
+   [
+    "Vahlen",
+    "فالن"
+   ],
+   [
+    "Wolff",
+    "وولف"
+   ],
+   [
+    "Schwaiger",
+    "شفايغر"
+   ],
+   [
+    "Mueller",
+    "مولر"
+   ],
+   [
+    "Brauer",
+    "براور"
+   ],
+   [
+    "Rommel",
+    "رومل"
+   ],
+   [
+    "Tobruk",
+    "طبرق"
+   ],
+   [
+    "Gaberoun",
+    "غابرون"
+   ],
+   [
+    "Halfaya Pass",
+    "ممر حلفايا"
+   ]
+  ]
+ },
+ "sniper-elite-4": {
+  "lines": 21057,
+  "terms": [
+   [
+    "Karl Fairburne",
+    "كارل فيربيرن"
+   ],
+   [
+    "Harry Hawker",
+    "هاري هوكر"
+   ],
+   [
+    "Weaver",
+    "ويفر"
+   ],
+   [
+    "Sofia",
+    "صوفيا"
+   ],
+   [
+    "Kessler",
+    "كيسلر"
+   ],
+   [
+    "Giancarlo",
+    "جيانكارلو"
+   ],
+   [
+    "Dorfmann",
+    "دورفمان"
+   ],
+   [
+    "Dinelli",
+    "دينيلي"
+   ],
+   [
+    "Lucio",
+    "لوتشيو"
+   ],
+   [
+    "Capo",
+    "كابو"
+   ]
+  ]
+ },
+ "sniper-elite-5": {
+  "lines": 40914,
+  "terms": [
+   [
+    "Karl Fairburne",
+    "كارل فيربورن"
+   ],
+   [
+    "Abelard Möller",
+    "أبيلارد مولر"
+   ],
+   [
+    "Moller",
+    "مولر"
+   ],
+   [
+    "Marie",
+    "ماري"
+   ],
+   [
+    "Charlie Barton",
+    "تشارلي بارتون"
+   ],
+   [
+    "Monika",
+    "مونيكا"
+   ],
+   [
+    "Jeff Sullivan",
+    "جيف سوليفان"
+   ],
+   [
+    "Harry Hawker",
+    "هاري هوكر"
+   ],
+   [
+    "Vogel",
+    "فوغل"
+   ],
+   [
+    "Mother Hen",
+    "الدجاجة الأم"
+   ]
+  ]
+ },
+ "sniper-elite-resistance": {
+  "lines": 48198,
+  "terms": [
+   [
+    "Harry Hawker",
+    "هاري هوكر"
+   ],
+   [
+    "Karl Fairburne",
+    "كارل فيربيرن"
+   ],
+   [
+    "Monika Grep",
+    "مونيكا غريب"
+   ],
+   [
+    "Marie Chevalier",
+    "ماري شوفالييه"
+   ],
+   [
+    "Carillon",
+    "كاريّون"
+   ],
+   [
+    "Charlie Barton",
+    "تشارلي بارتون"
+   ],
+   [
+    "Morris Ahmed",
+    "موريس أحمد"
+   ],
+   [
+    "Jeff Sullivan",
+    "جيف سوليفان"
+   ],
+   [
+    "Möller",
+    "مولر"
+   ],
+   [
+    "Vogel",
+    "فوغل"
+   ]
+  ]
+ },
+ "sniper-elite-v2": {
+  "lines": 3435,
+  "terms": [
+   [
+    "Karl Fairburne",
+    "كارل فيربيرن"
+   ],
+   [
+    "von Eisenberg",
+    "فون آيزنبرغ"
+   ],
+   [
+    "Kreidl",
+    "كرايدل"
+   ],
+   [
+    "Gunther",
+    "غونتر"
+   ],
+   [
+    "Schwaiger",
+    "شفايغر"
+   ],
+   [
+    "Mueller",
+    "مولر"
+   ],
+   [
+    "Wolff",
+    "وولف"
+   ],
+   [
+    "Berlin",
+    "برلين"
+   ],
+   [
+    "Brandenburg Gate",
+    "بوابة براندنبورغ"
+   ],
+   [
+    "Museum Island",
+    "جزيرة المتاحف"
+   ]
+  ]
+ },
  "star-wars-outlaws": {
   "lines": 201268
  },
