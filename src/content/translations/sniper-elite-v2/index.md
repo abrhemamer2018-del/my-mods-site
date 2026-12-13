@@ -7,6 +7,7 @@ platforms:
   - PC
 status: complete
 releaseDate: 2026-12-13
+gameRelease: 2013-01-05
 version: "1.0"
 cover: ./cover-mxlrh5pj.webp
 screenshots:
