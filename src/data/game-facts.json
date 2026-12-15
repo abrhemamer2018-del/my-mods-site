@@ -8975,6 +8975,51 @@
    ]
   ]
  },
+ "totally-accurate-battle-simulator": {
+  "lines": 3960,
+  "terms": [
+   [
+    "Unit Creator",
+    "صانع الوحدات"
+   ],
+   [
+    "Faction Creator",
+    "صانع الفصائل"
+   ],
+   [
+    "Level Creator",
+    "صانع المستويات"
+   ],
+   [
+    "Custom Content",
+    "المحتوى المخصص"
+   ],
+   [
+    "Custom Battles",
+    "المعارك المخصصة"
+   ],
+   [
+    "Wild West",
+    "الغرب المتوحش"
+   ],
+   [
+    "Fantasy Good",
+    "عالم الخير"
+   ],
+   [
+    "Fantasy Evil",
+    "عالم الشر"
+   ],
+   [
+    "Spear Thrower",
+    "رامي الرمح"
+   ],
+   [
+    "Bone Mage",
+    "ساحر العظام"
+   ]
+  ]
+ },
  "trails-in-the-sky-1st-chapter": {
   "lines": 59579,
   "terms": [
