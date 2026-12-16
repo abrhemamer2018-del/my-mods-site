@@ -19,7 +19,7 @@ video: https://www.youtube.com/watch?v=NXTlh31ZWZ4
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Grand.Theft.Auto.V.Enhanced.zip
-    size: 8.13 MB
+    size: 9.00 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
@@ -95,11 +95,11 @@ tags:
 3. شغّل الأداة واضغط **تثبيت**.
 4. شغّل اللعبة، وستفتح بالعربية مباشرة.
 
-الأداة سوف تجد مجلد اللعبة تلقائياً. وإن لم تجده، اضغط **«اختيار يدوي»** وحدد مجلد اللعبة. التعريب مجرّب على Steam. نسخ Epic و GOG قد تعمل لكنها غير مجرّبة.
+الأداة سوف تجد مجلد اللعبة تلقائياً. وإن لم تجده، اضغط **«اختيار يدوي»** وحدد مجلد اللعبة. التعريب مجرّب على نسخة Steam فقط. نسخ مشغّل Rockstar وEpic لم نجرّبها، وقد لا تعمل عليها أداة التثبيت.
 
 ## ملاحظة
 
-التعريب لنسخة **Enhanced** فقط (الملف GTA5_Enhanced.exe)، ونسخة Legacy غير مدعومة. نسخة Enhanced مجانية لكل من يملك اللعبة في Steam وEpic ومشغّل Rockstar: ثبّتها من مكتبتك.
+التعريب لنسخة **Enhanced** فقط (الملف GTA5_Enhanced.exe)، ونسخة Legacy غير مدعومة. نسخة Enhanced مجانية لكل من يملك اللعبة: ثبّتها من مكتبتك.
 
 قد تظهر رسالة "Windows protected your PC" أو تحذير، وهذا طبيعي:
 
