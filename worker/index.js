@@ -803,7 +803,8 @@ async function releaseAssets(env, repo, releaseId) {
 async function assetSize(env, url) {
   const link = url.searchParams.get('url') || '';
   // ملفات خدمة الملفات الجديدة (R2): الحجم من رأس الاستجابة
-  if (env.FILES_HOST && link.startsWith(env.FILES_HOST + '/')) {
+  // ta3reebat.net = نفس خدمة الملفات باسم خاص (2026-12-16، بدل workers.dev الذي حذف فيسبوك منشوراتنا بسببه)
+  if ([env.FILES_HOST, 'https://ta3reebat.net'].some((h) => h && link.startsWith(h + '/'))) {
     const r = await fetch(link, { method: 'HEAD' });
     if (!r.ok) throw httpError(404, 'لم يُعثر على الملف في خدمة الملفات، تأكد من الرابط');
     const bytes = Number(r.headers.get('content-length') || 0);
