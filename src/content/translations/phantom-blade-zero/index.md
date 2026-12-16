@@ -11,7 +11,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-29
 gameRelease: 2026-10-28
-version: "1.2.1"
+version: "1.2.2"
 cover: ./cover-mvt8s8u8.webp
 screenshots:
   - ./shot-mvt86i1996n.webp
@@ -23,12 +23,19 @@ video: https://www.youtube.com/watch?v=u4X5V5Uk-Cg
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_PhantomBladeZero_Installer.zip
-    size: 88.32 MB
+    size: 88.95 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.2"
+    date: 2026-12-16
+    at: 2026-12-16T19:13:00+03:00
+    notes:
+      - يشتغل على آخر تحديث للعبة 1.2.1، وترجمة كل النصوص الجديدة فيه (وضع التصوير، إعدادات الكاميرا الجديدة، الشروحات اللي تغيّرت)
+      - اسم المتكلم فوق الترجمة صار باللون الذهبي
+      - مسافة أوضح بين الكلمات في الترجمة، وتصحيح بعض أسماء المهارات والرسائل
   - version: "1.2.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
