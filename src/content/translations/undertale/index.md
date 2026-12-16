@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=1Hojv0m3TqA
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Undertale_Installer.zip
+    url: https://ta3reebat.net/Tarib_Undertale_Installer.zip
     size: 1.39 MB
 requirements: []
 team:

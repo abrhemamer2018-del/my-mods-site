@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/DvreQ2ICRAo
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Subnautica2_Installer.zip
+    url: https://ta3reebat.net/Tarib_Subnautica2_Installer.zip
     size: 2.50 MB
 requirements: []
 team:

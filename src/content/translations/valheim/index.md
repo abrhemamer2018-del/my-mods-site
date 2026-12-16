@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=S1muaDEANkg
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Valheim_Installer.zip
+    url: https://ta3reebat.net/Tarib_Valheim_Installer.zip
     size: 1.70 MB
 requirements: []
 team:

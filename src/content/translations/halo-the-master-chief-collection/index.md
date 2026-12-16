@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=88VBun17AMI
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Halo_MCC_Installer.zip
+    url: https://ta3reebat.net/Tarib_Halo_MCC_Installer.zip
     size: 36.34 MB
 requirements: []
 team:

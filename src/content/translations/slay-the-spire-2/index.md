@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/ukUezykO7ek
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_SlayTheSpire2_Installer.zip
+    url: https://ta3reebat.net/Tarib_SlayTheSpire2_Installer.zip
     size: 1.75 MB
 requirements: []
 team:

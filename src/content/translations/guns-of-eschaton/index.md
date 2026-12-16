@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=fEH-v8KoX_g
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_GunsOfEschaton_Installer.zip
+    url: https://ta3reebat.net/Tarib_GunsOfEschaton_Installer.zip
     size: 4.88 MB
 requirements: []
 team:

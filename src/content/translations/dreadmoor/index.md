@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/mVdCozKbTP8
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DREADMOOR_Installer.zip
+    url: https://ta3reebat.net/Tarib_DREADMOOR_Installer.zip
     size: 4.93 MB
 requirements: []
 team:

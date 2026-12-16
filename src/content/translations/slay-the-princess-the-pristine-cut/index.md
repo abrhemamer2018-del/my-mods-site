@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=l9S92mzFAkw
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_SlayThePrincess_Installer.zip
+    url: https://ta3reebat.net/Tarib_SlayThePrincess_Installer.zip
     size: 44.70 MB
 requirements: []
 team:

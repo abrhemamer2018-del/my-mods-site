@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=bTWTFX8qzPI
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DOS2_Installer.zip
+    url: https://ta3reebat.net/Tarib_DOS2_Installer.zip
     size: 60.34 MB
 requirements: []
 team:

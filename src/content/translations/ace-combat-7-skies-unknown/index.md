@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=6KVyY0Su4JY
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_AceCombat7_Installer.zip
+    url: https://ta3reebat.net/Tarib_AceCombat7_Installer.zip
     size: 1.34 MB
 requirements: []
 team:

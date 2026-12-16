@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=mBi9rqCZ4os
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Psychonauts2_Installer.zip
+    url: https://ta3reebat.net/Tarib_Psychonauts2_Installer.zip
     size: 6.07 MB
 requirements: []
 team:

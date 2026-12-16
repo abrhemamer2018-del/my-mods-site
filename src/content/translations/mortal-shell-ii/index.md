@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=Zd7xpEfZ_88
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_MortalShell2_Installer.zip
+    url: https://ta3reebat.net/Tarib_MortalShell2_Installer.zip
     size: 2.73 MB
 requirements: []
 team:

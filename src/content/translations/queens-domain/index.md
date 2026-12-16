@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=FdQySmFfZlU
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_QueensDomain_Installer.zip
+    url: https://ta3reebat.net/Tarib_QueensDomain_Installer.zip
     size: 1.90 MB
 requirements: []
 team:

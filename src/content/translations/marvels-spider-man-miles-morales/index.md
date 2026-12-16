@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/5pqT_0pWaVY
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_SpiderMan_MilesMorales_Installer.zip
+    url: https://ta3reebat.net/Tarib_SpiderMan_MilesMorales_Installer.zip
     size: 5.39 MB
 requirements: []
 team:

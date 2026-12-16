@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/9Xy1uXHL-sU
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Oblivion_Remastered_Installer.zip
+    url: https://ta3reebat.net/Tarib_Oblivion_Remastered_Installer.zip
     size: 4.74 MB
 requirements: []
 team:

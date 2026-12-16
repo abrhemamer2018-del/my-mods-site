@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=PFko4Kut39s
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Watch_Dogs_Installer.zip
+    url: https://ta3reebat.net/Tarib_Watch_Dogs_Installer.zip
     size: 4.07 MB
 requirements: []
 team:

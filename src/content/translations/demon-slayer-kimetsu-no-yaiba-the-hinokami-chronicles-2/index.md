@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/MLPmM7DBteo
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DemonSlayer_HC2_Installer.zip
+    url: https://ta3reebat.net/Tarib_DemonSlayer_HC2_Installer.zip
     size: 13.51 MB
 requirements: []
 team:

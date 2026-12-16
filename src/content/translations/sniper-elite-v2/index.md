@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=WGzyKHl7Geo
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Sniper_Elite_V2_Installer.zip
+    url: https://ta3reebat.net/Tarib_Sniper_Elite_V2_Installer.zip
     size: 4.23 MB
 requirements: []
 team:

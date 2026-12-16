@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=XUtc6CqQ0uU
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_HorsesOfHoofprintBay_Installer.zip
+    url: https://ta3reebat.net/Tarib_HorsesOfHoofprintBay_Installer.zip
     size: 53.80 MB
 requirements: []
 team:

@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=J3kPMRA_JYE
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_EnterTheGungeon_Installer.zip
+    url: https://ta3reebat.net/Tarib_EnterTheGungeon_Installer.zip
     size: 1.21 MB
 requirements: []
 team:

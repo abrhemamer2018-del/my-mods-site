@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=aMf2LUOImNs
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_HeroesVow_Installer.zip
+    url: https://ta3reebat.net/Tarib_HeroesVow_Installer.zip
     size: 69.29 MB
 requirements: []
 team:

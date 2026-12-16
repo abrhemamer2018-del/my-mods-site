@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/n8EvAJRuzAA
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Sleeping_Dogs_DE_Installer.zip
+    url: https://ta3reebat.net/Tarib_Sleeping_Dogs_DE_Installer.zip
     size: 2.40 MB
 requirements: []
 team:

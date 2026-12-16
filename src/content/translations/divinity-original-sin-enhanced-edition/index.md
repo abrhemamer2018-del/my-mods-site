@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=OAr5C3ujEjc
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DOS_EE_Installer.zip
+    url: https://ta3reebat.net/Tarib_DOS_EE_Installer.zip
     size: 44.01 MB
 requirements: []
 team:

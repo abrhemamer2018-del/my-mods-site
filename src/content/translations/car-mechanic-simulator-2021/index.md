@@ -18,7 +18,7 @@ screenshots:
   - ./shot-mwup8kd8v64.webp
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_CMS2021_Installer.zip
+    url: https://ta3reebat.net/Tarib_CMS2021_Installer.zip
     size: 46.16 MB
 requirements: []
 team:

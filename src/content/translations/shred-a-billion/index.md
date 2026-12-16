@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=v0AYI0CTOS0
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_SHRED_A_BILLION_Installer.zip
+    url: https://ta3reebat.net/Tarib_SHRED_A_BILLION_Installer.zip
     size: 0.76 MB
 requirements: []
 team:

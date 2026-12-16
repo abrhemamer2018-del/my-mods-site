@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=8wq9AddMIfk
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Where_Winds_Meet_Installer.zip
+    url: https://ta3reebat.net/Tarib_Where_Winds_Meet_Installer.zip
     size: 72.44 MB
 requirements: []
 team:

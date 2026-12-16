@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=rC88zya7Ozg
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Professor_Layton_New_World_of_Steam_Installer.zip
+    url: https://ta3reebat.net/Tarib_Professor_Layton_New_World_of_Steam_Installer.zip
     size: 90.72 MB
 requirements: []
 team:

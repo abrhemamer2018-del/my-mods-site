@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=FCTdm8Nb7Ps
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_BatmanArkhamCity_Installer.zip
+    url: https://ta3reebat.net/Tarib_BatmanArkhamCity_Installer.zip
     size: 6.31 MB
 requirements: []
 team:

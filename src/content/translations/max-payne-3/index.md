@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=4Uc_dbG7MR8
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Max_Payne_3_Installer.zip
+    url: https://ta3reebat.net/Tarib_Max_Payne_3_Installer.zip
     size: 2.21 MB
 requirements: []
 team:

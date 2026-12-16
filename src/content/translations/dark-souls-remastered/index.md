@@ -17,7 +17,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=KfjG9ZLGBHE
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DSR_Installer_1070.zip
+    url: https://ta3reebat.net/Tarib_DSR_Installer_1070.zip
     size: 15.37 MB
 requirements: []
 team:

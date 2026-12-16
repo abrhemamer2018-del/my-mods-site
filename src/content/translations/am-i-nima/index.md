@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=jMD7ydXH95A
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Am_I_Nima_Installer.zip
+    url: https://ta3reebat.net/Tarib_Am_I_Nima_Installer.zip
     size: 4.11 MB
 requirements: []
 team:

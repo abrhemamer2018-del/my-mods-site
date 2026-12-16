@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=lQvmuA7WrdM
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_LostBitcoin_Installer.zip
+    url: https://ta3reebat.net/Tarib_LostBitcoin_Installer.zip
     size: 52.25 MB
 requirements: []
 team:
