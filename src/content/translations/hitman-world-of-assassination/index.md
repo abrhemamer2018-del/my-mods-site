@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=WB2BSbaRmgY
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_HITMAN3_Installer.zip
+    url: https://ta3reebat.net/Tarib_HITMAN3_Installer.zip
     size: 4.09 MB
 requirements: []
 team:

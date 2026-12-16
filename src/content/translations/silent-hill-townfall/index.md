@@ -20,7 +20,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=9VjP6RyfGrQ
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Townfall_Installer.zip
+    url: https://ta3reebat.net/Tarib_Townfall_Installer.zip
     size: 11.42 MB
 requirements: []
 team:

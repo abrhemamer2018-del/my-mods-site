@@ -21,7 +21,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=aozqa_7PLhE
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_NMS_Installer.exe
+    url: https://ta3reebat.net/Tarib_NMS_Installer.exe
     size: 7.13 MB
 requirements: []
 team:

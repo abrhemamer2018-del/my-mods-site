@@ -21,7 +21,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=c5zIp12TO0Y
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_SallyFace_Installer.zip
+    url: https://ta3reebat.net/Tarib_SallyFace_Installer.zip
     size: 23.55 MB
 requirements: []
 team:

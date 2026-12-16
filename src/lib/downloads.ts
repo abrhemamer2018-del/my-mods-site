@@ -1,7 +1,8 @@
 import type { Translation } from './utils';
 
 // خدمة ملفات التعريبات (حساب Cloudflare منفصل؛ نفس FILES_HOST في wrangler.jsonc). منذ 2026-12-09 بدل GitHub Releases
-export const FILES_HOST = 'https://ta3reebat-files.ta3reebat-files.workers.dev';
+// 2026-12-16: اسم خاص ta3reebat.net (نفس الخدمة) بدل workers.dev
+export const FILES_HOST = 'https://ta3reebat.net';
 
 let counts: Promise<Map<string, number>> | undefined;
 

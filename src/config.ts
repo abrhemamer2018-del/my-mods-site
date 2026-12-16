@@ -39,7 +39,7 @@ export const LIVE = {
   label: 'تجريبي',
   sizeMB: 305,
   // ملف البرنامج في خدمة الملفات (R2، منذ 2026-12-09)
-  downloadUrl: 'https://ta3reebat-files.ta3reebat-files.workers.dev/Ta3reebat-Live-v1.2.1-beta.zip',
+  downloadUrl: 'https://ta3reebat.net/Ta3reebat-Live-v1.2.1-beta.zip',
 };
 
 export const NAV: { label: string; href: string; badge?: string }[] = [

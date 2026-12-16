@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=CPpK7N5UyB0
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_AtomicHeart_Installer.zip
+    url: https://ta3reebat.net/Tarib_AtomicHeart_Installer.zip
     size: 2.95 MB
 requirements: []
 team:

@@ -20,7 +20,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=Kx3R2CNhLWA
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Sifu_Installer.zip
+    url: https://ta3reebat.net/Tarib_Sifu_Installer.zip
     size: 6.83 MB
 requirements: []
 team:

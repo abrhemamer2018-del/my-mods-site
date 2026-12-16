@@ -23,7 +23,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=WqRVWVzhFJs
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Resident_Evil_4_2005_Installer.zip
+    url: https://ta3reebat.net/Tarib_Resident_Evil_4_2005_Installer.zip
     size: 880.90 MB
 requirements: []
 team:

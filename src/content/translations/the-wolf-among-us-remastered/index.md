@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/5pzU9qtsimM
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_The_Wolf_Among_Us_Remastered.zip
+    url: https://ta3reebat.net/Tarib_The_Wolf_Among_Us_Remastered.zip
     size: 4.37 MB
 requirements: []
 team:

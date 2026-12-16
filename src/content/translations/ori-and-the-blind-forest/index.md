@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=VrbGwU5Zx4M
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Ori_Installer.zip
+    url: https://ta3reebat.net/Tarib_Ori_Installer.zip
     size: 7.15 MB
 requirements: []
 team:

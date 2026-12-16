@@ -21,7 +21,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=DG_gy1Tecco
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Persona3Reload_v1.0.zip
+    url: https://ta3reebat.net/Tarib_Persona3Reload_v1.0.zip
     size: 15.58 MB
 requirements: []
 team:

@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=m8oQllwqw_I
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_GTA_Vice_City_Installer.zip
+    url: https://ta3reebat.net/Tarib_GTA_Vice_City_Installer.zip
     size: 0.44 MB
 requirements: []
 team:

@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=hbZI08Wxd-k
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Dishonored_Installer.zip
+    url: https://ta3reebat.net/Tarib_Dishonored_Installer.zip
     size: 12.13 MB
 requirements: []
 team:

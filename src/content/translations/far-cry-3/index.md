@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=i2c1f_RDgGg
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_FarCry3_Installer.zip
+    url: https://ta3reebat.net/Tarib_FarCry3_Installer.zip
     size: 1.01 MB
 requirements: []
 team:

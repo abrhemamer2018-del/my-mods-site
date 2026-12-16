@@ -14,7 +14,7 @@ screenshots: []
 video: https://www.youtube.com/watch?v=e6kBGscgkZA
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_LAD_Gaiden_Installer.zip
+    url: https://ta3reebat.net/Tarib_LAD_Gaiden_Installer.zip
     size: 226.85 MB
 requirements: []
 team:

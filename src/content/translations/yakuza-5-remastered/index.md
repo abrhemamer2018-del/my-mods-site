@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=kF93KfCILGY
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Yakuza5_Remastered_Installer_Full.zip
+    url: https://ta3reebat.net/Tarib_Yakuza5_Remastered_Installer_Full.zip
     size: 28.59 MB
 requirements: []
 team:

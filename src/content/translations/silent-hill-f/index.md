@@ -20,7 +20,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=z1e1gmnNoj8
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_SilentHillF_Installer.zip
+    url: https://ta3reebat.net/Tarib_SilentHillF_Installer.zip
     size: 767 KB
 requirements: []
 team:

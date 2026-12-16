@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=s3ws82dj_fA
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DREDGE_Installer.zip
+    url: https://ta3reebat.net/Tarib_DREDGE_Installer.zip
     size: 1.17 MB
 requirements: []
 team:

@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=3mnxjDNe5cI
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Styx_Installer.zip
+    url: https://ta3reebat.net/Tarib_Styx_Installer.zip
     size: 3.18 MB
 requirements: []
 team:

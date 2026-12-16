@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=SUyPij_S8Qo&t=3s
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Barotrauma_Installer.zip
+    url: https://ta3reebat.net/Tarib_Barotrauma_Installer.zip
     size: 1.70 MB
 requirements: []
 team:

@@ -14,7 +14,7 @@ screenshots: []
 video: https://www.youtube.com/watch?v=eAIae9XCETY
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Yakuza3_Remastered_Installer.zip
+    url: https://ta3reebat.net/Tarib_Yakuza3_Remastered_Installer.zip
     size: 6.89 MB
 requirements: []
 team:

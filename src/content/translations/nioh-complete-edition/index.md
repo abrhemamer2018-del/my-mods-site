@@ -21,7 +21,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=i4Nb0plrUZU
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Nioh_Installer.zip
+    url: https://ta3reebat.net/Tarib_Nioh_Installer.zip
     size: 17.58 MB
 requirements: []
 team:

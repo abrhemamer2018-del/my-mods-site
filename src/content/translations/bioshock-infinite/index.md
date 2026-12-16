@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=T9CcbwO9LFk
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_BioShockInfinite_Installer.zip
+    url: https://ta3reebat.net/Tarib_BioShockInfinite_Installer.zip
     size: 7.1 MB
 requirements: []
 team:

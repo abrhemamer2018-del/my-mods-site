@@ -17,7 +17,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=Nzv70fFdOQ0
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_BioShock_Remastered_Installer.zip
+    url: https://ta3reebat.net/Tarib_BioShock_Remastered_Installer.zip
     size: 1.8 MB
 requirements: []
 team:

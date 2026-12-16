@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=UJvs80cr2RA
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_ValorMortis_Installer.zip
+    url: https://ta3reebat.net/Tarib_ValorMortis_Installer.zip
     size: 3.98 MB
 requirements: []
 team:

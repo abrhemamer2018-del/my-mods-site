@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/FX4ZIGOveUU
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Fields_of_Mistria_Installer.zip
+    url: https://ta3reebat.net/Tarib_Fields_of_Mistria_Installer.zip
     size: 2.64 MB
 requirements: []
 team:

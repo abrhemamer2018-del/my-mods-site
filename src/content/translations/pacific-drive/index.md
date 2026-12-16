@@ -17,7 +17,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=1KOb5AIeTLc
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_PacificDrive_Installer.zip
+    url: https://ta3reebat.net/Tarib_PacificDrive_Installer.zip
     size: 4.19 MB
 requirements: []
 team:

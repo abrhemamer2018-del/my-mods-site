@@ -20,7 +20,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=GkEwheG7eI0
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Subnautica_Installer.zip
+    url: https://ta3reebat.net/Tarib_Subnautica_Installer.zip
     size: 14.75 MB
 requirements: []
 team:

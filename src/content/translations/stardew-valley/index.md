@@ -23,7 +23,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=8A7A1X1TVNc
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_StardewValley_Installer.zip
+    url: https://ta3reebat.net/Tarib_StardewValley_Installer.zip
     size: 14.7 MB
 requirements: []
 team:

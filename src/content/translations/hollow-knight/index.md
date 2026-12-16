@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=UAO2urG23S4
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_HollowKnight_Installer.zip
+    url: https://ta3reebat.net/Tarib_HollowKnight_Installer.zip
     size: 4.37 MB
 requirements: []
 team:

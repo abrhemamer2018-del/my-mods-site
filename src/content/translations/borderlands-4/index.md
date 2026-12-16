@@ -20,7 +20,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=NtSRtcXcCnk
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_BL4_Installer.zip
+    url: https://ta3reebat.net/Tarib_BL4_Installer.zip
     size: 14.38 MB
 requirements: []
 team:

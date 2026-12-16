@@ -17,7 +17,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=z5b-l29mzew
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_ConanExiles_Installer.zip
+    url: https://ta3reebat.net/Tarib_ConanExiles_Installer.zip
     size: 5.97 MB
 requirements: []
 team:

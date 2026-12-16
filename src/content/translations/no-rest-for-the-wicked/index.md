@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=e-iK7d2-C5A
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_NoRestForTheWicked_Installer.zip
+    url: https://ta3reebat.net/Tarib_NoRestForTheWicked_Installer.zip
     size: 69.55 MB
 requirements: []
 team:

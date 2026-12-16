@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=aaQ1NvM6opo
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DXHRDC_Installer.zip
+    url: https://ta3reebat.net/Tarib_DXHRDC_Installer.zip
     size: 2.50 MB
 requirements: []
 team:

@@ -23,7 +23,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=MaoWzKlHG-M
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_MafiaDE_Installer.zip
+    url: https://ta3reebat.net/Tarib_MafiaDE_Installer.zip
     size: 7.31 MB
 requirements: []
 team:

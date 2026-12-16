@@ -21,7 +21,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=JCjK1mVQQ_8
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Enshrouded_Installer.zip
+    url: https://ta3reebat.net/Tarib_Enshrouded_Installer.zip
     size: 8.10 MB
 requirements: []
 team:

@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=HlfuN4yj3yg
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_StarWarsOutlaws_V2.zip
+    url: https://ta3reebat.net/Tarib_StarWarsOutlaws_V2.zip
     size: 7.35 MB
 requirements: []
 team:

@@ -20,7 +20,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=sZekdr76hAY
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Judgment_Installer.zip
+    url: https://ta3reebat.net/Tarib_Judgment_Installer.zip
     size: 9.01 MB
 requirements: []
 team:

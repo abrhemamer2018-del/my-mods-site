@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=o-_rvGiLNUA
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_TheLongDark_Installer.zip
+    url: https://ta3reebat.net/Tarib_TheLongDark_Installer.zip
     size: 179.84 MB
 requirements: []
 team:

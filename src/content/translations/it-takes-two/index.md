@@ -21,7 +21,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=2AysHTv7X8k
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_ItTakesTwo_Installer.zip
+    url: https://ta3reebat.net/Tarib_ItTakesTwo_Installer.zip
     size: 831 KB
 requirements: []
 team:

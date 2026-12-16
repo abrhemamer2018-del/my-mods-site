@@ -14,7 +14,7 @@ screenshots: []
 video: https://www.youtube.com/watch?v=3TehYZlq5S4
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_House_Flipper_2_Installer.zip
+    url: https://ta3reebat.net/Tarib_House_Flipper_2_Installer.zip
     size: 3.43 MB
 requirements: []
 team:

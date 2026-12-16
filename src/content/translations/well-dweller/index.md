@@ -19,7 +19,7 @@ screenshots:
 video: https://youtu.be/JCJeul6qwGQ
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_WellDweller_Installer.zip
+    url: https://ta3reebat.net/Tarib_WellDweller_Installer.zip
     size: 1.26 MB
 requirements: []
 team:

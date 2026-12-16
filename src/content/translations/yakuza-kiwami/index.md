@@ -14,7 +14,7 @@ screenshots: []
 video: https://www.youtube.com/watch?v=oz1E9OJjxb8
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Yakuza_Kiwami_Installer.zip
+    url: https://ta3reebat.net/Tarib_Yakuza_Kiwami_Installer.zip
     size: 7.37 MB
 requirements: []
 team:

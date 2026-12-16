@@ -22,7 +22,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=aMfpQRoWGbE
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Yakuza_0_Installer.zip
+    url: https://ta3reebat.net/Tarib_Yakuza_0_Installer.zip
     size: 72.83 MB
 requirements: []
 team:

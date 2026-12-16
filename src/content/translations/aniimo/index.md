@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=DVwnaiiGSeM
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Aniimo_Installer.zip
+    url: https://ta3reebat.net/Tarib_Aniimo_Installer.zip
     size: 5.39 MB
 requirements: []
 team:

@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=HrdweuF8_Go
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_MGSV_TPP_Installer.zip
+    url: https://ta3reebat.net/Tarib_MGSV_TPP_Installer.zip
     size: 1.76 MB
 requirements: []
 team:

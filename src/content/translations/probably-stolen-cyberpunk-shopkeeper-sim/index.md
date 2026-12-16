@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=eL828dBUM-4
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Probably_Stolen_Installer.zip
+    url: https://ta3reebat.net/Tarib_Probably_Stolen_Installer.zip
     size: 1.43 MB
 requirements: []
 team:

@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=BaZA5-CtlXY
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/7.Days.to.Die.zip
+    url: https://ta3reebat.net/7.Days.to.Die.zip
     size: 825 KB
 requirements: []
 team:

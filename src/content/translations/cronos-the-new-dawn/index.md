@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=81QCcARZ4DI
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Cronos_Installer.zip
+    url: https://ta3reebat.net/Tarib_Cronos_Installer.zip
     size: 2.30 MB
 requirements: []
 team:

@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=hhk4HAxLhq8
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_ManorLords_Installer.zip
+    url: https://ta3reebat.net/Tarib_ManorLords_Installer.zip
     size: 5.04 MB
 requirements: []
 team:

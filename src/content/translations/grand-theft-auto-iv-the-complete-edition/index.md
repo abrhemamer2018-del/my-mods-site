@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=ZQzIZkxsWYw
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_GTA4_Arabic_Installer.zip
+    url: https://ta3reebat.net/Tarib_GTA4_Arabic_Installer.zip
     size: 2.92 MB
 requirements: []
 team:

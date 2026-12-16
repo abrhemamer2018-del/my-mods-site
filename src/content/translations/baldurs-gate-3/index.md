@@ -20,7 +20,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=1T22wNvoNiU
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_BG3_Installer.zip
+    url: https://ta3reebat.net/Tarib_BG3_Installer.zip
     size: 34.77 MB
 requirements: []
 team:

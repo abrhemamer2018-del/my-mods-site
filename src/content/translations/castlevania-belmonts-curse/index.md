@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=yMqfvXfnTYk
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Castlevania_Belmonts_Curse_Installer.zip
+    url: https://ta3reebat.net/Tarib_Castlevania_Belmonts_Curse_Installer.zip
     size: 1.25 MB
 requirements: []
 team:

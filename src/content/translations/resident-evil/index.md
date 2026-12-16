@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=j_6Tr67e0Bo
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Resident_Evil_HD_Remaster_Installer.zip
+    url: https://ta3reebat.net/Tarib_Resident_Evil_HD_Remaster_Installer.zip
     size: 23.68 MB
 requirements: []
 team:

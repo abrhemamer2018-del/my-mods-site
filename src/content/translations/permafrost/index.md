@@ -20,7 +20,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=WoY5mEkBp0I
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_Permafrost_Arabic.zip
+    url: https://ta3reebat.net/Tarib_Permafrost_Arabic.zip
     size: 12.53 MB
 requirements: []
 team:

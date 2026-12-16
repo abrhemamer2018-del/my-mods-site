@@ -19,7 +19,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=fvXKRzTf_V4
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_GreenHell_Installer.zip
+    url: https://ta3reebat.net/Tarib_GreenHell_Installer.zip
     size: 0.82 MB
 requirements: []
 team:

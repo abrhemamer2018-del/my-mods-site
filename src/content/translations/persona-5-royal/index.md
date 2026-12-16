@@ -22,7 +22,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=SKpSpvFCZRw
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_P5R_Installer.zip
+    url: https://ta3reebat.net/Tarib_P5R_Installer.zip
     size: 50.76 MB
 requirements: []
 team:

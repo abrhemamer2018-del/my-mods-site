@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=LE3SZ52OD3c
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DOTO_Installer.zip
+    url: https://ta3reebat.net/Tarib_DOTO_Installer.zip
     size: 15.12 MB
 requirements: []
 team:

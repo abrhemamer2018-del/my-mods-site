@@ -25,7 +25,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=cWBwFhUv1-8
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_DS3_Installer.zip
+    url: https://ta3reebat.net/Tarib_DS3_Installer.zip
     size: 23.67 MB
 requirements: []
 team:

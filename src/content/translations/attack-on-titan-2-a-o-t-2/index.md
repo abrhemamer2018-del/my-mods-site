@@ -18,7 +18,7 @@ screenshots:
 video: https://www.youtube.com/watch?v=Yqe6wochMQs
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat-files.ta3reebat-files.workers.dev/Tarib_AOT2_Installer.zip
+    url: https://ta3reebat.net/Tarib_AOT2_Installer.zip
     size: 2.72 MB
 requirements: []
 team:
