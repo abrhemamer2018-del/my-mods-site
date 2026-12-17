@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-17
 gameRelease: 2026-10-15
-version: "1.0"
+version: PC
 cover: ./cover-mxrz3moq.webp
 screenshots:
   - ./shot-mxrzdju6hwd.webp
