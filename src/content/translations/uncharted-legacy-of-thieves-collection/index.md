@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-11
 gameRelease: 2022-10-19
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mwc7sbr1.webp
 screenshots:
   - ./shot-mwc7ttzfsuc.webp
@@ -20,12 +20,19 @@ video: https://www.youtube.com/watch?v=hhr3UFtJpsQ
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Uncharted_LoTC_Installer.zip
-    size: 8.24 MB
+    size: 8.47 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-17
+    at: 2026-12-17T07:35:00+03:00
+    notes:
+      - "إصلاح تأخر الترجمة عن الكلام في الحوارات السريعة: صار كل سطر عربي يبقى على الشاشة نفس مدة السطر الإنجليزي (أنشارتد 4 والإرث المفقود)"
+      - "ترجمة 14 جملة كانت تظهر بالإنجليزي لمن يختار الإنجليزية البريطانية"
+      - "تصحيح بعض الجمل وتقسيم أوضح لشروحات القوائم"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00
