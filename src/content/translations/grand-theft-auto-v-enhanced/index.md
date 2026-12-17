@@ -12,19 +12,25 @@ platforms:
 status: complete
 releaseDate: 2026-10-06
 gameRelease: 2025-03-04
-version: "1.6.2"
+version: "1.6.3"
 cover: ./cover-mv6c2hvs.webp
 screenshots: []
 video: https://www.youtube.com/watch?v=NXTlh31ZWZ4
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Grand.Theft.Auto.V.Enhanced.zip
-    size: 9.00 MB
+    size: 8.44 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.6.3"
+    date: 2026-12-17
+    at: 2026-12-17T23:00:00+03:00
+    notes:
+      - "أداة التثبيت صارت تتعامل بنفسها مع ملف تالف أو من أداة أخرى في مجلد mods (تضعه جانباً وتعيده عند إزالة التعريب)"
+      - "إذا كان ملف من ملفات اللعبة نفسها تالفاً تظهر رسالة بالعربي فيها خطوات التحقق من الملفات في Rockstar وSteam وEpic (نفس محتوى التعريب)"
   - version: "1.6.2"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00
