@@ -20,7 +20,7 @@ video: https://www.youtube.com/watch?v=HedLjjlSy3Y
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Witcher2_Installer.zip
-    size: 11.03 MB
+    size: 11.79 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
