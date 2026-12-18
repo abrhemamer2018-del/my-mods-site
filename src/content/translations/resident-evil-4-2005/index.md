@@ -13,7 +13,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-20
 gameRelease: 2014-02-27
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mvgjd9ww.webp
 screenshots:
   - ./shot-mvgjedw36j5.webp
@@ -24,12 +24,19 @@ video: https://www.youtube.com/watch?v=WqRVWVzhFJs
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Resident_Evil_4_2005_Installer.zip
-    size: 880.90 MB
+    size: 894.32 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-18
+    at: 2026-12-18T12:00:00+03:00
+    notes:
+      - "إصلاح المكالمات وبعض الحوارات التي كانت تظهر بحروف مفككة: صارت مترجمة كاملة"
+      - "إصلاح السطر المقصوص عند حافة الشاشة في صفحات الملفات، والأسطر صارت تبدأ من اليمين"
+      - "علامة العملة PTAS تظهر صحيحة عند أخذ المال"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00
