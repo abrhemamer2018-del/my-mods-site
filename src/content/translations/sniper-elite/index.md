@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-13
 gameRelease: 2009-07-16
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-mxlra9ol.webp
 screenshots:
   - ./shot-mxlrlj71rnu.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=UL64Vf0S6yg
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Sniper_Elite_Installer.zip
-    size: 1.01 MB
+    size: 1.04 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0"
     date: 2026-12-13
     notes:

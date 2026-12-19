@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-06
 gameRelease: 2026-11-03
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mw50li8h.webp
 screenshots:
   - ./shot-mw50o9j255g.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=le8aaHxQYdI
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_PotatoPlease_Installer.zip
-    size: 552 KB
+    size: 1.13 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

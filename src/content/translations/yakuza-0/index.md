@@ -12,7 +12,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-22
 gameRelease: 2025-12-08
-version: "1.7.1"
+version: "1.7.2"
 cover: ./cover-mvjl6k30.webp
 screenshots:
   - ./shot-mvjl7g1svhn.webp
@@ -23,12 +23,17 @@ video: https://www.youtube.com/watch?v=aMfpQRoWGbE
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Yakuza_0_Installer.zip
-    size: 72.83 MB
+    size: 73.41 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.7.2"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.7.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

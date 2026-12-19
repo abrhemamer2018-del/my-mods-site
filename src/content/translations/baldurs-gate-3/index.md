@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-02
 addedAt: 2026-10-02T21:15:26+03:00
 gameRelease: 2023-08-03
-version: "2.3.1"
+version: "2.3.2"
 cover: ./cover-mv4kxul3.webp
 screenshots:
   - ./shot-muvkec8tptm.webp
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=1T22wNvoNiU
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_BG3_Installer.zip
-    size: 34.77 MB
+    size: 33.93 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "2.3.2"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "2.3.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

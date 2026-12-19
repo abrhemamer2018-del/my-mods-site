@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-10
 addedAt: 2026-10-11T01:55:22+03:00
 gameRelease: 2026-10-08
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mv30e4e4.webp
 screenshots:
   - ./shot-mv2zmmjbilw.webp
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=noSKx69ZFYI
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Hellraiser_Installer.zip
-    size: 1.46 MB
+    size: 2.30 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

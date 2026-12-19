@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-31
 gameRelease: 2011-05-16
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mvwvp1r0.webp
 screenshots:
   - ./shot-mvww5wzs2kc.webp
@@ -19,12 +19,17 @@ video: https://youtu.be/0It3Jw_BI9E
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Terraria_Installer.zip
-    size: 2.72 MB
+    size: 3.42 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

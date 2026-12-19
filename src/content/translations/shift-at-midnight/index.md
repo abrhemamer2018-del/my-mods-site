@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-02
 gameRelease: 2026-07-22
-version: "1.0.3"
+version: "1.0.4"
 cover: ./cover-mvzg3uth.webp
 screenshots:
   - ./shot-mvzg51y4kch.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=JAqvK1peFrA
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_ShiftAtMidnight_Installer.zip
-    size: 990 KB
+    size: 1.58 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.4"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.3"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

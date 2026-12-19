@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-22
 gameRelease: 2021-12-03
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mvjkiyzv.webp
 screenshots:
   - ./shot-mvjkjjdlyi1.webp
@@ -17,12 +17,17 @@ video: https://www.youtube.com/watch?v=mwZ_hVuPJk0
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Icarus_Installer.zip
-    size: 3.38 MB
+    size: 3.39 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-19
     at: 2026-12-19T03:30:00+03:00

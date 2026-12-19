@@ -8,19 +8,24 @@ platforms:
 status: complete
 releaseDate: 2026-10-17
 gameRelease: 2025-12-11
-version: "1.4.1"
+version: "1.4.2"
 cover: ./cover-mvchbsql.webp
 screenshots: []
 video: https://www.youtube.com/watch?v=oz1E9OJjxb8
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Yakuza_Kiwami_Installer.zip
-    size: 7.37 MB
+    size: 7.83 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.4.2"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.4.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

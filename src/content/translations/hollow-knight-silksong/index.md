@@ -12,7 +12,7 @@ status: complete
 releaseDate: 2026-10-13
 addedAt: 2026-10-13T00:21:50+03:00
 gameRelease: 2025-09-04
-version: "1.2"
+version: "1.2.1"
 cover: ./cover-mv5r7sr8.webp
 screenshots:
   - ./shot-mv5rb5yibes.webp
@@ -23,12 +23,17 @@ video: https://www.youtube.com/watch?v=6XGeJwsUP9c
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Silksong_Installer.zip
-    size: 11.11 MB
+    size: 11.14 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.1"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.2"
     date: 2026-12-11
     at: 2026-12-11T23:30:00+03:00

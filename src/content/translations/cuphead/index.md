@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-11
 addedAt: 2026-10-11T21:03:46+03:00
 gameRelease: 2017-09-29
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mv44qbdw.webp
 screenshots:
   - ./shot-mv44s3f8auc.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=NN-9SQXoi50
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Cuphead_Installer.zip
-    size: 17.06 MB
+    size: 17.99 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

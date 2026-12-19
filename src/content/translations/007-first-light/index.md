@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-05
 addedAt: 2026-10-05T21:24:42+03:00
 gameRelease: 2026-05-26
-version: "1.3.1"
+version: "1.3.2"
 cover: ./cover-muvkth4u.webp
 banner: ./banner-muvktd96.webp
 screenshots:
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=gDvbGANDH4E
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_007FirstLight_Installer.zip
-    size: 51.47 MB
+    size: 52.07 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.3.2"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.3.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

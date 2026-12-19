@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-18
 gameRelease: 2026-01-12
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mwmi5vij.webp
 screenshots:
   - ./shot-mwmi7i8fhqk.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=eUptSUuCPb4
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Quarantine_Zone_Installer.zip
-    size: 4.75 MB
+    size: 5.23 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-19
+    at: 2026-12-19T09:21:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

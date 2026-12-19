@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-16
 gameRelease: 2022-06-17
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mvb240mh.webp
 screenshots:
   - ./shot-mvb24np26xf.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=gx9k7J63660
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_FF7R_Installer.zip
-    size: 14.79 MB
+    size: 15.68 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

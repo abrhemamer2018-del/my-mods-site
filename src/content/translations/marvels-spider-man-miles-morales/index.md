@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-12
 gameRelease: 2022-11-18
-version: "1.1.1"
+version: "1.1.2"
 cover: ./cover-mwe0d4h2.webp
 screenshots:
   - ./shot-mwe0dcil0z6.webp
@@ -20,12 +20,17 @@ video: https://youtu.be/5pqT_0pWaVY
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_SpiderMan_MilesMorales_Installer.zip
-    size: 5.39 MB
+    size: 5.91 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.2"
+    date: 2026-12-19
+    at: 2026-12-19T09:20:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
