@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-03
 gameRelease: 2023-11-02
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mx7vii8c.webp
 screenshots:
   - ./shot-mx7vjpz5fv2.webp
@@ -26,6 +26,11 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-19
+    at: 2026-12-19T05:22:00+03:00
+    notes:
+      - "إصلاح رسالة الخطأ «Remove dirs path too short» التي كانت تظهر عند التثبيت إذا كانت اللعبة مثبتة مباشرة على القرص (مثل نسخ Epic في D:\\MyTimeAtSandrock)"
   - version: "1.0.2"
     date: 2026-12-18
     at: 2026-12-18T21:30:00+03:00
