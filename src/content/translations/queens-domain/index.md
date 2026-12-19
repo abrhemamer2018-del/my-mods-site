@@ -16,10 +16,12 @@ screenshots:
   - ./shot-mw3meyqacsz.webp
   - ./shot-mw3mf678s6k.webp
 video: https://www.youtube.com/watch?v=FdQySmFfZlU
-downloads:
-  - label: تحميل مباشر
-    url: https://ta3reebat.net/Tarib_QueensDomain_Installer.zip
-    size: 1.90 MB
+# موقوف مؤقتاً 2026-12-19 (تحذير Defender على الأداة القديمة) — للإرجاع: احذف السطر downloads: [] وأزل # من الأسطر التالية
+# downloads:
+#   - label: تحميل مباشر
+#     url: https://ta3reebat.net/Tarib_QueensDomain_Installer.zip
+#     size: 1.90 MB
+downloads: []
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI

@@ -17,10 +17,12 @@ screenshots:
   - ./shot-mxrzf9z56zv.webp
   - ./shot-mxrzfkcmozs.webp
 video: https://www.youtube.com/watch?v=rz1B4B2yBZY
-downloads:
-  - label: تحميل مباشر
-    url: https://ta3reebat.net/Tarib_GTA6_Installer.zip
-    size: 16.66 MB
+# موقوف مؤقتاً 2026-12-19 (تحذير Defender على الأداة القديمة) — للإرجاع: احذف السطر downloads: [] وأزل # من الأسطر التالية
+# downloads:
+#   - label: تحميل مباشر
+#     url: https://ta3reebat.net/Tarib_GTA6_Installer.zip
+#     size: 16.66 MB
+downloads: []
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI

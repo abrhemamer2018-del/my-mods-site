@@ -17,10 +17,12 @@ screenshots:
   - ./shot-mxlsr9eor3f.webp
   - ./shot-mxlsrcxce2c.webp
 video: https://www.youtube.com/watch?v=b_C89U6doSc
-downloads:
-  - label: تحميل مباشر
-    url: https://ta3reebat.net/Tarib_Sniper_Elite_Resistance_Installer.zip
-    size: 4.99 MB
+# موقوف مؤقتاً 2026-12-19 (تحذير Defender على الأداة القديمة) — للإرجاع: احذف السطر downloads: [] وأزل # من الأسطر التالية
+# downloads:
+#   - label: تحميل مباشر
+#     url: https://ta3reebat.net/Tarib_Sniper_Elite_Resistance_Installer.zip
+#     size: 4.99 MB
+downloads: []
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI

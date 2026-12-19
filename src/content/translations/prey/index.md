@@ -16,10 +16,12 @@ screenshots:
   - ./shot-mvhqvd108e7.webp
   - ./shot-mvhqvkod8e0.webp
 video: https://www.youtube.com/watch?v=1hKTZGflqrc
-downloads:
-  - label: تحميل مباشر
-    url: https://ta3reebat.net/Tarib_Prey_Installer.zip
-    size: 1.19 MB
+# موقوف مؤقتاً 2026-12-19 (تحذير Defender على الأداة القديمة) — للإرجاع: احذف السطر downloads: [] وأزل # من الأسطر التالية
+# downloads:
+#   - label: تحميل مباشر
+#     url: https://ta3reebat.net/Tarib_Prey_Installer.zip
+#     size: 1.19 MB
+downloads: []
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI

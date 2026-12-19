@@ -17,10 +17,12 @@ screenshots:
   - ./shot-mxlsji4hrsm.webp
   - ./shot-mxlsjkenxce.webp
 video: https://www.youtube.com/watch?v=kcQX1djYtQw
-downloads:
-  - label: تحميل مباشر
-    url: https://ta3reebat.net/Tarib_Sniper_Elite_5_Installer.zip
-    size: 4.74 MB
+# موقوف مؤقتاً 2026-12-19 (تحذير Defender على الأداة القديمة) — للإرجاع: احذف السطر downloads: [] وأزل # من الأسطر التالية
+# downloads:
+#   - label: تحميل مباشر
+#     url: https://ta3reebat.net/Tarib_Sniper_Elite_5_Installer.zip
+#     size: 4.74 MB
+downloads: []
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
