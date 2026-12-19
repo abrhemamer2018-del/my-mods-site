@@ -12,7 +12,7 @@ status: complete
 releaseDate: 2026-10-09
 addedAt: 2026-10-09T21:32:24+03:00
 gameRelease: 2020-06-18
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mv1as9gu.webp
 screenshots:
   - ./shot-mv1avzj52oe.webp
@@ -22,12 +22,17 @@ video: https://www.youtube.com/watch?v=yGZGSdgJVPM
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_AWayOut_Installer.zip
-    size: 1.75 MB
+    size: 2.63 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-19
+    at: 2026-12-19T03:30:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
