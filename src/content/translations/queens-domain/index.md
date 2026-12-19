@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-05
 gameRelease: 2026-10-30
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mw3mcxjn.webp
 screenshots:
   - ./shot-mw3mdx89olj.webp
@@ -16,17 +16,20 @@ screenshots:
   - ./shot-mw3meyqacsz.webp
   - ./shot-mw3mf678s6k.webp
 video: https://www.youtube.com/watch?v=FdQySmFfZlU
-# موقوف مؤقتاً 2026-12-19 (تحذير Defender على الأداة القديمة) — للإرجاع: احذف السطر downloads: [] وأزل # من الأسطر التالية
-# downloads:
-#   - label: تحميل مباشر
-#     url: https://ta3reebat.net/Tarib_QueensDomain_Installer.zip
-#     size: 1.90 MB
-downloads: []
+downloads:
+  - label: تحميل مباشر
+    url: https://ta3reebat.net/Tarib_QueensDomain_Installer.zip
+    size: 2.58 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-19
+    at: 2026-12-19T09:53:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00

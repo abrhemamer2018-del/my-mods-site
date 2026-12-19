@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-13
 gameRelease: 2022-05-25
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-mxlsd62p.webp
 screenshots:
   - ./shot-mxlsdzetuf6.webp
@@ -17,17 +17,20 @@ screenshots:
   - ./shot-mxlsji4hrsm.webp
   - ./shot-mxlsjkenxce.webp
 video: https://www.youtube.com/watch?v=kcQX1djYtQw
-# موقوف مؤقتاً 2026-12-19 (تحذير Defender على الأداة القديمة) — للإرجاع: احذف السطر downloads: [] وأزل # من الأسطر التالية
-# downloads:
-#   - label: تحميل مباشر
-#     url: https://ta3reebat.net/Tarib_Sniper_Elite_5_Installer.zip
-#     size: 4.74 MB
-downloads: []
+downloads:
+  - label: تحميل مباشر
+    url: https://ta3reebat.net/Tarib_Sniper_Elite_5_Installer.zip
+    size: 4.77 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-12-19
+    at: 2026-12-19T09:53:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0"
     date: 2026-12-13
     notes:

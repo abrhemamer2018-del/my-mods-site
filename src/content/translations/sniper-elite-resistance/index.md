@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-13
 gameRelease: 2025-01-30
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-mxlskmrr.webp
 screenshots:
   - ./shot-mxlsqv15ver.webp
@@ -17,17 +17,20 @@ screenshots:
   - ./shot-mxlsr9eor3f.webp
   - ./shot-mxlsrcxce2c.webp
 video: https://www.youtube.com/watch?v=b_C89U6doSc
-# موقوف مؤقتاً 2026-12-19 (تحذير Defender على الأداة القديمة) — للإرجاع: احذف السطر downloads: [] وأزل # من الأسطر التالية
-# downloads:
-#   - label: تحميل مباشر
-#     url: https://ta3reebat.net/Tarib_Sniper_Elite_Resistance_Installer.zip
-#     size: 4.99 MB
-downloads: []
+downloads:
+  - label: تحميل مباشر
+    url: https://ta3reebat.net/Tarib_Sniper_Elite_Resistance_Installer.zip
+    size: 5.01 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-12-19
+    at: 2026-12-19T09:53:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0"
     date: 2026-12-13
     notes:

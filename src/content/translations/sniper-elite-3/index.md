@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-13
 gameRelease: 2014-06-27
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-mxls52zn.webp
 screenshots:
   - ./shot-mxls6j7u2df.webp
@@ -17,17 +17,21 @@ screenshots:
   - ./shot-mxls7ionrlr.webp
   - ./shot-mxls7qsczmd.webp
 video: https://www.youtube.com/watch?v=nsHcLZGQ81s
-# موقوف مؤقتاً 2026-12-19 (تحذير Defender على الأداة القديمة) — للإرجاع: احذف السطر downloads: [] وأزل # من الأسطر التالية
-# downloads:
-#   - label: تحميل مباشر
-#     url: https://ta3reebat.net/Tarib_Sniper_Elite_3_STRESS_Installer.zip
-#     size: 1.23 MB
-downloads: []
+downloads:
+  - label: تحميل مباشر
+    url: https://ta3reebat.net/Tarib_Sniper_Elite_3_Installer.zip
+    size: 1.26 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-12-19
+    at: 2026-12-19T09:53:00+03:00
+    notes:
+      - "تصحيح ملف التحميل إلى النسخة النهائية من التعريب"
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية"
   - version: "1.0"
     date: 2026-12-13
     notes:
