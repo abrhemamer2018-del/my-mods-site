@@ -1,0 +1,121 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config';
+---
+
+<BaseLayout
+  title="سياسة الخصوصية"
+  description="موقع تعريبات لا يطلب حساباً ولا تسجيل دخول ولا بيانات دفع. هنا ما نجمعه بالضبط ولماذا."
+>
+  <div class="container section wrap">
+    <h1>سياسة الخصوصية</h1>
+
+    <div class="panel">
+      <h2>باختصار</h2>
+      <ul>
+        <li>الموقع <strong>لا يطلب حساباً ولا تسجيل دخول</strong>، ولا كلمات مرور ولا بيانات دفع.</li>
+        <li>لا نبيع أي بيانات ولا نشاركها مع المعلنين، ولا توجد إعلانات في الموقع.</li>
+        <li>تصفّح الموقع وتحميل التعريبات لا يحتاج أن تكتب أي معلومة عنك.</li>
+      </ul>
+    </div>
+
+    <div class="panel">
+      <h2>ما الذي نجمعه</h2>
+      <ul>
+        <li>
+          <strong>نموذج «الإبلاغ عن مشكلة»</strong> في صفحة التعريب: نص البلاغ الذي تكتبه، ونوع المشكلة والمتجر، واسمك في
+          ديسكورد <strong>إن اخترت كتابته</strong> (اختياري). نستخدمها فقط لإصلاح المشكلة والرد عليك.
+        </li>
+        <li>
+          <strong>منع الإزعاج:</strong> لتحديد عدد البلاغات اليومية نستخدم عنوان الإنترنت (IP) بصيغة مشفّرة غير قابلة
+          للاسترجاع، تُحذف تلقائياً خلال يوم. لا نحفظ العنوان نفسه.
+        </li>
+        <li>
+          <strong>عدّاد التحميلات:</strong> نحسب عدد مرات تحميل كل تعريب كرقم فقط، بلا أي معلومة عن الشخص الذي حمّل.
+        </li>
+        <li>
+          <strong>الاستضافة:</strong> الموقع وملفاته مستضافة على Cloudflare، وهي تعالج بيانات الاتصال التقنية (مثل عنوان
+          الإنترنت) لتوصيل الصفحات وحماية الموقع، وفق سياستها.
+        </li>
+      </ul>
+    </div>
+
+    <div class="panel">
+      <h2>أدوات التثبيت</h2>
+      <p>
+        أدوات تثبيت التعريب تعمل على جهازك فقط: تنسخ ملفات الترجمة إلى مجلد اللعبة وتحتفظ بنسخة احتياطية من الملفات
+        الأصلية. <strong>لا تجمع أي بيانات ولا ترسل شيئاً عنك.</strong>
+      </p>
+    </div>
+
+    <div class="panel request">
+      <h2>التواصل وطلب الحذف</h2>
+      <p>لأي سؤال عن الخصوصية، أو لطلب حذف بلاغ أرسلته، راسلنا:</p>
+      <p class="email">
+        <a href={`mailto:${SITE.copyrightEmail}`} dir="ltr">{SITE.copyrightEmail}</a>
+      </p>
+    </div>
+
+    <div class="panel en" dir="ltr" lang="en">
+      <h2>Privacy Statement</h2>
+      <p>
+        {SITE.name} (ta3reebat.com) is a free, non-commercial website that publishes Arabic fan translations for PC games.
+      </p>
+      <ul>
+        <li>No accounts, no sign-in, no passwords and no payment data. No ads. We do not sell or share data.</li>
+        <li>
+          The bug-report form on a translation page sends the text you write, the problem type and store, and an
+          <strong>optional</strong> Discord username. It is used only to fix the problem and to answer you.
+        </li>
+        <li>
+          To limit spam we use a one-way hash of the IP address that expires within a day. The address itself is not
+          stored.
+        </li>
+        <li>Download counters are plain numbers with no information about the person downloading.</li>
+        <li>
+          The site and its files are hosted on Cloudflare, which processes technical connection data (such as IP
+          addresses) to deliver and protect the site.
+        </li>
+        <li>The installer tools run only on your computer and do not collect or send any data.</li>
+      </ul>
+      <p>
+        Questions or deletion requests:
+        <a href={`mailto:${SITE.copyrightEmail}`}>{SITE.copyrightEmail}</a>
+      </p>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .wrap {
+    max-width: 860px;
+    display: grid;
+    gap: 20px;
+  }
+  .wrap h1 {
+    margin-bottom: 4px;
+  }
+  .panel h2 {
+    font-size: 1.2rem;
+    margin-top: 0;
+  }
+  .panel p:last-child,
+  .panel ul {
+    margin-bottom: 0;
+  }
+  .request {
+    border-color: var(--accent);
+  }
+  .email {
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-align: center;
+  }
+  .email a,
+  .en a {
+    color: var(--accent);
+  }
+  .en {
+    text-align: left;
+  }
+</style>
