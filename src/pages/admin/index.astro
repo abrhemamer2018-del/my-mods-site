@@ -550,6 +550,20 @@ import { CATEGORY_LABELS, SITE, STATUS_LABELS } from '../../config';
     gap: 6px;
     flex-shrink: 0;
   }
+  .hidden-badge {
+    display: inline-block;
+    margin-inline-start: 8px;
+    padding: 1px 8px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    background: #f5b301;
+    color: #1a1300;
+    vertical-align: middle;
+  }
+  li.is-hidden .name strong {
+    opacity: 0.6;
+  }
   .btn.danger:hover {
     border-color: var(--accent-2);
     color: #ff6b81;
@@ -1208,7 +1222,15 @@ https://ta3reebat.com/translations/${it.slug}/
     show('loading');
     setPinMode(false);
     try {
-      const items: { slug: string; title: string | null; date?: string | null }[] = await api('list?type=' + currentType);
+      const items: { slug: string; title: string | null; date?: string | null; hidden?: boolean }[] = await api('list?type=' + currentType);
+      // إخفاء/إظهار حديث لم يصل فهرس الموقع بعد (البناء يأخذ دقيقة أو دقيقتين): يُعرض من ذاكرة المتصفح إلى أن يطابق الفهرس
+      const pend: Record<string, boolean> = JSON.parse(sessionStorage.getItem('hide-pending') || '{}');
+      for (const it of items) {
+        if (!(it.slug in pend)) continue;
+        if (!!it.hidden === pend[it.slug]) delete pend[it.slug];
+        else it.hidden = pend[it.slug];
+      }
+      sessionStorage.setItem('hide-pending', JSON.stringify(pend));
       $('#list-title').textContent = currentType === 'translations' ? 'التعريبات' : 'المقالات';
       const isT = currentType === 'translations';
       // التعريبات: الأحدث أولاً، والتي لم تظهر بعد في فهرس الموقع في الأعلى
@@ -1222,13 +1244,16 @@ https://ta3reebat.com/translations/${it.slug}/
         const li = document.createElement('li');
         li.innerHTML = `
           ${isT ? `<input type="checkbox" class="pick-discord" data-slug="${esc(it.slug)}" data-date="${esc(it.date || '')}" aria-label="تحديد للإرسال إلى ديسكورد" />` : ''}
-          <div class="name"><strong>${esc(it.title || it.slug)}</strong><small>${esc(it.slug)}${it.date ? ' · ' + esc(it.date) : ''}</small></div>
+          <div class="name"><strong>${esc(it.title || it.slug)}${it.hidden ? ' <span class="hidden-badge">مخفي عن الزوار</span>' : ''}</strong><small>${esc(it.slug)}${it.date ? ' · ' + esc(it.date) : ''}</small></div>
           <div class="actions">
             <a class="btn small" href="${base}${it.slug}/" target="_blank">عرض</a>
             ${isT ? `<a class="btn small btn-x" target="_blank" rel="noopener" title="نشر على إكس" href="${xShareUrl(it)}">𝕏 نشر</a><a class="btn small btn-fb" target="_blank" rel="noopener" title="نشر مباشر على صفحة فيسبوك" data-text="${esc(fbText(it))}" data-link="https://ta3reebat.com/translations/${esc(it.slug)}/" href="${fbShareUrl(it)}">f نشر</a><a class="btn small" target="_blank" title="منشور إنستغرام (نص + صورة جاهزة)" href="/admin/social/?game=${encodeURIComponent(it.slug)}&platform=ig">📷 إنستا</a>` : ''}
             <button class="btn small edit">تعديل</button>
+            ${isT ? `<button class="btn small hide-toggle" title="${it.hidden ? 'إرجاع اللعبة للموقع' : 'إخفاء اللعبة عن الزوار بدون حذفها'}">${it.hidden ? 'إظهار' : 'إخفاء'}</button>` : ''}
             <button class="btn small danger del">حذف</button>
           </div>`;
+        if (it.hidden) li.classList.add('is-hidden');
+        if (isT) $('.hide-toggle', li).addEventListener('click', () => toggleHidden(it.slug, it.title || it.slug, !it.hidden));
         $('.edit', li).addEventListener('click', () => openEditor(currentType, it.slug));
         $('.del', li).addEventListener('click', () => removeEntry(it.slug, it.title || it.slug));
         ul.appendChild(li);
@@ -1240,6 +1265,22 @@ https://ta3reebat.com/translations/${it.slug}/
       show('list');
       toast((ex as Error).message, true);
     }
+  }
+
+  // إخفاء لعبة عن الزوار أو إرجاعها (لا يُحذف شيء: الصفحة وصورها وروابطها تبقى كما هي)
+  async function toggleHidden(slug: string, title: string, hide: boolean) {
+    if (hide && !confirm(`إخفاء "${title}" عن الزوار؟ لن يُحذف شيء، وتستطيع إظهارها من الزر نفسه.`)) return;
+    try {
+      show('loading');
+      await api('hide', { method: 'POST', body: JSON.stringify({ slug, hidden: hide }) });
+      const pend = JSON.parse(sessionStorage.getItem('hide-pending') || '{}');
+      pend[slug] = hide;
+      sessionStorage.setItem('hide-pending', JSON.stringify(pend));
+      toast(hide ? 'تم الإخفاء. ستختفي من الموقع خلال دقيقة أو دقيقتين.' : 'تم الإظهار. ستعود للموقع خلال دقيقة أو دقيقتين.');
+    } catch (ex) {
+      toast((ex as Error).message, true);
+    }
+    loadList();
   }
 
   async function removeEntry(slug: string, title: string) {

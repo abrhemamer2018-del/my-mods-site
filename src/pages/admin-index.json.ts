@@ -8,7 +8,8 @@ export const GET: APIRoute = async () => {
   const translations = Object.fromEntries(all.map((t) => [t.id, `${t.data.titleAr} (${t.data.title})`]));
   const dates = Object.fromEntries(all.map((t) => [t.id, t.data.releaseDate.toISOString().slice(0, 10)]));
   const articles = Object.fromEntries((await getCollection('articles')).map((a) => [a.id, a.data.title]));
-  return new Response(JSON.stringify({ translations, articles, dates }), {
+  const hidden = all.filter((t) => t.data.draft).map((t) => t.id);
+  return new Response(JSON.stringify({ translations, articles, dates, hidden }), {
     headers: { 'Content-Type': 'application/json' },
   });
 };

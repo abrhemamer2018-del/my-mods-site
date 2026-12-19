@@ -128,6 +128,7 @@ async function handleApi(request, env, url) {
   if (route === 'entry' && method === 'GET') return json(await readEntry(gh, url));
   if (route === 'entry' && method === 'POST') return json(await saveEntry(gh, await request.json()));
   if (route === 'entry' && method === 'DELETE') return json(await deleteEntry(gh, url));
+  if (route === 'hide' && method === 'POST') return json(await hideEntry(gh, await request.json()));
   if (route === 'file' && method === 'GET') return readFile(gh, url);
   if (route === 'asset-size' && method === 'GET') return json(await assetSize(env, url));
   if (route === 'steam-release' && method === 'GET') return json(await steamRelease(url));
@@ -409,16 +410,18 @@ async function listEntries(gh, env, url) {
   // العناوين من فهرس الموقع المنشور (قد لا يحتوي أحدث الإضافات قبل انتهاء البناء)
   let titles = {};
   let dates = {};
+  let hidden = new Set();
   try {
     const res = await env.ASSETS.fetch(new URL('/admin-index.json', url.origin));
     if (res.ok) {
       const index = await res.json();
       titles = index[type] || {};
       if (type === 'translations') dates = index.dates || {};
+      if (type === 'translations') hidden = new Set(index.hidden || []);
     }
   } catch {}
 
-  return slugs.map((slug) => ({ slug, title: titles[slug] || null, date: dates[slug] || null }));
+  return slugs.map((slug) => ({ slug, title: titles[slug] || null, date: dates[slug] || null, hidden: hidden.has(slug) }));
 }
 
 async function readEntry(gh, url) {
@@ -941,6 +944,25 @@ async function saveEntry(gh, payload) {
 
   // إبلاغ Bing (IndexNow) يتم تلقائياً بعد نشر الموقع (worker/indexnow.js)
   return { ok: true, sha, discord };
+}
+
+// زر «إخفاء / إظهار» في لوحة التحكم (2026-12-19): يغيّر سطر draft فقط في رأس الملف، وباقي الملف يبقى حرفاً بحرف
+// (لا يمر بـ saveEntry حتى لا يُعاد كتابة الملف ولا تُرسل إشعارات). الصفحة المخفية تختفي من الموقع كله وتبقى في اللوحة.
+async function hideEntry(gh, payload) {
+  const slug = checkSlug(payload && payload.slug);
+  if (typeof (payload && payload.hidden) !== 'boolean') throw httpError(400, 'بيانات غير صحيحة');
+  const path = entryPath('translations', slug);
+  const res = await gh.raw(path);
+  if (!res) throw httpError(404, 'غير موجود');
+  const text = await res.text();
+  const m = text.match(/^---(\r?\n)([\s\S]*?)\r?\n---(\r?\n|$)/);
+  if (!m) throw httpError(500, 'صيغة الملف غير صحيحة');
+  const nl = m[1];
+  let front = m[2].split(/\r?\n/).filter((l) => !/^draft\s*:/.test(l));
+  if (payload.hidden) front.push('draft: true');
+  const out = '---' + nl + front.join(nl) + nl + '---' + m[3] + text.slice(m[0].length);
+  if (out !== text) await gh.commit(`${payload.hidden ? 'إخفاء' : 'إظهار'}: ${slug}`, [{ path, text: out }]);
+  return { ok: true, hidden: payload.hidden };
 }
 
 async function deleteEntry(gh, url) {
