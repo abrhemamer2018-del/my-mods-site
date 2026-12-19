@@ -50,6 +50,7 @@ tags:
   - Singleplayer
   - Violent
   - Combat
+draft: true
 ---
 
 ## طريقة التثبيت
