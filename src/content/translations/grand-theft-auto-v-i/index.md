@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-17
 gameRelease: 2026-10-15
-version: 1.0 , PC
+version: 1.0.1 , PC
 cover: ./cover-mxrz3moq.webp
 screenshots:
   - ./shot-mxrzdju6hwd.webp
@@ -26,6 +26,10 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-12-19
+    notes:
+      - إعادة بناء أداة التثبيت ببصمة جديدة لإزالة إنذار مكافح الفيروسات الكاذب — التعريب نفسه تماماً بلا أي تغيير في المحتوى
   - version: "1.0"
     date: 2026-12-17
     notes:
