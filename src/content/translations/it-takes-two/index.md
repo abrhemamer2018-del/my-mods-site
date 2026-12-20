@@ -11,7 +11,7 @@ status: complete
 releaseDate: 2026-10-05
 addedAt: 2026-10-06T01:01:51+03:00
 gameRelease: 2021-03-25
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-muvsls9r.webp
 banner: ./banner-muvslvdz.webp
 screenshots:
@@ -22,12 +22,17 @@ video: https://www.youtube.com/watch?v=2AysHTv7X8k
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_ItTakesTwo_Installer.zip
-    size: 831 KB
+    size: 1.71 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T12:00:00+03:00

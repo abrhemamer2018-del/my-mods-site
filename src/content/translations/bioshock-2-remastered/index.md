@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-15
 gameRelease: 2016-09-15
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mv8lz8w0.webp
 screenshots:
   - ./shot-mv8m11dkl2o.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=_YTh_-C6HKI
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_BioShock2_Remastered_Installer.zip
-    size: 2.2 MB
+    size: 2.23 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-11
     at: 2026-12-11T12:30:00+03:00

@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-15
 gameRelease: 2024-03-07
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mwhpg02q.webp
 screenshots:
   - ./shot-mwhpicrg7td.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=2YlVumsPHx4
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_RA2YR_Installer.zip
-    size: 1.11 MB
+    size: 1.64 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

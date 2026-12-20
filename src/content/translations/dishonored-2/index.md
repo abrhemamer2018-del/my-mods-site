@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-12
 addedAt: 2026-10-12T23:24:49+03:00
 gameRelease: 2016-11-11
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mv5p775p.webp
 screenshots:
   - ./shot-mv5p8p0jqt6.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=7bLNC8VDTlQ
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Dishonored2_Installer.zip
-    size: 4.32 MB
+    size: 5.20 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

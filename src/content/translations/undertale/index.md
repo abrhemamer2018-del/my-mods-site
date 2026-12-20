@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-01
 gameRelease: 2015-09-15
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mx4wpefb.webp
 screenshots:
   - ./shot-mx4wqed1cx8.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=1Hojv0m3TqA
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Undertale_Installer.zip
-    size: 1.39 MB
+    size: 1.77 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00

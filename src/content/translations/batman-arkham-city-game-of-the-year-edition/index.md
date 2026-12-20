@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-08
 gameRelease: 2012-09-07
-version: "1.1.2"
+version: "1.1.3"
 cover: ./cover-mw7r2hy8.webp
 screenshots:
   - ./shot-mw7r3fnrt18.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=FCTdm8Nb7Ps
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_BatmanArkhamCity_Installer.zip
-    size: 6.64 MB
+    size: 6.65 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.2"
     date: 2026-12-19
     at: 2026-12-19T03:30:00+03:00

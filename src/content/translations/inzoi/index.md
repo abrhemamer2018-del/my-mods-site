@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-10
 addedAt: 2026-10-10T10:54:46+03:00
 gameRelease: 2025-03-27
-version: "1.1.1"
+version: "1.1.2"
 cover: ./cover-mv23hi8o.webp
 screenshots:
   - ./shot-mv23g0wgpre.webp
@@ -19,13 +19,18 @@ screenshots:
 video: https://www.youtube.com/watch?v=aApSteSbeGA
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat.net/inZOI.rar
-    size: 8.60 MB
+    url: https://ta3reebat.net/Tarib_inZOI_Installer.zip
+    size: 8.81 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

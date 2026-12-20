@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-08
 gameRelease: 2015-06-23
-version: "1.1.2"
+version: "1.1.3"
 cover: ./cover-mw7qxvdu.webp
 screenshots:
   - ./shot-mw7qzca344e.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=FX1uGqXD2n8
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_BatmanArkhamKnight_Installer.zip
-    size: 13.47 MB
+    size: 13.50 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.2"
     date: 2026-12-14
     at: 2026-12-14T09:00:00+03:00

@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-08
 addedAt: 2026-10-08T21:01:46+03:00
 gameRelease: 2021-02-05
-version: "1.1.2"
+version: "1.1.3"
 cover: ./cover-muzucj2w.webp
 screenshots:
   - ./shot-muzud3fnxm7.webp
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=ZaGvUmpBkRQ
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Nioh2_Installer.zip
-    size: 30.41 MB
+    size: 31.31 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.2"
     date: 2026-12-09
     at: 2026-12-09T12:00:00+03:00

@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-28
 gameRelease: 2020-03-24
-version: "1.2.3"
+version: "1.2.4"
 cover: ./cover-mvshw759.webp
 screenshots:
   - ./shot-mvshwihn3rh.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=ZQzIZkxsWYw
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_GTA4_Arabic_Installer.zip
-    size: 2.92 MB
+    size: 3.33 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.4"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.2.3"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

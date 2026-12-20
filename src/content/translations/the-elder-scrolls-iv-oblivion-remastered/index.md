@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-19
 gameRelease: 2025-04-22
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mwnqw58m.webp
 screenshots:
   - ./shot-mwnqyjm076l.webp
@@ -20,12 +20,17 @@ video: https://youtu.be/9Xy1uXHL-sU
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Oblivion_Remastered_Installer.zip
-    size: 4.74 MB
+    size: 5.19 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

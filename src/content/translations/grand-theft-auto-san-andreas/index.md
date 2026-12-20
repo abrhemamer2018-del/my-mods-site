@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-28
 gameRelease: 2023-01-19
-version: "1.0.3"
+version: "1.0.4"
 cover: ./cover-mvshr5n4.webp
 screenshots:
   - ./shot-mvsht36v0ku.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=yOzcbtsw_pQ
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_GTA_San_Andreas_Installer.zip
-    size: 1.35 MB
+    size: 1.36 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.4"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.3"
     date: 2026-12-16
     at: 2026-12-16T21:00:00+03:00

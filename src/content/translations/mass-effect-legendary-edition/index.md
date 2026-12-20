@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-10
 addedAt: 2026-10-10T11:55:08+03:00
 gameRelease: 2021-05-14
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mv25pycq.webp
 screenshots:
   - ./shot-mv25qnn02v0.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=DOQrEbOIRIw
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_MassEffectLE_Installer.zip
-    size: 163.74 MB
+    size: 164.67 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

@@ -12,7 +12,7 @@ status: complete
 releaseDate: 2026-10-10
 addedAt: 2026-10-10T04:33:04+03:00
 gameRelease: 2015-11-09
-version: "1.3.1"
+version: "1.3.2"
 cover: ./cover-mv1ppx1n.webp
 screenshots:
   - ./shot-mv1pwnz3vde.webp
@@ -22,12 +22,17 @@ video: https://www.youtube.com/watch?v=WAMBwnpO_SI
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Fallout4_Installer.zip
-    size: 5.74 MB
+    size: 6.23 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.3.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.3.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-10
 addedAt: 2026-10-10T06:02:24+03:00
 gameRelease: 2020-04-14
-version: "1.1.1"
+version: "1.1.2"
 cover: ./cover-mv1t689q.webp
 screenshots:
   - ./shot-mv1t3ledgf4.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=4DLuLKbqYy0
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Fallout76_Installer.zip
-    size: 9.79 MB
+    size: 10.68 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.1"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00

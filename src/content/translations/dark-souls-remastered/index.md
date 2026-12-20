@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-19
 gameRelease: 2018-05-23
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mwnqfysu.webp
 screenshots:
   - ./shot-mwnqj1pti88.webp
@@ -18,12 +18,17 @@ video: https://www.youtube.com/watch?v=KfjG9ZLGBHE
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_DSR_Installer_1070.zip
-    size: 15.37 MB
+    size: 15.83 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00

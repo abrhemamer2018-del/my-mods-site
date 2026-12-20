@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-09
 gameRelease: 2025-08-05
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mxg71f2e.webp
 screenshots:
   - ./shot-mxg8k34snc5.webp
@@ -20,12 +20,17 @@ video: https://youtu.be/MLPmM7DBteo
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_DemonSlayer_HC2_Installer.zip
-    size: 13.64 MB
+    size: 13.65 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-19
     at: 2026-12-19T03:30:00+03:00

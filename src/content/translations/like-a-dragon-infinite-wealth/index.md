@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-07
 addedAt: 2026-10-07T22:47:35+03:00
 gameRelease: 2024-01-25
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-muyir71r.webp
 screenshots:
   - ./shot-muyigoowu5a.webp
@@ -18,13 +18,18 @@ screenshots:
 video: https://www.youtube.com/watch?v=H_GCywy6uhY
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat.net/Tarib_LAD_IW_Installer.rar
-    size: 187.19 MB
+    url: https://ta3reebat.net/Tarib_LAD_IW_Installer.zip
+    size: 188.17 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

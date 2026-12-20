@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-03
 gameRelease: 2023-11-02
-version: "1.0.3"
+version: "1.0.4"
 cover: ./cover-mx7vii8c.webp
 screenshots:
   - ./shot-mx7vjpz5fv2.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=MqYD8hMRAJ8
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_MyTimeAtSandrock_Installer.zip
-    size: 4.47 MB
+    size: 4.65 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.4"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.3"
     date: 2026-12-19
     at: 2026-12-19T05:22:00+03:00

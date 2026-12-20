@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-15
 gameRelease: 2025-10-21
-version: "1.1.1"
+version: "1.1.2"
 cover: ./cover-mwhoo6np.webp
 screenshots:
   - ./shot-mwhopl448nv.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=ZjYbWx8Fs3o
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_JWE3_Installer.zip
-    size: 4.24 MB
+    size: 4.44 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

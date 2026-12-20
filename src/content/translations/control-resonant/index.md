@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-06
 addedAt: 2026-10-07T02:06:08+03:00
 gameRelease: 2026-09-24
-version: "1.0.3"
+version: "1.0.4"
 cover: ./cover-muxaeg0k.webp
 banner: ./banner-muxaeopi.webp
 screenshots:
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=1rR2QMUTAtc
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_CONTROL_Resonant_Installer.zip
-    size: 2.26 MB
+    size: 2.28 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.4"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.3"
     date: 2026-12-12
     at: 2026-12-12T15:10:00+03:00

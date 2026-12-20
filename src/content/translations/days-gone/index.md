@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-09
 gameRelease: 2021-05-17
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mw9aw068.webp
 screenshots:
   - ./shot-mw9ax3y9sw7.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=p9XlSvnRk3E
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_DaysGone_Installer.zip
-    size: 29.32 MB
+    size: 29.86 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

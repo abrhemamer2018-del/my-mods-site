@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-24
 gameRelease: 2023-02-20
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mvmgt9np.webp
 screenshots:
   - ./shot-mvmguyekv42.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=CPpK7N5UyB0
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_AtomicHeart_Installer.zip
-    size: 2.95 MB
+    size: 3.85 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

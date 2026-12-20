@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-12
 gameRelease: 2025-06-19
-version: "1.2.2"
+version: "1.2.3"
 cover: ./cover-mwe0mm1d.webp
 screenshots:
   - ./shot-mwe0qtkvnpa.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=fr5OBDfoXuc
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Supermarket_Simulator_Arabic_Installer.zip
-    size: 0.59 MB
+    size: 1.17 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.2.2"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

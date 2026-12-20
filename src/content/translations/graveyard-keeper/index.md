@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-10
 gameRelease: 2018-08-15
-version: "1.1.2"
+version: "1.1.3"
 cover: ./cover-mwao991n.webp
 screenshots:
   - ./shot-mwaodvaed4p.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=Zd5S5rlKf_M
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_GraveyardKeeper_Installer.zip
-    size: 1.36 MB
+    size: 1.91 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.2"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

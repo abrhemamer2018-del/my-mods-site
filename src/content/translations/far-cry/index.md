@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-22
 gameRelease: 2008-04-01
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mvj4613y.webp
 screenshots:
   - ./shot-mvj47rr28hc.webp
@@ -18,12 +18,17 @@ video: https://www.youtube.com/watch?v=TBWGxUjlAAA
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_FarCry_Installer.zip
-    size: 0.63 MB
+    size: 1.45 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

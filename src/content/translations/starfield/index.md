@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-01
 addedAt: 2026-10-01T07:53:46+03:00
 gameRelease: 2023-09-05
-version: "1.3.1"
+version: "1.3.2"
 cover: ./cover-murhctxc.webp
 banner: ./banner-mupr00wo.webp
 screenshots:
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=kfYEiTdsyas
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Starfield_Installer.zip
-    size: 7.66 MB
+    size: 8.44 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.3.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.3.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

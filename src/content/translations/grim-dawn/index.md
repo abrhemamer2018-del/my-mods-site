@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-26
 gameRelease: 2016-02-25
-version: "1.1.1"
+version: "1.1.2"
 cover: ./cover-mvpczhhj.webp
 screenshots:
   - ./shot-mvpd2rio09a.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=BfABNZqU-PA
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_GrimDawn_Installer.zip
-    size: 2.19 MB
+    size: 2.84 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

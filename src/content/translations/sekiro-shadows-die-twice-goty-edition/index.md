@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-06
 addedAt: 2026-10-07T03:06:38+03:00
 gameRelease: 2019-03-21
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-muxcjpsl.webp
 banner: ./banner-muxckmrw.webp
 screenshots:
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=rXMX4YJ7Lks
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Sekiro.zip
-    size: 7.99 MB
+    size: 8.85 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

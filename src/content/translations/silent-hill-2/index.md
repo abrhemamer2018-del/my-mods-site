@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-08
 addedAt: 2026-10-08T20:56:15+03:00
 gameRelease: 2024-10-07
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-muzu6jag.webp
 screenshots:
   - ./shot-muzu7g89jft.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=7f5qac5f3mE
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_SilentHill2_Installer.zip
-    size: 4.70 MB
+    size: 5.57 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

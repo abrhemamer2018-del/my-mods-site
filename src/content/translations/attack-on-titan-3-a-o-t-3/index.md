@@ -7,7 +7,7 @@ platforms:
   - PC
 status: complete
 releaseDate: 2026-12-07
-version: 1.2.4
+version: "1.2.5"
 cover: ./cover-mxg8x2kr.webp
 screenshots:
   - ./shot-mxd8acsfhrl.webp
@@ -19,12 +19,17 @@ video: https://youtu.be/d1nFcU0CPSs
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_AOT3_Installer.zip
-    size: 4.34 MB
+    size: 4.48 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.5"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: 1.2.4
     date: 2026-12-09
     notes:

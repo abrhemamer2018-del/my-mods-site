@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-10
 gameRelease: 2026-05-14
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-mxhi5m6k.webp
 screenshots:
   - ./shot-mxhi8f0t7x1.webp
@@ -20,12 +20,17 @@ video: https://youtu.be/DvreQ2ICRAo
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Subnautica2_Installer.zip
-    size: 2.50 MB
+    size: 2.53 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0"
     date: 2026-12-10
     notes:

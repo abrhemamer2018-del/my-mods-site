@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-17
 gameRelease: 2024-07-09
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mwky3iwz.webp
 screenshots:
   - ./shot-mwky84921mq.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=XXpfbP9Ml_4
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Once_Human_Installer.zip
-    size: 35.21 MB
+    size: 35.62 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-17
     at: 2026-12-17T22:00:00+03:00

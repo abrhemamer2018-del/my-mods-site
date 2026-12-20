@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-30
 gameRelease: 2018-08-06
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mvv4ydvq.webp
 screenshots:
   - ./shot-mvv4zjcqhgq.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=RvGaSPTcTxc
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_DeadCells_Installer.zip
-    size: 3.05 MB
+    size: 3.77 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-10
 addedAt: 2026-10-10T03:53:24+03:00
 gameRelease: 2023-01-27
-version: "1.4"
+version: "1.4.1"
 cover: ./cover-mv1ob1gq.webp
 screenshots:
   - ./shot-mv1oj5n1hn9.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=ctQl9wa3ydE
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/DeadSpace.zip
-    size: 1.04 MB
+    size: 1.37 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.4.1"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.4"
     date: 2026-12-16
     at: 2026-12-16T22:55:00+03:00

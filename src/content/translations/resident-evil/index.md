@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-20
 gameRelease: 2015-01-19
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mvgi7qgh.webp
 screenshots:
   - ./shot-mvgi96cwjr0.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=j_6Tr67e0Bo
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Resident_Evil_HD_Remaster_Installer.zip
-    size: 23.68 MB
+    size: 24.58 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-08
 addedAt: 2026-10-08T20:49:43+03:00
 gameRelease: 2025-09-24
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-muztx4h1.webp
 screenshots:
   - ./shot-muztyzw2w1c.webp
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=z1e1gmnNoj8
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_SilentHillF_Installer.zip
-    size: 767 KB
+    size: 1.56 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

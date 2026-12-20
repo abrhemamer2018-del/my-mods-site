@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-13
 gameRelease: 2026-09-09
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-mxlwk53d.webp
 screenshots:
   - ./shot-mxlwl98dm81.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=S1muaDEANkg
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Valheim_Installer.zip
-    size: 1.70 MB
+    size: 1.72 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0"
     date: 2026-12-13
     notes:

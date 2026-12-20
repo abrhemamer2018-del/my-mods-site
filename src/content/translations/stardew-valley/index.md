@@ -12,7 +12,7 @@ status: complete
 releaseDate: 2026-10-01
 addedAt: 2026-10-01T19:54:58+03:00
 gameRelease: 2016-02-26
-version: "1.3.2"
+version: "1.3.3"
 cover: ./cover-murh9d61.webp
 banner: ./banner-muprxmwx.webp
 screenshots:
@@ -24,12 +24,17 @@ video: https://www.youtube.com/watch?v=8A7A1X1TVNc
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_StardewValley_Installer.zip
-    size: 14.7 MB
+    size: 15.70 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.3.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.3.2"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00

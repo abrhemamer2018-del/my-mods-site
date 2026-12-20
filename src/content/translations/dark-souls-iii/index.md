@@ -13,7 +13,7 @@ status: complete
 releaseDate: 2026-10-08
 addedAt: 2026-10-08T21:32:04+03:00
 gameRelease: 2016-04-11
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-muzvi44p.webp
 screenshots:
   - ./shot-muzvhmw8n6a.webp
@@ -26,12 +26,17 @@ video: https://www.youtube.com/watch?v=cWBwFhUv1-8
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_DS3_Installer.zip
-    size: 23.67 MB
+    size: 24.56 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

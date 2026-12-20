@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-12
 addedAt: 2026-10-12T23:33:05+03:00
 gameRelease: 2018-04-24
-version: "1.3.1"
+version: "1.3.2"
 cover: ./cover-mv5pjj85.webp
 screenshots:
   - ./shot-mv5pjpg78u4.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=6-1KRSoTMr4
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Frostpunk_Installer.zip
-    size: 10.76 MB
+    size: 11.38 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.3.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.3.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

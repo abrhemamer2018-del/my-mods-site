@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-13
 addedAt: 2026-10-13T07:31:31+03:00
 gameRelease: 2019-07-30
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mv66jdej.webp
 screenshots:
   - ./shot-mv66m7h0lvt.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=wcLayGm_pM4
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_OxygenNotIncluded_Installer.zip
-    size: 2.39 MB
+    size: 2.43 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00

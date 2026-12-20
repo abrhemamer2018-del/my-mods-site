@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-09-30
 addedAt: 2026-09-30T15:36:20+03:00
 gameRelease: 2025-05-21
-version: "2.0.1"
+version: "2.0.2"
 cover: ./cover-mv26wsjs.webp
 screenshots:
   - ./shot-muo3818l3b1.webp
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=raApuFKC0ME
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_FantasyLifeI_Installer.zip
-    size: 42 MB
+    size: 42.96 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "2.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "2.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-22
 gameRelease: 2024-04-26
-version: "1.1.1"
+version: "1.1.2"
 cover: ./cover-mvjkpdz0.webp
 screenshots:
   - ./shot-mvjkqbg67l8.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=hhk4HAxLhq8
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_ManorLords_Installer.zip
-    size: 5.04 MB
+    size: 5.43 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

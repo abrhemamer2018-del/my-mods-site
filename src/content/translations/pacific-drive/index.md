@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-22
 gameRelease: 2024-02-21
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mvjkrz10.webp
 screenshots:
   - ./shot-mvjkunx4fh8.webp
@@ -18,12 +18,17 @@ video: https://www.youtube.com/watch?v=1KOb5AIeTLc
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_PacificDrive_Installer.zip
-    size: 4.19 MB
+    size: 5.01 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

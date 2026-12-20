@@ -12,7 +12,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-16
 gameRelease: 2022-10-20
-version: "1.5"
+version: "1.5.1"
 cover: ./cover-mvb1o5up.webp
 screenshots:
   - ./shot-mvb1pfap4ir.webp
@@ -23,12 +23,17 @@ video: https://www.youtube.com/watch?v=SKpSpvFCZRw
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_P5R_Installer.zip
-    size: 50.76 MB
+    size: 50.92 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.5.1"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.5"
     date: 2026-12-10
     at: 2026-12-10T21:00:00+03:00

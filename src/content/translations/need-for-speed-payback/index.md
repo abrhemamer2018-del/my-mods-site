@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-04
 gameRelease: 2020-06-18
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mx8yw0sg.webp
 screenshots:
   - ./shot-mx8yxoa3vme.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=K-5EdHZ0hBs
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_NFS_Payback_Installer.zip
-    size: 1.37 MB
+    size: 1.70 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

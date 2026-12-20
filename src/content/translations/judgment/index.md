@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-11
 addedAt: 2026-10-11T08:06:07+03:00
 gameRelease: 2022-09-14
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mv3cv7jy.webp
 screenshots:
   - ./shot-mv3cx08rlm6.webp
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=sZekdr76hAY
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Judgment_Installer.zip
-    size: 9.01 MB
+    size: 9.90 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

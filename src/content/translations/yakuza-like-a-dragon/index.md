@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-07
 addedAt: 2026-10-07T05:40:33+03:00
 gameRelease: 2020-11-10
-version: "1.0.3"
+version: "1.0.4"
 cover: ./cover-muxguhe8.webp
 banner: ./banner-muxiwlns.webp
 screenshots:
@@ -22,12 +22,17 @@ video: https://www.youtube.com/watch?v=hkygiqC7ulQ
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Yakuza_Like_a_Dragon_Installer.zip
-    size: 27.74 MB
+    size: 28.27 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.4"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.3"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-01
 gameRelease: 2026-08-05
-version: "1.1.2"
+version: "1.1.3"
 cover: ./cover-mvwwaleu.webp
 screenshots:
   - ./shot-mvwwglg6al9.webp
@@ -20,12 +20,17 @@ video: https://youtu.be/FX4ZIGOveUU
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Fields_of_Mistria_Installer.zip
-    size: 2.87 MB
+    size: 3.17 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.2"
     date: 2026-12-16
     at: 2026-12-16T09:55:00+03:00

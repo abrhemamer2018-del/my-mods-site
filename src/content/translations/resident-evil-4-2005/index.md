@@ -13,7 +13,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-20
 gameRelease: 2014-02-27
-version: "1.0.3"
+version: "1.0.4"
 cover: ./cover-mvgjd9ww.webp
 screenshots:
   - ./shot-mvgjedw36j5.webp
@@ -24,12 +24,17 @@ video: https://www.youtube.com/watch?v=WqRVWVzhFJs
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Resident_Evil_4_2005_Installer.zip
-    size: 894.32 MB
+    size: 894.33 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.4"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.3"
     date: 2026-12-18
     at: 2026-12-18T12:00:00+03:00

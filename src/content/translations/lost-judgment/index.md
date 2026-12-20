@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-03
 addedAt: 2026-10-03T11:58:55+03:00
 gameRelease: 2022-09-14
-version: "1.2.1"
+version: "1.2.2"
 cover: ./cover-mus5ffwv.webp
 banner: ./banner-mus5h1g9.webp
 screenshots:
@@ -20,13 +20,18 @@ screenshots:
 video: https://www.youtube.com/watch?v=TmoPKbtEviM
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat.net/Tarib_LostJudgment_Installer.exe
-    size: 57.27 MB
+    url: https://ta3reebat.net/Tarib_LostJudgment_Installer.zip
+    size: 57.20 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.2.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

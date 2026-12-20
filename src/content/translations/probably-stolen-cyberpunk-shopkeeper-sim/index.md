@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-28
 gameRelease: 2026-10-28
-version: "1.3"
+version: "1.3.1"
 cover: ./cover-mvsh804g.webp
 screenshots:
   - ./shot-mvsi107k7ij.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=eL828dBUM-4
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Probably_Stolen_Installer.zip
-    size: 1.43 MB
+    size: 1.46 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.3.1"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.3"
     date: 2026-12-11
     at: 2026-12-11T22:30:00+03:00

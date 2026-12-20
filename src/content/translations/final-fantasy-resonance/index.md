@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-23
 gameRelease: 2026-10-22
-version: "1.0.3"
+version: "1.0.4"
 cover: ./cover-mvlgwl4l.webp
 screenshots:
   - ./shot-mvktyv5o2rd.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=xpxi0MEVsus
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_FFRS_Installer.zip
-    size: 57.54 MB
+    size: 57.57 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.4"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.3"
     date: 2026-12-10
     at: 2026-12-10T18:00:00+03:00

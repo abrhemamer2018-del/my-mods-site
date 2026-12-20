@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-15
 gameRelease: 2021-08-24
-version: "1.0"
+version: "1.0.1"
 cover: ./cover-mxow72hx.webp
 screenshots:
   - ./shot-mxow9ib6uht.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=mBi9rqCZ4os
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Psychonauts2_Installer.zip
-    size: 6.07 MB
+    size: 6.18 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.1"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0"
     date: 2026-12-15
     notes:

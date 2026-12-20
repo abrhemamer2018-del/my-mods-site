@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-14
 gameRelease: 2021-01-28
-version: "2.2.1"
+version: "2.2.2"
 cover: ./cover-mv83x8zy.webp
 screenshots:
   - ./shot-mv83ye14542.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=kF93KfCILGY
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Yakuza5_Remastered_Installer_Full.zip
-    size: 28.59 MB
+    size: 29.00 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "2.2.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "2.2.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

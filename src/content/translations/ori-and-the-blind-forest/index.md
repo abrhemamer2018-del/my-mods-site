@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-13
 addedAt: 2026-10-13T07:18:50+03:00
 gameRelease: 2015-03-10
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mv6654t8.webp
 screenshots:
   - ./shot-mv666tupk79.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=VrbGwU5Zx4M
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Ori_Installer.zip
-    size: 7.15 MB
+    size: 8.05 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00

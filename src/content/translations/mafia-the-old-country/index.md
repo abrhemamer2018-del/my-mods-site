@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-06
 addedAt: 2026-10-07T02:32:38+03:00
 gameRelease: 2025-08-07
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-muxbcrdr.webp
 banner: ./banner-muy10x7d.webp
 screenshots:
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=1J8tQ-0a8mo
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_MafiaTOC_Installer.zip
-    size: 2.41 MB
+    size: 3.25 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

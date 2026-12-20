@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-18
 gameRelease: 2026-10-13
-version: "1.0.3"
+version: "1.0.4"
 cover: ./cover-mvcwqebs.webp
 screenshots:
   - ./shot-mvcwnd4jbtj.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=UJvs80cr2RA
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_ValorMortis_Installer.zip
-    size: 3.98 MB
+    size: 4.01 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.4"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.3"
     date: 2026-12-11
     at: 2026-12-11T22:36:00+03:00

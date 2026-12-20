@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-08
 gameRelease: 2013-10-24
-version: "1.1.2"
+version: "1.1.3"
 cover: ./cover-mw7qpttz.webp
 screenshots:
   - ./shot-mw7quchgz4g.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=FoTAQr1jBuY
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_BatmanArkhamOrigins_Installer.zip
-    size: 8.15 MB
+    size: 8.73 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.2"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

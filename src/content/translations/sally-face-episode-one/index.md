@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-10
 addedAt: 2026-10-10T08:41:27+03:00
 gameRelease: 2016-12-14
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mv1yrssi.webp
 screenshots:
   - ./shot-mv1yubal4d3.webp
@@ -22,12 +22,17 @@ video: https://www.youtube.com/watch?v=c5zIp12TO0Y
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_SallyFace_Installer.zip
-    size: 23.55 MB
+    size: 24.51 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

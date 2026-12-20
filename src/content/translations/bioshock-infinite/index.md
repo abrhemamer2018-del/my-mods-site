@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-15
 gameRelease: 2013-03-25
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mv8mfixr.webp
 screenshots:
   - ./shot-mv8mh0wkc99.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=T9CcbwO9LFk
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_BioShockInfinite_Installer.zip
-    size: 7.1 MB
+    size: 7.13 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.2"
     date: 2026-12-11
     at: 2026-12-11T13:00:00+03:00

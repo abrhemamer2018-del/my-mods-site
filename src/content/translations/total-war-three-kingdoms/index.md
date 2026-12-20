@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-27
 gameRelease: 2019-05-23
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mvr1fssq.webp
 screenshots:
   - ./shot-mvr1i7xrb6w.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=4UhSsPhIpqM
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Total_War_THREE_KINGDOMS_Arabic.zip
-    size: 19.43 MB
+    size: 20.21 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

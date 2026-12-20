@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-03
 gameRelease: 2021-06-11
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mw0sd99o.webp
 screenshots:
   - ./shot-mw0sgot2in8.webp
@@ -19,12 +19,17 @@ video: https://www.youtube.com/watch?v=_6uIFwARWIw
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_GatesOfHell_Installer.zip
-    size: 6.49 MB
+    size: 7.14 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00

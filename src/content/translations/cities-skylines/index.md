@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-30
 gameRelease: 2015-03-10
-version: "1.2.3"
+version: "1.2.4"
 cover: ./cover-mvv41vmc.webp
 screenshots:
   - ./shot-mvv51dwdlwk.webp
@@ -20,12 +20,17 @@ video: https://youtu.be/gXmahfaFjPQ
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Cities_Skylines_Installer.zip
-    size: 2.24 MB
+    size: 2.25 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.2.4"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.2.3"
     date: 2026-12-19
     at: 2026-12-19T03:30:00+03:00

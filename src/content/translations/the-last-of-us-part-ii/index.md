@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-04
 addedAt: 2026-10-04T23:01:27+03:00
 gameRelease: 2025-04-03
-version: "1.4.2"
+version: "1.4.3"
 cover: ./cover-muu8uxla.webp
 banner: ./banner-muu8veyf.webp
 screenshots:
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=eOiUtRF8k28
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_TLOU2_Installer.zip
-    size: 3.46 MB
+    size: 4.33 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.4.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.4.2"
     date: 2026-12-09
     at: 2026-12-09T20:00:00+03:00

@@ -11,7 +11,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-04
 gameRelease: 2025-09-25
-version: "2.0.2"
+version: "2.0.3"
 cover: ./cover-mv6btfjy.webp
 screenshots:
   - ./shot-muuglriwy1p.webp
@@ -23,13 +23,18 @@ screenshots:
 video: https://www.youtube.com/watch?v=U8lJRcUeEMs
 downloads:
   - label: تحميل مباشر
-    url: https://ta3reebat.net/Tarib_HadesII_Installer_V2.rar
-    size: 4.03 MB
+    url: https://ta3reebat.net/Tarib_HadesII_Installer_V2.zip
+    size: 6.36 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "2.0.3"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "2.0.2"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

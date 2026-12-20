@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-07
 gameRelease: 2012-09-17
-version: "1.1.1"
+version: "1.1.2"
 cover: ./cover-mw6iqjgf.webp
 screenshots:
   - ./shot-mw6ithp3ztn.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=9PlLwA_uVCw
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Borderlands2_Installer.zip
-    size: 14.78 MB
+    size: 15.41 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

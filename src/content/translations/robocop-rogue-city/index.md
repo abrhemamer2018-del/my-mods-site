@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-13
 addedAt: 2026-10-13T07:44:49+03:00
 gameRelease: 2023-11-02
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mv674qib.webp
 screenshots:
   - ./shot-mv67422juzo.webp
@@ -21,12 +21,17 @@ video: https://www.youtube.com/watch?v=z5XGFgEUFzk
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_RoboCop_Installer.zip
-    size: 1.33 MB
+    size: 2.22 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.0.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00

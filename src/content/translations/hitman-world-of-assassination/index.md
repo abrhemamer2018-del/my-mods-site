@@ -9,7 +9,7 @@ status: complete
 releaseDate: 2026-10-10
 addedAt: 2026-10-10T09:15:04+03:00
 gameRelease: 2022-01-20
-version: "1.1.1"
+version: "1.1.2"
 cover: ./cover-mv1zulqj.webp
 screenshots:
   - ./shot-mv1zzjawd77.webp
@@ -20,12 +20,17 @@ video: https://www.youtube.com/watch?v=WB2BSbaRmgY
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_HITMAN3_Installer.zip
-    size: 4.09 MB
+    size: 4.78 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.2"
+    date: 2026-12-20
+    at: 2026-12-20T11:37:00+03:00
+    notes:
+      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
   - version: "1.1.1"
     date: 2026-12-09
     at: 2026-12-09T15:00:00+03:00
