@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig, fontProviders } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import cspExternalize from './scripts/csp-externalize.mjs';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 
 // <lastmod> في الـ Sitemap: Bing يريد أن يعرف أي صفحة تحدّثت ومتى.
@@ -37,7 +38,8 @@ export default defineConfig({
   // غيّر هذا الرابط إلى دومين موقعك بعد النشر
   site: 'https://ta3reebat.com',
   trailingSlash: 'ignore',
-  integrations: [sitemap({ filter: (page) => !page.includes('/admin'), serialize: addLastmod })],
+  // cspExternalize: ينقل الأكواد المكتوبة داخل الصفحات إلى ملفات (شرط إعداد الحماية في public/_headers)
+  integrations: [sitemap({ filter: (page) => !page.includes('/admin'), serialize: addLastmod }), cspExternalize()],
   // الخطوط تُحمَّل من الموقع نفسه بدل Google Fonts (أسرع).
   // الخط البديل أثناء التحميل ("Tajawal Fallback") معرّف يدوياً أول global.css بمقاسات مطابقة للعربي،
   // لأن حساب Astro التلقائي مبني على الحروف الإنجليزية فيصغّر النص العربي للنصف (فتهتز الصفحة CLS)
