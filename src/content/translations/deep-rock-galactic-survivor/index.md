@@ -8,19 +8,27 @@ platforms:
 status: complete
 releaseDate: 2026-10-22
 gameRelease: 2025-09-17
-version: "1.0.2"
+version: "1.1"
 cover: ./cover-mvjj62og.webp
 screenshots: []
 video: https://www.youtube.com/watch?v=BktYZWvd1Fg
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Deep_Rock_Galactic_Survivor_Installer.zip
-    size: 3.00 MB
+    size: 2.26 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1"
+    date: 2026-12-27
+    at: 2026-12-27T09:12:00+03:00
+    notes:
+      - "دعم تحديث اللعبة 1.2 (توسعة Knockout): التعريب يعمل الآن بعد تحديث اللعبة"
+      - "تعريب نصوص التحديث الجديدة: فئة المُلاكم وأسلحتها، المهمة والمنطقة الجديدتان، مستوى الخطر 6 والقطع الأثرية الجديدة"
+      - "التعريب لم يعد مربوطاً بإصدار معيّن من اللعبة"
+      - "إصلاح شارة مستوى السلاح وسطر مقلوب على بطاقة المهمة المقفلة"
   - version: "1.0.2"
     date: 2026-12-20
     at: 2026-12-20T11:37:00+03:00
