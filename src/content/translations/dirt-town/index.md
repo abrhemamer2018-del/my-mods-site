@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-11
 gameRelease: 2026-12-04
-version: "1.0"
+version: "1.1"
 cover: ./cover-mxitie8c.webp
 screenshots:
   - ./shot-mxitjrkr5ci.webp
@@ -20,12 +20,19 @@ video: https://www.youtube.com/watch?v=a1ctX3s-CG4
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Dirt_Town_Installer.zip
-    size: 2.41 MB
+    size: 2.42 MB
 requirements: []
 team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1"
+    date: 2026-12-29
+    at: 2026-12-29T12:06:37.000Z
+    notes:
+      - "إصلاح ظهور النص العربي معكوساً ومتقطعاً بعد تحديث اللعبة الأخير"
+      - "ترجمة 261 نصاً جديداً أضافها تحديث اللعبة"
+      - "بعد أي تحديث للعبة شغّل أداة التثبيت مرة أخرى"
   - version: "1.0"
     date: 2026-12-11
     notes:
