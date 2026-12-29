@@ -38,6 +38,7 @@ export const TAGS = {
 };
 
 import { isAbusive } from './moderation.js';
+import { isVirusTalk, VIRUS_HELP_URL } from './virustalk.js';
 
 const API = 'https://discord.com/api/v10';
 const SITE_URL = 'https://ta3reebat.com';
@@ -89,8 +90,12 @@ export async function discordInteraction(request, env, ctx, helpers) {
     return reply({ type: 5, data: { flags: EPHEMERAL } });
   }
 
-  if (it.type === 3 && id === 'ask:open') {
-    ctx.waitUntil(background(env, it, () => openInquiry(env, it, userId)));
+  // الاستفسار يبدأ بنموذج فيه نص الاستفسار، حتى لا تنفتح صفحة لاستفسار عن «فيروس» (2026-12-29)
+  if (it.type === 3 && id === 'ask:open') return reply(inquiryModal());
+
+  if (it.type === 5 && id === 'ask:modal') {
+    const f = modalFields(it);
+    ctx.waitUntil(background(env, it, async () => (isVirusTalk(f.text) ? VIRUS_REPLY : openInquiry(env, it, userId, f.text))));
     return reply({ type: 5, data: { flags: EPHEMERAL } });
   }
 
@@ -103,7 +108,9 @@ export async function discordInteraction(request, env, ctx, helpers) {
 
   if (it.type === 5 && id === 'rep:modal') {
     const f = modalFields(it);
-    ctx.waitUntil(background(env, it, () => openMemberReport(env, it, userId, f)));
+    ctx.waitUntil(
+      background(env, it, async () => (isVirusTalk(f.text, f.game) ? VIRUS_REPLY : openMemberReport(env, it, userId, f))),
+    );
     return reply({ type: 5, data: { flags: EPHEMERAL } });
   }
 
@@ -746,7 +753,39 @@ async function background(env, it, work) {
 export const INQUIRY_CHANNEL = '1570271165853860002';
 const ADMIN_ROLE = '1556989733945475103';
 
-async function openInquiry(env, it, userId) {
+const VIRUS_REPLY =
+  'بلاغات واستفسارات تحذير برامج الحماية (الفيروسات) موقّفة عندنا حالياً 🙏\n' +
+  'تحذير برنامج الحماية من أداة التثبيت سببه إن الأداة غير موقّعة رقمياً، وشرحنا السبب وطريقة التعامل معه هنا:\n' +
+  VIRUS_HELP_URL;
+
+function inquiryModal() {
+  return {
+    type: 9,
+    data: {
+      custom_id: 'ask:modal',
+      title: 'فتح استفسار',
+      components: [
+        {
+          type: 1,
+          components: [
+            {
+              type: 4,
+              custom_id: 'text',
+              label: 'وش استفسارك؟',
+              style: 2,
+              min_length: 5,
+              max_length: 1000,
+              required: true,
+              placeholder: 'اكتب استفسارك هنا. الصور ترسلها بعد ما تنفتح صفحتك.',
+            },
+          ],
+        },
+      ],
+    },
+  };
+}
+
+async function openInquiry(env, it, userId, text = '') {
   const user = it.member?.user || it.user || {};
   const name = (user.global_name || user.username || 'عضو').slice(0, 40);
   // صفحة مفتوحة وحدة لكل عضو
@@ -775,13 +814,19 @@ async function openInquiry(env, it, userId) {
   await dc(env, 'POST', `/channels/${t.id}/messages`, {
     content:
       `أهلاً <@${userId}> 👋 هذي صفحتك الخاصة، ما يشوفها غيرك وغير <@&${ADMIN_ROLE}>.\n` +
-      'اكتب استفسارك بالتفصيل هنا (وأرفق صورة إذا تحتاج)، وبنرد عليك هنا بأقرب وقت.\n' +
+      'استفسارك مكتوب تحت، وإذا عندك تفاصيل أو صورة أضفها هنا، وبنرد عليك بأقرب وقت.\n' +
       `⚠️ إذا عندك مشكلة في تعريب لعبة، ارفع بلاغ من <#${REPORTS_CHANNEL}> عشان نتابعه مع باقي البلاغات.`,
     allowed_mentions: { users: [userId], roles: [ADMIN_ROLE] },
     components: [
       { type: 1, components: [{ type: 2, style: 4, custom_id: 'ask:close', emoji: { name: '🔒' }, label: 'إغلاق الاستفسار' }] },
     ],
   });
+  if (text) {
+    await dc(env, 'POST', `/channels/${t.id}/messages`, {
+      content: `**استفسار <@${userId}>:**\n${text.slice(0, 1500)}`,
+      allowed_mentions: { parse: [] },
+    });
+  }
   await notifyOwner(env, `❓ **استفسار جديد** من <@${userId}> (${user.username}): <#${t.id}>`);
   return `✅ انفتحت لك صفحة خاصة: <#${t.id}>\nاكتب استفسارك هناك.`;
 }

@@ -9,6 +9,7 @@
 //    GITHUB_TOKEN    توكن GitHub بصلاحية Contents: Read and write على المستودع
 // ============================================================
 import { isAbusive } from './moderation.js';
+import { isVirusTalk, VIRUS_HELP_URL } from './virustalk.js';
 import { discordInteraction, closeTranslatedRequest, queueTick, openSiteReport } from './discord.js';
 import { keepPresence, botStatus } from './presence.js';
 export { BotPresence } from './presence.js';
@@ -600,6 +601,10 @@ async function reportProblem(request, env, url) {
   const text = String(p.text || '').trim().slice(0, 1500);
   if (text.length < 10) throw httpError(400, 'اكتب وصفاً للمشكلة (10 أحرف على الأقل)');
   const contact = String(p.contact || '').trim().slice(0, 100);
+  // بلاغات «الفيروس» لا تُفتح لها صفحة (طلب صاحب الموقع 2026-12-29): يُعرض الشرح بدلاً منها
+  if (isVirusTalk(text)) {
+    throw httpError(400, `بلاغات تحذير برامج الحماية لا تُستقبل من هنا. اقرأ الشرح: ${VIRUS_HELP_URL}`);
+  }
 
   // حد يومي لكل جهاز (يُحسب قبل الفلتر حتى لا يُغرق العابث القناة)
   await checkDailyReports(request);

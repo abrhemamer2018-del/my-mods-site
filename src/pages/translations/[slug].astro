@@ -554,6 +554,11 @@ const myFiles = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop()
         <button type="submit" class="btn btn-primary">إرسال البلاغ</button>
         <span class="rf-status" id="report-status" role="status"></span>
       </div>
+      <p class="rf-virus" id="report-virus" hidden>
+        بلاغات تحذير برامج الحماية لا تُستقبل من هذا النموذج. تحذير برنامج الحماية من أداة التثبيت سببه أن الأداة غير
+        موقّعة رقمياً، وشرحنا السبب وطريقة التعامل معه في صفحة
+        <a href="/articles/is-the-installer-safe/" target="_blank" rel="noopener">«هل أداة التثبيت آمنة؟»</a>.
+      </p>
       <div class="rf-done" id="report-done" hidden>
         <p id="report-done-text"></p>
         <p class="rf-code" id="report-code-row" hidden>رقم بلاغك: <strong id="report-code" dir="ltr"></strong></p>
@@ -1010,6 +1015,18 @@ const myFiles = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop()
   }
   .rf-status {
     font-size: 0.9rem;
+  }
+  .rf-virus {
+    margin: 0;
+    padding: 0.7rem 0.9rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 0.92rem;
+    line-height: 1.8;
+  }
+  .rf-virus a {
+    color: var(--accent);
+    text-decoration: underline;
   }
   .rf-status.ok {
     color: var(--success);
@@ -2009,6 +2026,7 @@ const myFiles = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop()
 
 <script>
   // نموذج الإبلاغ عن مشكلة: يرسل إلى /api/report فيصل البلاغ لقناة ديسكورد
+  import { isVirusTalk } from '../../../worker/virustalk.js';
   const box = document.getElementById('report-box') as HTMLDialogElement | null;
   const form = document.getElementById('report-form') as HTMLFormElement | null;
   const status = document.getElementById('report-status');
@@ -2031,6 +2049,15 @@ const myFiles = d.downloads.map((f) => decodeURIComponent(f.url.split('/').pop()
         status.textContent = 'اكتب وصفاً أوضح للمشكلة';
         return;
       }
+      // بلاغات «الفيروس» لا تُرسل: يظهر الشرح بدلاً منها (الخادم يرفضها أيضاً)
+      const virusNote = document.getElementById('report-virus');
+      if (isVirusTalk(data.text)) {
+        status.className = 'rf-status';
+        status.textContent = '';
+        virusNote?.removeAttribute('hidden');
+        return;
+      }
+      virusNote?.setAttribute('hidden', '');
       const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
       btn.disabled = true;
       status.className = 'rf-status';
