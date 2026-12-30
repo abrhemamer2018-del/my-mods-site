@@ -178,6 +178,16 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
     padding: 6px;
     display: grid;
   }
+  /* خط الأفق تحت الشريط (شكل «المذنّب» يضيف إليه الضوء الجاري) */
+  .improved::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    bottom: -1px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--accent-2) 25%, var(--accent) 75%, transparent);
+    opacity: 0.45;
+  }
   /* الروابط: مساحة ضغط أكبر وخلفية خفيفة عند مرور الفأرة */
   .improved .nav {
     gap: 4px;
