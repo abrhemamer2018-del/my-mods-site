@@ -1739,7 +1739,10 @@ https://ta3reebat.com/translations/${it.slug}/
     (form.elements.namedItem('slug') as HTMLInputElement).dataset.auto = '';
     if (p.cover) {
       try {
-        const blob = await (await fetch(p.cover)).blob();
+        // لا نستخدم fetch هنا: إعداد الحماية (connect-src) يمنع قراءة صورة بصيغة data: فتفشل بصمت
+        const m = /^data:([^;,]+);base64,(.+)$/s.exec(String(p.cover));
+        if (!m) throw new Error('صورة الغلاف القادمة من الأداة غير صالحة');
+        const blob = new Blob([Uint8Array.from(atob(m[2]), (c) => c.charCodeAt(0))], { type: m[1] });
         const img = await processImage(new File([blob], 'cover.jpg', { type: blob.type }), 1280);
         const name = `cover-${stamp()}.${img.ext}`;
         uploads.push({ name, base64: img.base64 });
