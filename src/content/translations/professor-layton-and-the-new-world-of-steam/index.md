@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-12-11
 gameRelease: 2026-12-09
-version: "1.0.1"
+version: "1.0.2"
 cover: ./cover-mxitebh2.webp
 screenshots:
   - ./shot-mxitgdkm9cu.webp
@@ -26,6 +26,12 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.2"
+    date: 2026-12-30
+    at: 2026-12-30T16:31:00+03:00
+    notes:
+      - "إصلاح أداة التثبيت: كانت تتوقف برسالة خطأ ولا تثبّت التعريب"
+      - "ترجمة النصوص التي أضافها أو غيّرها تحديث اللعبة الأخير (ألغاز وصفحات شرح ورسائل الحفظ)"
   - version: "1.0.1"
     date: 2026-12-20
     at: 2026-12-20T11:37:00+03:00
