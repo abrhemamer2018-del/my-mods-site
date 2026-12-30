@@ -11,10 +11,13 @@ const AR = [
   /تروجان/, /طرواد/, /دي?في?ندر/, /انتي ?فا?ي/, /مكافح/, /برنامج الحمايه/, /برامج الحمايه/, /حمايه (ال)?ويندوز/,
   /الحمايه (حذف|مسح|منع|حظر|تحذف|تمسح|تمنع)/, /خبيث/, /برمجيات ضاره/, /ملف ضار/, /برنامج ضار/, /تهديد/,
   /سمارت ?سكرين/, /كاسبر/, /افاست/, /حجر صحي/,
+  // صياغات بلا كلمة «فيروس» (استفسار 2026-12-29: «فحصت الملف حصل فيه 11 انذار»)
+  /انذار/, /فحص(ت|نا|ته|تها)? (ال)?(ملف|اداه|تعريب|برنامج)(?![\u0621-\u064A])/, /توتال/,
+  /ملغم/, /مشبوه/, /مصاب/, /(ملف|ملفات|اداه|تعريب|برنامج|تحميل|موقع)(كم)? (غير )?(امن|امنه|سليم|سليمه|نظيف|نظيفه)(?![\u0621-\u064A])/,
 ];
 
 const EN =
-  /\b(virus(es)?|trojan|malware|defender|anti-?virus|smart ?screen|kaspersky|avast|avg|bitdefender|eset|mcafee|norton|malwarebytes|wacatac|suschil|quarantine[d]?|windows security|threats?|virustotal)\b/;
+  /\b(virus(es)?|trojan|malware|defender|anti-?virus|smart ?screen|kaspersky|avast|avg|bitdefender|eset|mcafee|norton|malwarebytes|wacatac|suschil|quarantine[d]?|windows security|threats?|virustotal|virus ?total|\d+ detections?|detections|flagged|infected|false ?positives?)\b/;
 
 function normalize(text) {
   return String(text || '')
