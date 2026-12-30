@@ -4,6 +4,7 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import DonateButton from '../components/DonateButton.astro';
+import Snow from '../components/Snow.astro';
 import { SITE } from '../config';
 
 interface Props {
@@ -100,6 +101,7 @@ const LT_ESCAPED = '\\' + 'u003c';
       <slot />
     </main>
     <Footer />
+    <Snow />
     <DonateButton />
 
     <button type="button" class="to-top" id="to-top" aria-label="العودة إلى الأعلى" hidden>

@@ -1,0 +1,124 @@
+---
+// ثلج هادئ يتساقط فوق الصفحة (ثيم نهاية السنة وبداية السنة الجديدة).
+// يظهر حتى نهاية يوم 6 يناير 2027 ثم يتوقف وحده (الفحص في متصفح الزائر لأن الصفحات ثابتة).
+const END = '2027-01-06T21:00:00Z';
+---
+
+<canvas id="snow-canvas" aria-hidden="true" data-end={END} hidden></canvas>
+<button id="snow-toggle" type="button" aria-pressed="true" title="إيقاف الثلج أو تشغيله" aria-label="إيقاف الثلج أو تشغيله" hidden>❄</button>
+
+<style>
+  #snow-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 60;
+  }
+  #snow-toggle {
+    position: fixed;
+    bottom: 14px;
+    inset-inline-start: 14px;
+    z-index: 61;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    opacity: 0.75;
+  }
+  #snow-canvas[hidden],
+  #snow-toggle[hidden] {
+    display: none;
+  }
+  #snow-toggle:hover {
+    opacity: 1;
+  }
+  #snow-toggle[aria-pressed='false'] {
+    color: var(--muted);
+    opacity: 0.5;
+  }
+</style>
+
+<script>
+  const canvas = document.getElementById('snow-canvas') as HTMLCanvasElement | null;
+  const toggle = document.getElementById('snow-toggle');
+  const KEY = 'snow-off';
+  if (canvas && toggle && Date.now() < Date.parse(canvas.dataset.end || '')) {
+    canvas.hidden = false;
+    toggle.hidden = false;
+    const ctx = canvas.getContext('2d')!;
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let W = 0;
+    let H = 0;
+    let raf = 0;
+    let on = !calm && localStorage.getItem(KEY) !== '1';
+    type Flake = { x: number; y: number; z: number; r: number; v: number; p: number };
+    let flakes: Flake[] = [];
+
+    const size = () => {
+      const d = Math.min(window.devicePixelRatio || 1, 2);
+      // مقاس اللوحة نفسها لا مقاس النافذة: الموقع مصغّر 90% على الشاشات الكبيرة
+      W = canvas.clientWidth;
+      H = canvas.clientHeight;
+      canvas.width = W * d;
+      canvas.height = H * d;
+      ctx.setTransform(d, 0, 0, d, 0, 0);
+      // الكثافة تتبع مساحة الشاشة، بحدّ أعلى حتى لا تثقل على الأجهزة
+      const n = Math.min(70, Math.round((W * H) / 26000));
+      flakes = Array.from({ length: n }, () => {
+        const z = Math.random();
+        return { x: Math.random() * W, y: Math.random() * H, z, r: 1 + z * 1.4, v: 0.25 + z * 0.4, p: Math.random() * 6.28 };
+      });
+    };
+
+    const frame = () => {
+      ctx.clearRect(0, 0, W, H);
+      for (const f of flakes) {
+        f.p += 0.02;
+        f.y += f.v;
+        f.x += Math.sin(f.p) * 0.18;
+        if (f.y > H + 5) {
+          f.y = -5;
+          f.x = Math.random() * W;
+        }
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, 6.28);
+        ctx.fillStyle = `rgba(238,240,250,${0.4 + f.z * 0.4})`;
+        ctx.fill();
+      }
+      raf = requestAnimationFrame(frame);
+    };
+
+    const start = () => {
+      cancelAnimationFrame(raf);
+      canvas.style.display = '';
+      raf = requestAnimationFrame(frame);
+    };
+    const stop = () => {
+      cancelAnimationFrame(raf);
+      ctx.clearRect(0, 0, W, H);
+      canvas.style.display = 'none';
+    };
+    const apply = () => {
+      toggle.setAttribute('aria-pressed', String(on));
+      if (on && !document.hidden) start();
+      else stop();
+    };
+
+    size();
+    apply();
+    window.addEventListener('resize', size);
+    document.addEventListener('visibilitychange', apply);
+    toggle.addEventListener('click', () => {
+      on = !on;
+      localStorage.setItem(KEY, on ? '0' : '1');
+      apply();
+    });
+  }
+</script>
