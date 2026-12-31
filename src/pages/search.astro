@@ -6,6 +6,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <div class="container section wrap">
     <h1>بحث</h1>
     <div id="search"></div>
+    {/* الألعاب المطابقة بالاسم (نفس قائمة اقتراحات الشريط العلوي): تظهر كلها، لا أول نتيجة فقط */}
+    <section id="games" hidden>
+      <h2 class="g-head"><span>الألعاب</span> <small id="g-count"></small></h2>
+      <div id="g-list" class="g-list"></div>
+      <h2 class="g-head g-rest"><span>نتائج أخرى في الصفحات والمقالات</span></h2>
+    </section>
     <noscript>البحث يحتاج إلى تفعيل JavaScript.</noscript>
     <p id="dev-note" class="muted" hidden>
       البحث يعمل فقط بعد بناء الموقع (<code>npm run build</code> ثم <code>npm run preview</code>).
@@ -37,6 +43,83 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   #search .pagefind-ui__result-excerpt {
     color: var(--muted);
   }
+  /* الألعاب المطابقة بالاسم: بين خانة البحث ونتائج النص */
+  #games {
+    display: block;
+    margin-top: 22px;
+  }
+  #games[hidden] {
+    display: none;
+  }
+  #games .g-head,
+  #games .g-list b {
+    font-weight: 700;
+    color: var(--text);
+  }
+  #games .g-list a {
+    text-decoration: none;
+    cursor: pointer;
+  }
+  #games .g-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin: 0 0 14px;
+    font-size: 1.15rem;
+  }
+  #games .g-head small {
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 500;
+  }
+  #games .g-rest {
+    margin: 30px 0 0;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+  }
+  #games .g-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 10px;
+  }
+  #games .g-list a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--card);
+    color: var(--text);
+    transition:
+      border-color 0.2s,
+      transform 0.2s;
+  }
+  #games .g-list a:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+  #games .g-list img {
+    width: 52px;
+    height: 52px;
+    flex: none;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  #games .g-list b,
+  #games .g-list span {
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  #games .g-list div {
+    min-width: 0;
+  }
+  #games .g-list span {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
   #search mark {
     background: rgb(25 195 214 / 0.25);
     color: var(--text);
@@ -60,10 +143,87 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       });
       const q = new URLSearchParams(location.search).get('q');
       if (q) ui.triggerSearch(q);
+      // خانة البحث تُنشأ بعد قليل: نربط بها قائمة الألعاب
+      const wait = setInterval(function () {
+        const input = document.querySelector('#search .pagefind-ui__search-input');
+        if (!input) return;
+        clearInterval(wait);
+        // نضع قسم الألعاب داخل نموذج البحث، قبل نتائج النص
+        const form = input.closest('form');
+        const box = document.getElementById('games');
+        if (form) form.insertBefore(box, form.querySelector('.pagefind-ui__drawer'));
+        input.addEventListener('input', function () {
+          games(input.value);
+        });
+        const clear = document.querySelector('#search .pagefind-ui__search-clear');
+        if (clear) clear.addEventListener('click', function () { games(''); });
+      }, 100);
     };
     s.onerror = function () {
       document.getElementById('dev-note').hidden = false;
     };
     document.head.appendChild(s);
+
+    // ===== الألعاب المطابقة بالاسم (تعمل وحدها حتى لو لم يُحمَّل بحث النصوص) =====
+    const norm = function (t) {
+      return String(t || '')
+        .toLowerCase()
+        .replace(/[\u064b-\u0652\u0640]/g, '')
+        .replace(/[أإآ]/g, 'ا')
+        .replace(/ى/g, 'ي')
+        .replace(/ة/g, 'ه')
+        .replace(/[^a-z0-9\u0621-\u064a]+/g, ' ')
+        .trim();
+    };
+    const box = document.getElementById('games');
+    const list = document.getElementById('g-list');
+    const count = document.getElementById('g-count');
+    let index = null;
+    let last = '';
+    const draw = function () {
+      const n = norm(last);
+      list.textContent = '';
+      if (!n || !index) return void (box.hidden = true);
+      const starts = index.filter(function (x) { return x.keys.some(function (k) { return k.startsWith(n); }); });
+      const has = index.filter(function (x) { return starts.indexOf(x) < 0 && x.keys.some(function (k) { return k.includes(n); }); });
+      const found = starts.concat(has);
+      box.hidden = !found.length;
+      const c = found.length;
+      count.textContent = c === 1 ? 'لعبة واحدة' : c === 2 ? 'لعبتان' : c <= 10 ? c + ' ألعاب' : c + ' لعبة';
+      found.forEach(function (x) {
+        const a = document.createElement('a');
+        a.href = x.g.u;
+        const img = document.createElement('img');
+        img.src = x.g.i;
+        img.alt = '';
+        img.loading = 'lazy';
+        img.width = 52;
+        img.height = 52;
+        const d = document.createElement('div');
+        const b = document.createElement('b');
+        b.textContent = x.g.a;
+        const sp = document.createElement('span');
+        sp.textContent = x.g.t;
+        sp.dir = 'ltr';
+        d.append(b, sp);
+        a.append(img, d);
+        list.append(a);
+      });
+    };
+    function games(q) {
+      last = q;
+      draw();
+    }
+    games(new URLSearchParams(location.search).get('q') || '');
+    fetch('/search-games.json')
+      .then(function (r) { return r.json(); })
+      .then(function (all) {
+        index = all.map(function (g) {
+          const initials = g.t.split(/\s+/).map(function (w) { return w[0]; }).join('');
+          return { g: g, keys: [g.t, g.a].concat(g.k || [], [initials]).map(norm) };
+        });
+        draw();
+      })
+      .catch(function () {});
   })();
 </script>
