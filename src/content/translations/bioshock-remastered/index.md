@@ -8,13 +8,13 @@ platforms:
 status: complete
 releaseDate: 2026-10-15
 gameRelease: 2016-09-15
-version: "1.0.3"
+version: 1.0.3
 cover: ./cover-mv8m9tmn.webp
 screenshots:
   - ./shot-mv8mb8ajj01.webp
   - ./shot-mv8mboqu70c.webp
   - ./shot-mv8mc4u16yw.webp
-video: https://www.youtube.com/watch?v=Nzv70fFdOQ0
+video: https://www.youtube.com/watch?v=_KVfPMSK8hA
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_BioShock_Remastered_Installer.zip
@@ -24,42 +24,42 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
-  - version: "1.0.3"
+  - version: 1.0.3
     date: 2026-12-20
-    at: 2026-12-20T11:37:00+03:00
     notes:
-      - "أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)"
-  - version: "1.0.2"
+      - أداة تثبيت جديدة لا تُظهر تحذير برنامج الحماية (نفس محتوى التعريب)
+    at: 2026-12-20T11:37:00+03:00
+  - version: 1.0.2
     date: 2026-12-11
-    at: 2026-12-11T12:30:00+03:00
     notes:
       - "تحديث لنسخة «BioShock: Legacy Edition» (تحديث اللعبة 10 ديسمبر): انتهت مشكلة الحروف المربعة"
-      - "ترجمة الصحف واليوميات الجديدة وشاشات الحساب والإعدادات الجديدة"
-      - "تصحيح أسماء أماكن في الخريطة"
+      - ترجمة الصحف واليوميات الجديدة وشاشات الحساب والإعدادات الجديدة
+      - تصحيح أسماء أماكن في الخريطة
       - "التعريب يبقى بعد تحديثات اللعبة القادمة: أعد التثبيت فقط"
-  - version: "1.0.1"
+    at: 2026-12-11T12:30:00+03:00
+  - version: 1.0.1
     date: 2026-12-09
-    at: 2026-12-09T15:00:00+03:00
     notes:
-      - "أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)"
+      - أداة تثبيت جديدة بشكل جديد، ولا تُظهر تحذير الحماية عند التحميل (نفس محتوى التعريب)
+    at: 2026-12-09T15:00:00+03:00
   - version: "1.0"
     date: 2026-10-15
     notes:
       - الإصدار الأول
 addedAt: 2026-10-14T21:25:46.448Z
 tags:
-  - "FPS"
-  - "Story Rich"
-  - "Atmospheric"
-  - "Horror"
-  - "Singleplayer"
-  - "First-Person"
-  - "Action"
+  - FPS
+  - Story Rich
+  - Atmospheric
+  - Horror
+  - Singleplayer
+  - First-Person
+  - Action
   - "Dystopian "
-  - "Shooter"
-  - "Underwater"
-  - "Steampunk"
-  - "Sci-fi"
+  - Shooter
+  - Underwater
+  - Steampunk
+  - Sci-fi
 ---
 
 ## طريقة التثبيت
