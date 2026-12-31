@@ -31,6 +31,7 @@ function normalize(text) {
 
 /** هل النص بلاغ/استفسار عن فيروس أو تحذير برنامج حماية؟ */
 export function isVirusTalk(...texts) {
-  const t = normalize(texts.filter(Boolean).join(' '));
+  // اسم لعبة «Quarantine Zone» ليس كلاماً عن فيروس (2026-12-31)
+  const t = normalize(texts.filter(Boolean).join(' ')).replace(/quarantine zone/g, ' ');
   return EN.test(t) || AR.some((re) => re.test(t));
 }
