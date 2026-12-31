@@ -766,6 +766,14 @@ const pad = (n: number) => String(n).padStart(2, '0');
     .hx .hx-sum {
       margin: 10px 0 16px;
     }
+    /* الزرّان على الجوال: كلٌّ بعرض نصه على الأقل (زر «صفحة التعريب» كان ينضغط فيُقصّ نصه)، وإن لم يتسعا في سطر نزل الثاني تحته */
+    .hx .hx-cta {
+      gap: 10px;
+    }
+    .hx .hx-cta .btn {
+      flex: 1 0 auto;
+      padding-inline: 0.9em;
+    }
   }
   @media (prefers-reduced-motion: reduce) {
     .hx-text > *,
