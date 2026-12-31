@@ -17,7 +17,7 @@ const path = Astro.url.pathname;
 const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
 ---
 
-<header class="hl v-a improved live" data-look="5">
+<header class="hl v-a improved live" data-look="5" data-tone="2">
   <div class="container bar">
     <div class="g1">
       <a href="/" class="logo" aria-label={SITE.name}>
@@ -178,8 +178,10 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
     padding: 6px;
     display: grid;
   }
-  /* خط الأفق تحت الشريط (شكل «المذنّب» يضيف إليه الضوء الجاري) */
-  .improved::after {
+
+  /* ===== التحسينات المشتركة (أ، ب، الكبسولة) ===== */
+  /* خط سفلي ناعم بلونَي الموقع بدل الخط الرمادي */
+  .improved:not(.v-c)::after {
     content: '';
     position: absolute;
     inset-inline: 0;
@@ -292,7 +294,8 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
   }
 
   /* ===== أ: ديسكورد ملوّن دائماً بين الدوائر ===== */
-  .v-a .soc a.discord {
+  .v-a .soc a.discord,
+  .v-c .soc a.discord {
     color: #fff;
     background: color-mix(in srgb, var(--b) 30%, transparent);
     border-color: color-mix(in srgb, var(--b) 70%, transparent);
@@ -324,13 +327,15 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
 
   /* ===== لمسات جمالية للمقترح أ والكبسولة ===== */
   /* ديسكورد وحده في طرف الشريط بعد البحث */
-  .v-a .soc {
+  .v-a .soc,
+  .v-c .soc {
     padding: 0;
     margin: 0;
     margin-inline-end: -12px;
     border: 0;
   }
-  .v-a .soc a.dc {
+  .v-a .soc a.dc,
+  .v-c .soc a.dc {
     height: 42px;
     margin: 0;
     padding-inline: 16px 20px;
@@ -404,14 +409,16 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
     }
   }
   /* البحث أعرض بعد حذف الأيقونات، مع تلميح مفتاح الاختصار */
-  .v-a .search {
+  .v-a .search,
+  .v-c .search {
     width: 340px;
     height: 42px;
     background: rgb(255 255 255 / 0.06);
     border-color: rgb(255 255 255 / 0.12);
     box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.05);
   }
-  .v-a .search:focus-within {
+  .v-a .search:focus-within,
+  .v-c .search:focus-within {
     width: 420px;
     border-color: var(--accent);
     box-shadow: 0 0 0 4px rgb(25 195 214 / 0.14);
@@ -547,6 +554,30 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
       background-position: 145% 0;
     }
   }
+  /* مشترك للثلاثة: مؤشّر ينزلق إلى الرابط الذي تمرّ عليه الفأرة */
+  .hl:is([data-look='4'], [data-look='5'], [data-look='6']) .nav {
+    position: relative;
+    isolation: isolate;
+  }
+  .hl:is([data-look='4'], [data-look='5'], [data-look='6']) .comet {
+    display: block;
+    position: absolute;
+    inset-block: 0;
+    z-index: -1;
+    pointer-events: none;
+    transition:
+      left 0.4s cubic-bezier(0.3, 1.25, 0.5, 1),
+      width 0.4s cubic-bezier(0.3, 1.25, 0.5, 1),
+      opacity 0.3s;
+  }
+  .hl:is([data-look='4'], [data-look='5'], [data-look='6']) .nav a:hover,
+  .hl:is([data-look='4'], [data-look='5'], [data-look='6']) .nav a.active {
+    background: none;
+    box-shadow: none;
+  }
+  .hl:is([data-look='4'], [data-look='5'], [data-look='6']) .nav a.active::after {
+    display: none;
+  }
 
   /* ٢ · المذنّب: بلا شريط، العناصر تطفو على السماء، وضوء يجري على خط الأفق وتحت الروابط */
   .hl[data-look='5'] {
@@ -620,6 +651,7 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
     backdrop-filter: blur(16px);
   }
   @media (prefers-reduced-motion: reduce) {
+    .hl[data-look='4'] .bar::after,
     .hl[data-look='5']::after {
       animation: none;
     }
@@ -723,6 +755,54 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
     }
   }
 
+  /* ===== «المذنّب ٢»: نفس المذنّب بألوان شريط الأرقام في الموقع الحالي (زجاج أزرق داكن، أحمر من اليسار وسماوي من اليمين) ===== */
+  .hl[data-look='5'][data-tone='2'] {
+    background:
+      linear-gradient(90deg, rgb(224 52 79 / 0.14), transparent 35%, transparent 65%, rgb(25 195 214 / 0.16)),
+      rgb(21 25 49 / 0.82);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 14px 40px rgb(0 0 0 / 0.35);
+  }
+  .hl[data-look='5'][data-tone='2']::after {
+    background:
+      linear-gradient(90deg, transparent, var(--accent-2) 35%, #fff 50%, var(--accent) 65%, transparent) no-repeat,
+      linear-gradient(90deg, rgb(224 52 79 / 0.6), rgb(255 255 255 / 0.1) 30%, rgb(255 255 255 / 0.1) 70%, rgb(25 195 214 / 0.7));
+    background-size:
+      22% 100%,
+      100% 1px;
+    background-position:
+      -45% 0,
+      0 100%;
+  }
+  .hl[data-look='5'][data-tone='2'] .search,
+  .hl[data-look='5'][data-tone='2'] .soc a.dc {
+    background: rgb(11 13 23 / 0.45);
+  }
+  .hl[data-look='5'][data-tone='2'].scrolled {
+    background:
+      linear-gradient(90deg, rgb(224 52 79 / 0.14), transparent 35%, transparent 65%, rgb(25 195 214 / 0.16)),
+      rgb(21 25 49 / 0.94);
+  }
+  :global(body:has(.hl[data-look='5'][data-tone='2']) .stats-wrap .stats-strip) {
+    background:
+      linear-gradient(90deg, rgb(224 52 79 / 0.1), transparent 35%, transparent 65%, rgb(25 195 214 / 0.12)) padding-box,
+      linear-gradient(#13172c, #13172c) padding-box,
+      linear-gradient(90deg, rgb(224 52 79 / 0.65), rgb(255 255 255 / 0.1) 30%, rgb(255 255 255 / 0.1) 70%, rgb(25 195 214 / 0.7)) border-box;
+    box-shadow: 0 18px 50px rgb(0 0 0 / 0.35);
+  }
+  :global(body:has(.hl[data-look='5'][data-tone='2']) .stats-wrap .s-ico),
+  :global(body:has(.hl[data-look='5'][data-tone='2']) .stats-wrap li:nth-child(even) .s-ico) {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    box-shadow:
+      0 8px 22px rgb(224 52 79 / 0.22),
+      inset 0 1px 0 rgb(255 255 255 / 0.4);
+  }
+  :global(body:has(.hl[data-look='5'][data-tone='2']) .stats-wrap .stats-strip strong),
+  :global(body:has(.hl[data-look='5'][data-tone='2']) .stats-wrap .stats-strip time) {
+    text-shadow: none;
+  }
+
   /* ===== شريط التمرير الجانبي بروح المذنّب =====
      خلفية الصفحة تتغيّر (هالات، ألوان صورة اللعبة، الشريط العلوي)، فعمود المتصفح الأصلي لا يطابقها أبداً.
      لذلك على الحاسوب نخفي شريط المتصفح ونرسم مقبضاً يطفو فوق الصفحة نفسها بلا عمود. الجوال يبقى على شريطه الأصلي */
@@ -771,6 +851,10 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
     }
     .cs.drag i {
       cursor: grabbing;
+    }
+    .hl[data-tone='2'] ~ .cs i {
+      background: linear-gradient(180deg, transparent, #e0344f 26%, #19c3d6 74%, transparent);
+      box-shadow: none;
     }
   }
   /* ===== المذنّب على الجوال: الشعار، ديسكورد، البحث، وزر القائمة ===== */
