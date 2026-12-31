@@ -16,7 +16,7 @@ screenshots:
   - ./shot-mybsuxaodsv.webp
   - ./shot-mybsv68bhkq.webp
   - ./shot-mybsw8klvdd.webp
-video: https://www.youtube.com/watch?v=h-mXN3akTPU
+video: https://www.youtube.com/watch?v=elgCnwSNZcM
 downloads:
   - label: تحميل مباشر
     url: https://ta3reebat.net/Tarib_Darkest_Dungeon_Installer.zip
