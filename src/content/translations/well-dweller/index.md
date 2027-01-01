@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-30
 gameRelease: 2026-09-22
-version: "1.0.2"
+version: "1.0.3"
 cover: ./cover-mvv4j65b.webp
 screenshots:
   - ./shot-mvv4lxhks0e.webp
@@ -26,6 +26,12 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.3"
+    date: 2027-01-01
+    at: 2027-01-01T16:44:00+03:00
+    notes:
+      - "إصلاح أداة التثبيت: كانت تختار مجلد لعبة أخرى عند بعض اللاعبين فتظهر رسالة «صيغة ملف غير مفهومة: data.win»"
+      - "تصحيح حجم ومحاذاة أول كلمة في شرح الجرعات"
   - version: "1.0.2"
     date: 2026-12-20
     at: 2026-12-20T11:37:00+03:00
