@@ -13,7 +13,7 @@ platforms:
 status: complete
 releaseDate: 2026-10-20
 gameRelease: 2014-02-27
-version: "1.0.4"
+version: "1.0.5"
 cover: ./cover-mvgjd9ww.webp
 screenshots:
   - ./shot-mvgjedw36j5.webp
@@ -30,6 +30,12 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.0.5"
+    date: 2027-01-01
+    at: 2027-01-01T22:36:00+03:00
+    notes:
+      - "إصلاح كلمة «وهمي» التي كانت تظهر على الشاشة بلا سبب أثناء اللعب"
+      - "اسم السلاح «ماتيلدا» صار بالعربية في رسالة التاجر"
   - version: "1.0.4"
     date: 2026-12-20
     at: 2026-12-20T11:37:00+03:00
