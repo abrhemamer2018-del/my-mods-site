@@ -8,7 +8,7 @@ platforms:
 status: complete
 releaseDate: 2026-11-13
 gameRelease: 2014-10-08
-version: "1.1.2"
+version: "1.1.3"
 cover: ./cover-mwezoee8.webp
 screenshots:
   - ./shot-mwezrdu9l8o.webp
@@ -26,6 +26,13 @@ team:
   - name: IBRAHIM ALOBAIDI
     role: معرب العاب
 changelog:
+  - version: "1.1.3"
+    date: 2027-01-02
+    at: 2027-01-02T03:10:00+03:00
+    notes:
+      - "إصلاح سطور الجوائز المقطوعة في لوحة نهاية المهمة"
+      - "أوصاف المهام والتحديات في المركز الاجتماعي صارت فقرات من عدة أسطر"
+      - "تصحيح صيغة المخاطبة في عدد من سطور الحوار"
   - version: "1.1.2"
     date: 2026-12-19
     at: 2026-12-19T09:20:00+03:00
