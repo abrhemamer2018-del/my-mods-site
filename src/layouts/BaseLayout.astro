@@ -15,10 +15,12 @@ interface Props {
   fullTitle?: string;
   /** بيانات منظمة (schema.org) تفهمها محركات البحث */
   jsonLd?: object | object[];
+  /** صفحة منشورة لكن لا تظهر في نتائج محركات البحث */
+  noindex?: boolean;
 }
 
 // الصورة الافتراضية للمشاركة (public/og.png) للصفحات التي ليس لها صورة خاصة
-const { title, description = SITE.description, image = '/og.png', jsonLd } = Astro.props;
+const { title, description = SITE.description, image = '/og.png', jsonLd, noindex = false } = Astro.props;
 const fullTitle =
   // عنوان الرئيسية يبدأ باسم الموقع ثم "تعريب ألعاب" (أكثر صيغ البحث العامة في Search Console)
   Astro.props.fullTitle ?? (title ? `${title} | ${SITE.name}` : `${SITE.name} — تعريب ألعاب الكمبيوتر إلى العربية مجاناً`);
@@ -36,6 +38,7 @@ const LT_ESCAPED = '\\' + 'u003c';
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

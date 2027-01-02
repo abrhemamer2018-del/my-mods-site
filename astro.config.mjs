@@ -39,7 +39,7 @@ export default defineConfig({
   site: 'https://ta3reebat.com',
   trailingSlash: 'ignore',
   // cspExternalize: ينقل الأكواد المكتوبة داخل الصفحات إلى ملفات (شرط إعداد الحماية في public/_headers)
-  integrations: [sitemap({ filter: (page) => !page.includes('/admin'), serialize: addLastmod }), cspExternalize()],
+  integrations: [sitemap({ filter: (page) => !page.includes('/admin') && !page.includes('/terms'), serialize: addLastmod }), cspExternalize()],
   // الخطوط تُحمَّل من الموقع نفسه بدل Google Fonts (أسرع).
   // الخط البديل أثناء التحميل ("Tajawal Fallback") معرّف يدوياً أول global.css بمقاسات مطابقة للعربي،
   // لأن حساب Astro التلقائي مبني على الحروف الإنجليزية فيصغّر النص العربي للنصف (فتهتز الصفحة CLS)
